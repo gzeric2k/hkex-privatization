@@ -26,10 +26,17 @@ for fname in sorted(os.listdir(PDF_DIR)):
     # Join lines to handle line breaks in the middle of sentences
     t = re.sub(r'\s+', ' ', text)
 
+    # Pre-process: fix broken decimal numbers caused by PDF line breaks
+    # e.g., "港幣1\n25元" -> "港幣1.25元"
+    t = re.sub(r'(\d)\s+(\d{2})\s*(?=[元%$])', r'\1.\2 ', t)
+    # Also handle "0 500" -> "0.500" (common in premium calculations)
+    t = re.sub(r'(\d)\s+(\d{3})\s*(?=[元%$])', r'\1.\2 ', t)
+
     result = {'price': None, 'premium': None, 'close': None, 'method': None, 'offeror': None}
 
-    # 1. PRICE patterns
+    # 1. PRICE patterns (expanded to catch more formats)
     pat_price = [
+        # HK$ prefix patterns
         r'每股\s*([\d,]+\.\d{2})\s*港元',
         r'每股\s*作價\s*HK[\s$]*([\d,]+\.?\d*)',
         r'註銷價\s*HK[\s$]*([\d,]+\.?\d*)',
@@ -40,6 +47,19 @@ for fname in sorted(os.listdir(PDF_DIR)):
         r'每股\s*([\d,]+\.\d{2})\s*港',
         r'註銷\s*價格\s*HK[\s$]*([\d,]+\.?\d*)',
         r'每股\s*現金\s*HK[\s$]*([\d,]+\.?\d*)',
+        # No HK$ prefix - "註銷價為X.XX港元" etc
+        r'註銷價[為\s]*([\d,]+\.\d{2})\s*港',
+        r'作價[為\s]*([\d,]+\.\d{2})\s*港',
+        r'要約[價\s]*[為\s]*([\d,]+\.\d{2})\s*港',
+        r'港[幣币]\s*([\d,]+\.?\d{2})\s*元(?!件)',
+        r'每股[^.]*?([\d,]+\.\d{2})\s*港[元幣]',
+        r'現金[^.]*?([\d,]+\.\d{2})\s*港[元幣]',
+        r'對價[為\s]*([\d,]+\.\d{2})\s*港',
+        r'價格[為\s]*([\d,]+\.\d{2})\s*港',
+        # Fallback: integer prices like "3港元" (no decimal)
+        r'註銷價[^.]*?(\d{1,2}(?:\.\d{1,2})?)\s*港[元幣]',
+        r'每股[^.]*?(\d{1,2}(?:\.\d{1,2})?)\s*港[元幣]',
+        r'([\d,]+\.?\d{2})\s*港[元幣]',
     ]
     for p in pat_price:
         m = re.search(p, t[:8000])
