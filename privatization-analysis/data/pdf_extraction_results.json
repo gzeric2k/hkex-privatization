@@ -1,0 +1,1058 @@
+{
+  "extracted_at": "2026-05-29 19:25:29",
+  "total": 129,
+  "with_price": 15,
+  "with_premium": 25,
+  "with_offeror": 5,
+  "with_voting": 2,
+  "results": [
+    {
+      "file": "00011_2025-12-17.pdf",
+      "status": "parsed",
+      "text_length": 10870,
+      "pages": 11,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00011"
+    },
+    {
+      "file": "00015_2020-10-19.pdf",
+      "status": "parsed",
+      "text_length": 3767,
+      "pages": 5,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "00015"
+    },
+    {
+      "file": "00019_2018-11-29.pdf",
+      "status": "parsed",
+      "text_length": 1727,
+      "pages": 3,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00019"
+    },
+    {
+      "file": "00020_2020-07-15.pdf",
+      "status": "parsed",
+      "text_length": 3478,
+      "pages": 4,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00020"
+    },
+    {
+      "file": "00043_2021-12-15.pdf",
+      "status": "parsed",
+      "text_length": 8426,
+      "pages": 11,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "00043"
+    },
+    {
+      "file": "00047_2021-12-14.pdf",
+      "status": "parsed",
+      "text_length": 8436,
+      "pages": 10,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00047"
+    },
+    {
+      "file": "00054_2018-12-11.pdf",
+      "status": "parsed",
+      "text_length": 1670,
+      "pages": 3,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00054"
+    },
+    {
+      "file": "00056_2020-11-24.pdf",
+      "status": "parsed",
+      "text_length": 3268,
+      "pages": 4,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00056"
+    },
+    {
+      "file": "00161_2019-10-02.pdf",
+      "status": "parsed",
+      "text_length": 22696,
+      "pages": 31,
+      "price_per_share": 6.26,
+      "premium_pct": 43.82,
+      "stock_code": "00161"
+    },
+    {
+      "file": "00170_2017-11-06.pdf",
+      "status": "parsed",
+      "text_length": 1476,
+      "pages": 3,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00170"
+    },
+    {
+      "file": "00190_2021-05-28.pdf",
+      "status": "parsed",
+      "text_length": 3488,
+      "pages": 4,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "00190"
+    },
+    {
+      "file": "00207_2025-11-26.pdf",
+      "status": "parsed",
+      "text_length": 1220,
+      "pages": 3,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "00207"
+    },
+    {
+      "file": "00208_2021-05-21.pdf",
+      "status": "parsed",
+      "text_length": 2157,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00208"
+    },
+    {
+      "file": "00221_2020-09-18.pdf",
+      "status": "parsed",
+      "text_length": 3856,
+      "pages": 5,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "00221"
+    },
+    {
+      "file": "00226_2025-09-19.pdf",
+      "status": "parsed",
+      "text_length": 2737,
+      "pages": 4,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00226"
+    },
+    {
+      "file": "00273_2023-11-07.pdf",
+      "status": "parsed",
+      "text_length": 2441,
+      "pages": 3,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00273"
+    },
+    {
+      "file": "00281_2021-08-17.pdf",
+      "status": "parsed",
+      "text_length": 1657,
+      "pages": 3,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00281"
+    },
+    {
+      "file": "00283_2017-08-07.pdf",
+      "status": "parsed",
+      "text_length": 2232,
+      "pages": 3,
+      "stock_code": "00283"
+    },
+    {
+      "file": "00319_2017-10-04.pdf",
+      "status": "parsed",
+      "text_length": 2020,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00319"
+    },
+    {
+      "file": "00368_2018-12-13.pdf",
+      "status": "parsed",
+      "text_length": 5659,
+      "pages": 8,
+      "voting_for_pct": 8.0,
+      "stock_code": "00368"
+    },
+    {
+      "file": "00373_2020-12-18.pdf",
+      "status": "parsed",
+      "text_length": 18444,
+      "pages": 24,
+      "price_per_share": 0.14,
+      "premium_pct": 50.0,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00373"
+    },
+    {
+      "file": "00382_2017-12-29.pdf",
+      "status": "parsed",
+      "text_length": 1549,
+      "pages": 2,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00382"
+    },
+    {
+      "file": "00445_2020-12-24.pdf",
+      "status": "parsed",
+      "text_length": 8638,
+      "pages": 12,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00445"
+    },
+    {
+      "file": "00459_2025-12-09.pdf",
+      "status": "parsed",
+      "text_length": 18076,
+      "pages": 27,
+      "premium_pct": 77.33,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00459"
+    },
+    {
+      "file": "00469_2020-10-09.pdf",
+      "status": "parsed",
+      "text_length": 2299,
+      "pages": 3,
+      "stock_code": "00469"
+    },
+    {
+      "file": "00477_2016-09-29.pdf",
+      "status": "parsed",
+      "text_length": 1562,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00477"
+    },
+    {
+      "file": "00494_2020-05-22.pdf",
+      "status": "parsed",
+      "text_length": 4303,
+      "pages": 6,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "00494"
+    },
+    {
+      "file": "00503_2023-12-15.pdf",
+      "status": "parsed",
+      "text_length": 1874,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00503"
+    },
+    {
+      "file": "00531_2024-11-04.pdf",
+      "status": "parsed",
+      "text_length": 3417,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00531"
+    },
+    {
+      "file": "00566_2019-02-26.pdf",
+      "status": "parsed",
+      "text_length": 22051,
+      "pages": 35,
+      "offeror": "已決定以現金收購或股票置換方式向所有持有上市\n公司股份之投資者提出私有化，要約價為每股不低於5港元",
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "00566"
+    },
+    {
+      "file": "00569_2019-10-25.pdf",
+      "status": "parsed",
+      "text_length": 2064,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00569"
+    },
+    {
+      "file": "00589_2018-08-20.pdf",
+      "status": "parsed",
+      "text_length": 2113,
+      "pages": 3,
+      "stock_code": "00589"
+    },
+    {
+      "file": "00592_2024-12-20.pdf",
+      "status": "parsed",
+      "text_length": 2204,
+      "pages": 3,
+      "offeror": "非凡領越有限公司（「非凡」）、龍躍消費品有限公司",
+      "stock_code": "00592"
+    },
+    {
+      "file": "00606_2019-11-28.pdf",
+      "status": "parsed",
+      "text_length": 23081,
+      "pages": 34,
+      "price_per_share": 3.17,
+      "premium_pct": 34.07,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00606"
+    },
+    {
+      "file": "00638_2024-08-22.pdf",
+      "status": "parsed",
+      "text_length": 1771,
+      "pages": 3,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "00638"
+    },
+    {
+      "file": "00647_2019-12-12.pdf",
+      "status": "parsed",
+      "text_length": 14219,
+      "pages": 16,
+      "price_per_share": 0.146,
+      "premium_pct": 91.78,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00647"
+    },
+    {
+      "file": "00665_2023-10-06.pdf",
+      "status": "parsed",
+      "text_length": 30970,
+      "pages": 38,
+      "price_per_share": 0.71,
+      "premium_pct": 114.08,
+      "legal_basis": "Section 99 (Bermuda)",
+      "total_value_bn": 47.2,
+      "stock_code": "00665"
+    },
+    {
+      "file": "00665_2023-12-22.pdf",
+      "status": "parsed",
+      "text_length": 2440,
+      "pages": 4,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "00665"
+    },
+    {
+      "file": "00668_2024-10-25.pdf",
+      "status": "parsed",
+      "text_length": 1890,
+      "pages": 3,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00668"
+    },
+    {
+      "file": "00699_2020-11-13.pdf",
+      "status": "parsed",
+      "text_length": 23321,
+      "pages": 28,
+      "price_per_share": 3.39,
+      "premium_pct": 17.99,
+      "stock_code": "00699"
+    },
+    {
+      "file": "00735_2019-08-15.pdf",
+      "status": "parsed",
+      "text_length": 1784,
+      "pages": 3,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "00735"
+    },
+    {
+      "file": "00800_2024-09-22.pdf",
+      "status": "parsed",
+      "text_length": 2270,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00800"
+    },
+    {
+      "file": "00801_2020-10-19.pdf",
+      "status": "parsed",
+      "text_length": 2873,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00801"
+    },
+    {
+      "file": "00817_2022-12-06.pdf",
+      "status": "parsed",
+      "text_length": 1913,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00817"
+    },
+    {
+      "file": "00877_2020-10-12.pdf",
+      "status": "parsed",
+      "text_length": 2095,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00877"
+    },
+    {
+      "file": "00906_2023-12-06.pdf",
+      "status": "parsed",
+      "text_length": 20334,
+      "pages": 33,
+      "price_per_share": 5.2,
+      "premium_pct": 32.1,
+      "stock_code": "00906"
+    },
+    {
+      "file": "00908_2021-06-09.pdf",
+      "status": "parsed",
+      "text_length": 3944,
+      "pages": 5,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "00908"
+    },
+    {
+      "file": "00917_2016-04-05.pdf",
+      "status": "parsed",
+      "text_length": 1465,
+      "pages": 2,
+      "stock_code": "00917"
+    },
+    {
+      "file": "00917_2016-07-08.pdf",
+      "status": "parsed",
+      "text_length": 2613,
+      "pages": 4,
+      "stock_code": "00917"
+    },
+    {
+      "file": "00925_2025-08-28.pdf",
+      "status": "parsed",
+      "text_length": 1837,
+      "pages": 4,
+      "stock_code": "00925"
+    },
+    {
+      "file": "00933_2025-03-14.pdf",
+      "status": "parsed",
+      "text_length": 2350,
+      "pages": 3,
+      "stock_code": "00933"
+    },
+    {
+      "file": "00935_2021-10-08.pdf",
+      "status": "parsed",
+      "text_length": 26687,
+      "pages": 36,
+      "price_per_share": 1.8,
+      "premium_pct": 8.47,
+      "stock_code": "00935"
+    },
+    {
+      "file": "00963_2017-10-31.pdf",
+      "status": "parsed",
+      "text_length": 2094,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00963"
+    },
+    {
+      "file": "00982_2024-09-27.pdf",
+      "status": "parsed",
+      "text_length": 2050,
+      "pages": 3,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "00982"
+    },
+    {
+      "file": "00985_2023-12-04.pdf",
+      "status": "parsed",
+      "text_length": 1712,
+      "pages": 3,
+      "stock_code": "00985"
+    },
+    {
+      "file": "00993_2020-11-09.pdf",
+      "status": "parsed",
+      "text_length": 3919,
+      "pages": 5,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "00993"
+    },
+    {
+      "file": "00999_2020-12-06.pdf",
+      "status": "parsed",
+      "text_length": 31822,
+      "pages": 46,
+      "premium_pct": 54.6,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "00999"
+    },
+    {
+      "file": "01006_2020-12-01.pdf",
+      "status": "parsed",
+      "text_length": 2158,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01006"
+    },
+    {
+      "file": "01031_2022-12-14.pdf",
+      "status": "parsed",
+      "text_length": 3288,
+      "pages": 4,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "01031"
+    },
+    {
+      "file": "01089_2020-12-22.pdf",
+      "status": "parsed",
+      "text_length": 2600,
+      "pages": 5,
+      "stock_code": "01089"
+    },
+    {
+      "file": "01111_2021-05-19.pdf",
+      "status": "parsed",
+      "text_length": 38457,
+      "pages": 47,
+      "premium_pct": 51.2,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "01111"
+    },
+    {
+      "file": "01111_2021-09-23.pdf",
+      "status": "parsed",
+      "text_length": 2434,
+      "pages": 4,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "01111"
+    },
+    {
+      "file": "01135_2019-09-04.pdf",
+      "status": "parsed",
+      "text_length": 1603,
+      "pages": 3,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "01135"
+    },
+    {
+      "file": "01136_2017-11-12.pdf",
+      "status": "parsed",
+      "text_length": 2670,
+      "pages": 5,
+      "stock_code": "01136"
+    },
+    {
+      "file": "01151_2020-04-03.pdf",
+      "status": "parsed",
+      "text_length": 15869,
+      "pages": 21,
+      "stock_code": "01151"
+    },
+    {
+      "file": "01169_2020-12-20.pdf",
+      "status": "parsed",
+      "text_length": 5017,
+      "pages": 5,
+      "legal_basis": "Section 99 (Bermuda)",
+      "stock_code": "01169"
+    },
+    {
+      "file": "01197_2019-07-04.pdf",
+      "status": "parsed",
+      "text_length": 1710,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01197"
+    },
+    {
+      "file": "01212_2022-12-16.pdf",
+      "status": "parsed",
+      "text_length": 2314,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01212"
+    },
+    {
+      "file": "01249_2020-10-30.pdf",
+      "status": "parsed",
+      "text_length": 25522,
+      "pages": 36,
+      "premium_pct": 19.0,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01249"
+    },
+    {
+      "file": "01275_2021-06-04.pdf",
+      "status": "parsed",
+      "text_length": 1148,
+      "pages": 2,
+      "stock_code": "01275"
+    },
+    {
+      "file": "01297_2023-12-14.pdf",
+      "status": "parsed",
+      "text_length": 20598,
+      "pages": 31,
+      "premium_pct": 29.41,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01297"
+    },
+    {
+      "file": "01317_2020-07-24.pdf",
+      "status": "parsed",
+      "text_length": 2666,
+      "pages": 4,
+      "stock_code": "01317"
+    },
+    {
+      "file": "01329_2024-12-27.pdf",
+      "status": "parsed",
+      "text_length": 2928,
+      "pages": 4,
+      "price_per_share": 2.1,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01329"
+    },
+    {
+      "file": "01337_2021-12-02.pdf",
+      "status": "parsed",
+      "text_length": 46345,
+      "pages": 61,
+      "price_per_share": 1.81,
+      "premium_pct": 55.8,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01337"
+    },
+    {
+      "file": "01366_2023-05-21.pdf",
+      "status": "parsed",
+      "text_length": 1602,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01366"
+    },
+    {
+      "file": "01430_2021-11-29.pdf",
+      "status": "parsed",
+      "text_length": 2039,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01430"
+    },
+    {
+      "file": "01438_2016-10-03.pdf",
+      "status": "parsed",
+      "text_length": 2605,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01438"
+    },
+    {
+      "file": "01469_2025-03-26.pdf",
+      "status": "parsed",
+      "text_length": 1799,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01469"
+    },
+    {
+      "file": "01492_2020-09-27.pdf",
+      "status": "parsed",
+      "text_length": 19518,
+      "pages": 26,
+      "price_per_share": 1.132,
+      "premium_pct": 11.0,
+      "stock_code": "01492"
+    },
+    {
+      "file": "01639_2022-07-19.pdf",
+      "status": "parsed",
+      "text_length": 2477,
+      "pages": 4,
+      "stock_code": "01639"
+    },
+    {
+      "file": "01649_2021-09-07.pdf",
+      "status": "parsed",
+      "text_length": 2179,
+      "pages": 3,
+      "stock_code": "01649"
+    },
+    {
+      "file": "01665_2024-12-19.pdf",
+      "status": "parsed",
+      "text_length": 38640,
+      "pages": 57,
+      "stock_code": "01665"
+    },
+    {
+      "file": "01700_2019-11-01.pdf",
+      "status": "parsed",
+      "text_length": 14934,
+      "pages": 25,
+      "premium_pct": 63.1,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01700"
+    },
+    {
+      "file": "01768_2016-10-19.pdf",
+      "status": "parsed",
+      "text_length": 2059,
+      "pages": 4,
+      "stock_code": "01768"
+    },
+    {
+      "file": "01787_2020-09-30.pdf",
+      "status": "parsed",
+      "text_length": 28277,
+      "pages": 36,
+      "premium_pct": 9.6,
+      "offeror": "山東黃金A股",
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01787"
+    },
+    {
+      "file": "01806_2020-12-23.pdf",
+      "status": "parsed",
+      "text_length": 48381,
+      "pages": 58,
+      "price_per_share": 2.76,
+      "premium_pct": 26.81,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01806"
+    },
+    {
+      "file": "01828_2019-12-19.pdf",
+      "status": "parsed",
+      "text_length": 5972,
+      "pages": 7,
+      "voting_for_pct": 2.0,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "01828"
+    },
+    {
+      "file": "01880_2017-07-26.pdf",
+      "status": "parsed",
+      "text_length": 2740,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01880"
+    },
+    {
+      "file": "01968_2016-10-28.pdf",
+      "status": "parsed",
+      "text_length": 3487,
+      "pages": 5,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01968"
+    },
+    {
+      "file": "01989_2023-11-27.pdf",
+      "status": "parsed",
+      "text_length": 1562,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01989"
+    },
+    {
+      "file": "01992_2024-12-10.pdf",
+      "status": "parsed",
+      "text_length": 30832,
+      "pages": 42,
+      "premium_pct": 95.0,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "01992"
+    },
+    {
+      "file": "02083_2021-10-18.pdf",
+      "status": "parsed",
+      "text_length": 2191,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "02083"
+    },
+    {
+      "file": "02115_2024-12-19.pdf",
+      "status": "parsed",
+      "text_length": 4748,
+      "pages": 6,
+      "offeror": "MayAir HK Holdings Limited",
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "02115"
+    },
+    {
+      "file": "02148_2024-12-27.pdf",
+      "status": "parsed",
+      "text_length": 40024,
+      "pages": 57,
+      "price_per_share": 4.2,
+      "premium_pct": 34.36,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "02148"
+    },
+    {
+      "file": "02207_2024-11-22.pdf",
+      "status": "parsed",
+      "text_length": 17769,
+      "pages": 25,
+      "premium_pct": 15.38,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "02207"
+    },
+    {
+      "file": "02217_2025-05-09.pdf",
+      "status": "parsed",
+      "text_length": 3078,
+      "pages": 4,
+      "legal_basis": "Section 673 (HK CO)",
+      "stock_code": "02217"
+    },
+    {
+      "file": "02277_2020-11-09.pdf",
+      "status": "parsed",
+      "text_length": 3919,
+      "pages": 5,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "02277"
+    },
+    {
+      "file": "02292_2025-09-10.pdf",
+      "status": "parsed",
+      "text_length": 4332,
+      "pages": 8,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "02292"
+    },
+    {
+      "file": "02300_2020-12-23.pdf",
+      "status": "parsed",
+      "text_length": 3538,
+      "pages": 5,
+      "stock_code": "02300"
+    },
+    {
+      "file": "02303_2020-09-30.pdf",
+      "status": "parsed",
+      "text_length": 28277,
+      "pages": 36,
+      "premium_pct": 9.6,
+      "offeror": "山東黃金A股",
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "02303"
+    },
+    {
+      "file": "02319_2022-12-14.pdf",
+      "status": "parsed",
+      "text_length": 2327,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "02319"
+    },
+    {
+      "file": "02398_2021-12-09.pdf",
+      "status": "parsed",
+      "text_length": 2144,
+      "pages": 4,
+      "stock_code": "02398"
+    },
+    {
+      "file": "02686_2023-07-10.pdf",
+      "status": "parsed",
+      "text_length": 4149,
+      "pages": 6,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "02686"
+    },
+    {
+      "file": "02788_2021-10-15.pdf",
+      "status": "parsed",
+      "text_length": 20563,
+      "pages": 27,
+      "premium_pct": 54.4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "02788"
+    },
+    {
+      "file": "03308_2023-10-04.pdf",
+      "status": "parsed",
+      "text_length": 3137,
+      "pages": 5,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "03308"
+    },
+    {
+      "file": "03326_2025-08-29.pdf",
+      "status": "parsed",
+      "text_length": 1805,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "03326"
+    },
+    {
+      "file": "03331_2024-08-15.pdf",
+      "status": "parsed",
+      "text_length": 1787,
+      "pages": 3,
+      "stock_code": "03331"
+    },
+    {
+      "file": "03358_2021-10-04.pdf",
+      "status": "parsed",
+      "text_length": 2258,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "03358"
+    },
+    {
+      "file": "03386_2016-06-21.pdf",
+      "status": "parsed",
+      "text_length": 2322,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "03386"
+    },
+    {
+      "file": "03608_2023-09-21.pdf",
+      "status": "parsed",
+      "text_length": 3241,
+      "pages": 5,
+      "stock_code": "03608"
+    },
+    {
+      "file": "03663_2021-07-05.pdf",
+      "status": "parsed",
+      "text_length": 2106,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "03663"
+    },
+    {
+      "file": "03668_2016-09-30.pdf",
+      "status": "parsed",
+      "text_length": 1991,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "03668"
+    },
+    {
+      "file": "03799_2023-08-30.pdf",
+      "status": "parsed",
+      "text_length": 2357,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "03799"
+    },
+    {
+      "file": "03966_2020-09-04.pdf",
+      "status": "parsed",
+      "text_length": 1632,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "03966"
+    },
+    {
+      "file": "03992_2021-10-06.pdf",
+      "status": "parsed",
+      "text_length": 1919,
+      "pages": 3,
+      "stock_code": "03992"
+    },
+    {
+      "file": "06139_2020-09-25.pdf",
+      "status": "parsed",
+      "text_length": 4322,
+      "pages": 6,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "06139"
+    },
+    {
+      "file": "06166_2022-12-06.pdf",
+      "status": "parsed",
+      "text_length": 1913,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "06166"
+    },
+    {
+      "file": "06638_2025-11-20.pdf",
+      "status": "parsed",
+      "text_length": 2850,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "06638"
+    },
+    {
+      "file": "06819_2024-04-25.pdf",
+      "status": "parsed",
+      "text_length": 3287,
+      "pages": 5,
+      "stock_code": "06819"
+    },
+    {
+      "file": "08105_2020-01-29.pdf",
+      "status": "parsed",
+      "text_length": 21185,
+      "pages": 28,
+      "price_per_share": 0.48,
+      "premium_pct": 12.5,
+      "stock_code": "08105"
+    },
+    {
+      "file": "08231_2021-12-30.pdf",
+      "status": "parsed",
+      "text_length": 2055,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "08231"
+    },
+    {
+      "file": "08255_2022-11-25.pdf",
+      "status": "parsed",
+      "text_length": 3018,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "08255"
+    },
+    {
+      "file": "08257_2025-11-14.pdf",
+      "status": "parsed",
+      "text_length": 22374,
+      "pages": 30,
+      "price_per_share": 0.131,
+      "premium_pct": 87.0,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "08257"
+    },
+    {
+      "file": "08346_2020-12-16.pdf",
+      "status": "parsed",
+      "text_length": 6806,
+      "pages": 10,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "08346"
+    },
+    {
+      "file": "08353_2025-06-04.pdf",
+      "status": "parsed",
+      "text_length": 4907,
+      "pages": 6,
+      "stock_code": "08353"
+    },
+    {
+      "file": "08405_2024-12-23.pdf",
+      "status": "parsed",
+      "text_length": 1725,
+      "pages": 3,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "08405"
+    },
+    {
+      "file": "08609_2024-12-17.pdf",
+      "status": "parsed",
+      "text_length": 4802,
+      "pages": 6,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "08609"
+    },
+    {
+      "file": "09956_2025-12-04.pdf",
+      "status": "parsed",
+      "text_length": 2835,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "09956"
+    },
+    {
+      "file": "09997_2025-12-08.pdf",
+      "status": "parsed",
+      "text_length": 3287,
+      "pages": 4,
+      "legal_basis": "Section 86 (Cayman)",
+      "stock_code": "09997"
+    }
+  ]
+}
