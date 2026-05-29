@@ -1,0 +1,1045 @@
+{
+  "total": 126,
+  "stats": {
+    "price": 100,
+    "premium": 105,
+    "close": 102,
+    "voting": 2,
+    "legal": 108
+  },
+  "results": [
+    {
+      "code": "00011",
+      "text_len": 27433,
+      "premium": 30.3,
+      "last_close": 119.0,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "及裨益"
+    },
+    {
+      "code": "00015",
+      "text_len": 17632,
+      "price": 0.9,
+      "premium": 80.0,
+      "last_close": 0.5,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "(i)要約人擁有49.80%；"
+    },
+    {
+      "code": "00019",
+      "text_len": 13941,
+      "premium": 63.6,
+      "last_close": 44.0,
+      "voting": 63.97,
+      "legal": "Section 673 (HK CO)"
+    },
+    {
+      "code": "00020",
+      "text_len": 33739,
+      "price": 71.9,
+      "premium": 52.2,
+      "last_close": 1237.0,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "以下各 項組成的建議事項："
+    },
+    {
+      "code": "00043",
+      "text_len": 20907,
+      "price": 0.96,
+      "premium": 19.79,
+      "last_close": 0.96,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "伊藤忠商事"
+    },
+    {
+      "code": "00047",
+      "text_len": 33528,
+      "premium": 73.9,
+      "last_close": 0.046,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "執行董事兼非財團要約人一致行動人士成 員黃國英先生持有；及"
+    },
+    {
+      "code": "00054",
+      "text_len": 23191,
+      "premium": 46.7,
+      "last_close": 26.45,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "計劃股東"
+    },
+    {
+      "code": "00056",
+      "text_len": 22562,
+      "price": 0.42,
+      "premium": 34.3,
+      "last_close": 1.43,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "(i)聯合集團系公司之內部現金資源；及"
+    },
+    {
+      "code": "00161",
+      "text_len": 22346,
+      "price": 9.0,
+      "premium": 29.12,
+      "last_close": 2.2,
+      "offeror": "中國國際金融香港證券有限公司代表中航國際提出 收購本公司全部已發行H 股 的自願有條件要約；"
+    },
+    {
+      "code": "00170",
+      "text_len": 13928,
+      "price": 6.8,
+      "premium": 61.5,
+      "last_close": 4.21,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "要約人以現金就每股註銷 股份向各計劃股東支付之註銷價；"
+    },
+    {
+      "code": "00190",
+      "text_len": 18511,
+      "price": 8.0,
+      "premium": 120.39,
+      "last_close": 3.63,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "(i)要約人擁有約32.17%及"
+    },
+    {
+      "code": "00207",
+      "text_len": 17329,
+      "price": 2932454433.0,
+      "premium": 67.57,
+      "last_close": 0.37,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "控股股東全資擁有"
+    },
+    {
+      "code": "00208",
+      "text_len": 18429,
+      "price": 1.5,
+      "premium": 61.29,
+      "last_close": 0.93,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "廖廣生先生、徐尉玲博士及Teo Geok Tien Maurice教授"
+    },
+    {
+      "code": "00221",
+      "text_len": 6701,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "所有易易壹金融獨立非執行董事"
+    },
+    {
+      "code": "00226",
+      "text_len": 35711,
+      "price": 0.14,
+      "premium": 57.6,
+      "last_close": 0.46,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "要約人以現金支付予計劃股東；及"
+    },
+    {
+      "code": "00273",
+      "text_len": 27165,
+      "price": 0.0338,
+      "premium": 20.7,
+      "last_close": 0.028,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "Red Emerald Capital Fund II擔保及"
+    },
+    {
+      "code": "00281",
+      "text_len": 27429,
+      "price": 0.4,
+      "premium": 62.5,
+      "last_close": 0.58,
+      "legal": "Section 673 (HK CO)"
+    },
+    {
+      "code": "00283",
+      "text_len": 1744
+    },
+    {
+      "code": "00319",
+      "text_len": 19952,
+      "price": 3.01,
+      "premium": 27.54,
+      "last_close": 2.36,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "本集團兩名長期戰略業務夥伴兼客戶Vald Birn 與Yanmar 及曹先生與何氏股東"
+    },
+    {
+      "code": "00368",
+      "text_len": 16073,
+      "price": 2.7,
+      "premium": 49.2,
+      "last_close": 1.8,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "招商局能源運輸股份有限公司"
+    },
+    {
+      "code": "00373",
+      "text_len": 22562,
+      "price": 0.42,
+      "premium": 34.3,
+      "last_close": 1.43,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "(i)聯合集團系公司之內部現金資源；及"
+    },
+    {
+      "code": "00382",
+      "text_len": 13776,
+      "price": 1.58,
+      "premium": 30.4,
+      "last_close": 1.58,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "要約人以現金就每股 計劃股份向各計劃股東支付之註銷價；"
+    },
+    {
+      "code": "00445",
+      "text_len": 32748,
+      "price": 0.221,
+      "premium": 20.36,
+      "last_close": 0.221,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "聯席要約人透過計劃安排 將中集天達控股有限公司私有化之建議"
+    },
+    {
+      "code": "00459",
+      "text_len": 18108,
+      "premium": 77.33,
+      "last_close": 0.075,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "黃建業先生持有；"
+    },
+    {
+      "code": "00469",
+      "text_len": 18309,
+      "price": 0.6,
+      "premium": 79.1,
+      "last_close": 0.335,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人透過協議安排 將凱普松國際電子有限公司私有化的建議事項"
+    },
+    {
+      "code": "00477",
+      "text_len": 17625,
+      "price": 2.17,
+      "premium": 24.9,
+      "last_close": 2.17,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人 透過協議計劃 將奧普集團控股有限公司私有化 之建議"
+    },
+    {
+      "code": "00494",
+      "text_len": 27251,
+      "premium": 150.0,
+      "last_close": 0.5,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "要約人全資擁有；及"
+    },
+    {
+      "code": "00503",
+      "text_len": 18065,
+      "price": 1.8,
+      "premium": 26.76,
+      "last_close": 1.42,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "國泰國際醫藥生產 及銷售"
+    },
+    {
+      "code": "00531",
+      "text_len": 21540,
+      "price": 0.48,
+      "premium": 50.0,
+      "last_close": 0.32,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "郭明鑑先生、劉紹基先生、吳綏宇先生及林先生"
+    },
+    {
+      "code": "00566",
+      "text_len": 22064,
+      "price": 5.0,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "於截至本聯合公佈日期根據認購協議及其補充協議發行第二及第 三批認購股份之條件尚未達成"
+    },
+    {
+      "code": "00569",
+      "text_len": 25675,
+      "price": 1.5,
+      "premium": 11.94,
+      "last_close": 1.21,
+      "legal": "Section 86 (Cayman)"
+    },
+    {
+      "code": "00589",
+      "text_len": 13120,
+      "premium": 50.2,
+      "last_close": 2.73,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "陳啟泰先生持有1.70%及陳漢傑先生持有0.78% – 9 – 緊隨建議事項實行後 附註："
+    },
+    {
+      "code": "00592",
+      "text_len": 29375,
+      "price": 0.108,
+      "premium": 22.73,
+      "last_close": 0.54,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "於所有適用百分比率"
+    },
+    {
+      "code": "00606",
+      "text_len": 23120,
+      "price": 4.25,
+      "premium": 34.07,
+      "last_close": 3.17,
+      "legal": "Section 673 (HK CO)"
+    },
+    {
+      "code": "00638",
+      "text_len": 1616,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "RESPLENDENT GLOBAL LIMITED 根據公司法第99條以協議安排方式 將建溢集團有限公司私有化；"
+    },
+    {
+      "code": "00647",
+      "text_len": 14804,
+      "price": 0.146,
+      "premium": 91.78,
+      "last_close": 0.146,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "1,624,000,000股股份組成；"
+    },
+    {
+      "code": "00665",
+      "text_len": 31059,
+      "price": 1e-05,
+      "premium": 114.08,
+      "last_close": 0.71,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "要約人以協議安排方式 將海通國際證券集團有限公司私有化之附帶前提條件之建議；"
+    },
+    {
+      "code": "00668",
+      "text_len": 29993,
+      "price": 0.35,
+      "premium": 78.57,
+      "last_close": 0.196,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "銀邦及薛先生合共擁有100.00%；及"
+    },
+    {
+      "code": "00699",
+      "text_len": 3096,
+      "price": 4.0,
+      "offeror": "合資格股東持有的本公司全部已發行股份以及 註銷本公司所有尚未行使認股權"
+    },
+    {
+      "code": "00735",
+      "text_len": 23874,
+      "price": 5.45,
+      "premium": 41.9,
+      "last_close": 3.84,
+      "legal": "Section 673 (HK CO)"
+    },
+    {
+      "code": "00800",
+      "text_len": 22400,
+      "price": 0.01,
+      "premium": 162.77,
+      "last_close": 0.137,
+      "voting": 80.2,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "2,772,834,628股股份組成；"
+    },
+    {
+      "code": "00801",
+      "text_len": 23307,
+      "price": 0.62,
+      "premium": 41.94,
+      "last_close": 0.62,
+      "legal": "Section 86 (Cayman)"
+    },
+    {
+      "code": "00817",
+      "text_len": 39887,
+      "price": 2.4,
+      "premium": 30.43,
+      "last_close": 1.84,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "中國金茂全權酌情全部或部分豁免"
+    },
+    {
+      "code": "00877",
+      "text_len": 38129,
+      "price": 6.5,
+      "premium": 23.57,
+      "last_close": 5.26,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "有關當局給予或向有關 當局作出"
+    },
+    {
+      "code": "00906",
+      "text_len": 20648,
+      "price": 6.87,
+      "premium": 32.1,
+      "last_close": 6.48,
+      "offeror": "本聯合公告日期起至要約結束之日止"
+    },
+    {
+      "code": "00908",
+      "text_len": 15989,
+      "price": 3.06,
+      "premium": 37.84,
+      "last_close": 2.22,
+      "legal": "Section 99 (Bermuda)"
+    },
+    {
+      "code": "00917",
+      "text_len": 6380
+    },
+    {
+      "code": "00925",
+      "text_len": 23153,
+      "premium": 250.0,
+      "last_close": 0.04,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "皓明控股有限公司根據公司法第99條 以計劃安排方式私有化北京建設"
+    },
+    {
+      "code": "00933",
+      "text_len": 7831,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "非凡領越有限公司"
+    },
+    {
+      "code": "00935",
+      "text_len": 3269,
+      "price": 1.28,
+      "offeror": "要約人支付予本公司"
+    },
+    {
+      "code": "00963",
+      "text_len": 24990,
+      "price": 14.3,
+      "premium": 13.99,
+      "last_close": 14.3,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "其授出或獲其作出"
+    },
+    {
+      "code": "00982",
+      "text_len": 20222,
+      "price": 1675798000.0,
+      "premium": 30.63,
+      "last_close": 0.222,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "鏵金投資有限公司以協議安排方式 將華發物業服務集團有限公司私有化之建議；"
+    },
+    {
+      "code": "00985",
+      "text_len": 14338,
+      "price": 1.0,
+      "premium": 61.29,
+      "last_close": 0.62,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "以下各項擔保"
+    },
+    {
+      "code": "00993",
+      "text_len": 30183,
+      "price": 0.37,
+      "premium": 36.45,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "及裨益」一節「"
+    },
+    {
+      "code": "00999",
+      "text_len": 32019,
+      "price": 3.0,
+      "premium": 54.6,
+      "last_close": 1.94,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "要約人以協議安排方式將 I.T LIMITED私有化 之附有先決條件之建議"
+    },
+    {
+      "code": "01006",
+      "text_len": 18683,
+      "price": 3.6,
+      "premium": 16.4,
+      "last_close": 3.6,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "SANXING TRADE CO., LTD. 以協議安排方式 將長壽花食品股份有限公司私有化"
+    },
+    {
+      "code": "01031",
+      "text_len": 22520,
+      "price": 0.3,
+      "premium": 47.78,
+      "last_close": 0.203,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "ACTIVE DYNAMIC LIMITED 將金利豐金融集團有限公司 私有化；"
+    },
+    {
+      "code": "01089",
+      "text_len": 30044,
+      "price": 3.3219,
+      "premium": 30.27,
+      "last_close": 2.55,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人全資擁有；及"
+    },
+    {
+      "code": "01111",
+      "text_len": 38528,
+      "price": 20.8,
+      "premium": 51.2,
+      "last_close": 13.76,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "要約人一致行動人士"
+    },
+    {
+      "code": "01135",
+      "text_len": 22271,
+      "price": 10.22,
+      "premium": 23.43,
+      "last_close": 8.28,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "要約人全資擁有；及"
+    },
+    {
+      "code": "01136",
+      "text_len": 23310,
+      "price": 3.6,
+      "premium": 38.5,
+      "last_close": 36.45,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "本公司全體非執行董事及獨立非執行董事"
+    },
+    {
+      "code": "01151",
+      "text_len": 15877,
+      "price": 18.07,
+      "premium": 70.47,
+      "last_close": 12.66,
+      "offeror": "於建滔的最高適用百分比率"
+    },
+    {
+      "code": "01169",
+      "text_len": 114800,
+      "price": 1.95,
+      "premium": 44.2,
+      "last_close": 21.85,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "海爾智家股份有限公司以協議安排的方式 將海爾電器集團有限公司私有化之 附有先決條件之方案"
+    },
+    {
+      "code": "01197",
+      "text_len": 17816,
+      "price": 2.31,
+      "premium": 8.23,
+      "last_close": 2.26,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約方透過協議計劃 將中國恒石基業有限公司私有化的建議"
+    },
+    {
+      "code": "01212",
+      "text_len": 1442,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "於需要更多時間"
+    },
+    {
+      "code": "01249",
+      "text_len": 25498,
+      "price": 12.0,
+      "premium": 19.0,
+      "last_close": 10.08,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人全資擁有；及"
+    },
+    {
+      "code": "01275",
+      "text_len": 1546
+    },
+    {
+      "code": "01297",
+      "text_len": 20628,
+      "price": 0.33,
+      "premium": 29.41,
+      "last_close": 0.255,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "本公司發行 的附帶認購權或可轉換為股份的有關證券"
+    },
+    {
+      "code": "01317",
+      "text_len": 2046
+    },
+    {
+      "code": "01329",
+      "text_len": 25939,
+      "price": 0.85,
+      "premium": 46.55,
+      "last_close": 0.58,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人以協議安排 將首創鉅大有限公司私有化之附帶條件之建議"
+    },
+    {
+      "code": "01337",
+      "text_len": 47480,
+      "price": 2.82,
+      "premium": 55.8,
+      "last_close": 2.67,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人以協議安排方式將 雷蛇私有化之附有先決條件之建議"
+    },
+    {
+      "code": "01366",
+      "text_len": 7359,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "於："
+    },
+    {
+      "code": "01430",
+      "text_len": 51478,
+      "price": 2.5,
+      "premium": 2.88,
+      "last_close": 2.43,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人透過安排計劃將 蘇創燃氣股份有限公司私有化之建議"
+    },
+    {
+      "code": "01438",
+      "text_len": 29214,
+      "price": 3.0,
+      "premium": 37.0,
+      "last_close": 2.45,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "並無於建議擁有權益之全體非執行董事"
+    },
+    {
+      "code": "01469",
+      "text_len": 1839,
+      "legal": "Section 86 (Cayman)"
+    },
+    {
+      "code": "01492",
+      "text_len": 3345,
+      "price": 1.132,
+      "offeror": "中信里昂證券有限公司代表要約人提出強制性有條件現金要約以收 購本公司全部已發行股份"
+    },
+    {
+      "code": "01639",
+      "text_len": 32039,
+      "price": 1.82,
+      "premium": 15.19,
+      "last_close": 1.58,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "聯席要約人根據公司條例第673條附前提條件 以協議安排方式將安捷利實業有限公司私有化之建議 及"
+    },
+    {
+      "code": "01649",
+      "text_len": 25884,
+      "price": 1.8,
+      "premium": 55.17,
+      "last_close": 3.0,
+      "offeror": "於（與合 併相關的）合併條件有別於"
+    },
+    {
+      "code": "01665",
+      "text_len": 37657,
+      "price": 0.93,
+      "premium": 45.3,
+      "last_close": 0.8,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "並非聯合要約人一致行動人士的本公司獨立非執行董事"
+    },
+    {
+      "code": "01700",
+      "text_len": 14990,
+      "price": 2.3,
+      "premium": 63.1,
+      "last_close": 1.41,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "於資本減少而令本公司賬簿上產生的儲備將用於按面值悉數繳足 向要約人所發行的新股份"
+    },
+    {
+      "code": "01768",
+      "text_len": 17151,
+      "price": 1.78,
+      "premium": 2.3,
+      "last_close": 1.58,
+      "legal": "Section 99 (Bermuda)",
+      "offeror": "應侯榮先生"
+    },
+    {
+      "code": "01787",
+      "text_len": 28120,
+      "price": 19.08,
+      "premium": 9.99,
+      "last_close": 3.15,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "契 諾擔保人之一柯希平先生擁有的公司所抵押的現金存款"
+    },
+    {
+      "code": "01806",
+      "text_len": 48536,
+      "price": 3.5,
+      "premium": 26.81,
+      "last_close": 2.76,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人透過計劃安排將 滙付天下有限公司除牌之建議"
+    },
+    {
+      "code": "01828",
+      "text_len": 16249,
+      "premium": 37.55,
+      "last_close": 2.69,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "華僑永亨銀行有限公司*"
+    },
+    {
+      "code": "01880",
+      "text_len": 24041,
+      "price": 6.3,
+      "premium": 19.54,
+      "last_close": 5.27,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人提出 通過協議計劃將百麗國際控股有限公司私有化的建議"
+    },
+    {
+      "code": "01968",
+      "text_len": 18792,
+      "price": 1.92,
+      "premium": 35.4,
+      "last_close": 2.35,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人透過協議計劃 將匹克體育用品有限公司私有化"
+    },
+    {
+      "code": "01989",
+      "text_len": 20861,
+      "price": 0.89,
+      "premium": 0.68,
+      "last_close": 0.9,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "全體獨立非執行董事"
+    },
+    {
+      "code": "01992",
+      "text_len": 30869,
+      "price": 4.0,
+      "premium": 95.0,
+      "last_close": 4.0,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "合計持有 於本公告日期不少於1%的已發行股份"
+    },
+    {
+      "code": "02083",
+      "text_len": 32721,
+      "price": 1.7,
+      "premium": 57.4,
+      "last_close": 1.08,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "新現代家居有限公司以協議安排方式將大自然家居控股有限公司 私有化之建議"
+    },
+    {
+      "code": "02115",
+      "text_len": 33644,
+      "price": 0.25,
+      "premium": 25.0,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "全體獨立非執行董事"
+    },
+    {
+      "code": "02148",
+      "text_len": 40581,
+      "price": 5.6,
+      "premium": 34.36,
+      "last_close": 4.2,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "全體獨立非執行董事方和先生、顧炯先生及檀文先生"
+    },
+    {
+      "code": "02207",
+      "text_len": 17545,
+      "price": 0.6,
+      "premium": 15.38,
+      "last_close": 0.52,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人以協議安排方式 將融信服務集團股份有限公司私有化"
+    },
+    {
+      "code": "02217",
+      "text_len": 32372,
+      "price": 1.58,
+      "premium": 75.56,
+      "last_close": 0.9,
+      "legal": "Section 673 (HK CO)",
+      "offeror": "盧國榮先生、李國明先生及楊耀强先 生"
+    },
+    {
+      "code": "02277",
+      "text_len": 30183,
+      "price": 0.37,
+      "premium": 36.45,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "及裨益」一節「"
+    },
+    {
+      "code": "02292",
+      "text_len": 22425,
+      "price": 0.78,
+      "premium": 30.0,
+      "last_close": 0.6,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人 根據開曼群島公司法第86條 以計劃安排方式 私有化晉安實業有限公司"
+    },
+    {
+      "code": "02300",
+      "text_len": 3546,
+      "price": 2.12,
+      "offeror": "公眾人士"
+    },
+    {
+      "code": "02303",
+      "text_len": 28120,
+      "price": 19.08,
+      "premium": 9.99,
+      "last_close": 3.15,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "契 諾擔保人之一柯希平先生擁有的公司所抵押的現金存款"
+    },
+    {
+      "code": "02319",
+      "text_len": 49841,
+      "price": 1.2,
+      "premium": 160.9,
+      "last_close": 0.866,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "於就蒙牛而言低溫業務合營公司收購案的所有適用百分比率"
+    },
+    {
+      "code": "02398",
+      "text_len": 23007,
+      "price": 222312000.0,
+      "premium": 50.0,
+      "last_close": 1.0,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "吳女士持有之163,800股股份"
+    },
+    {
+      "code": "02686",
+      "text_len": 19370,
+      "price": 1.85,
+      "premium": 10.1,
+      "last_close": 1.68,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "出席股東特別大會及於會上投票"
+    },
+    {
+      "code": "02788",
+      "text_len": 20616,
+      "price": 0.88,
+      "premium": 54.4,
+      "last_close": 0.57,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "本公司發行的附帶認購權或可轉換為股份的有關證券"
+    },
+    {
+      "code": "03308",
+      "text_len": 24434,
+      "price": 6.88,
+      "premium": 40.41,
+      "last_close": 4.21,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人以入賬列作繳足 GEICO所持100股未繳股款"
+    },
+    {
+      "code": "03326",
+      "text_len": 25476,
+      "price": 0.25,
+      "premium": 61.29,
+      "last_close": 0.155,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人以計劃安排方式 將保發集團國際控股有限公司私有化"
+    },
+    {
+      "code": "03331",
+      "text_len": 6018,
+      "price": 23.5
+    },
+    {
+      "code": "03358",
+      "text_len": 23123,
+      "price": 3.45,
+      "premium": 27.0,
+      "last_close": 3.45,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "（其中包括）以下 各項予以抵押："
+    },
+    {
+      "code": "03386",
+      "text_len": 25460,
+      "price": 3.4,
+      "premium": 31.76,
+      "last_close": 3.4,
+      "legal": "Section 86 (Cayman)"
+    },
+    {
+      "code": "03608",
+      "text_len": 19751,
+      "price": 1.0,
+      "premium": 58.7,
+      "last_close": 0.63,
+      "offeror": "全體獨立非執行董事"
+    },
+    {
+      "code": "03663",
+      "text_len": 33184,
+      "price": 0.8,
+      "premium": 17.6,
+      "last_close": 0.68,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "陳嬌女士"
+    },
+    {
+      "code": "03668",
+      "text_len": 1957,
+      "legal": "Section 86 (Cayman)"
+    },
+    {
+      "code": "03799",
+      "text_len": 22304,
+      "price": 3.75,
+      "premium": 37.87,
+      "last_close": 2.72,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "融世國際投資有限公司透過計劃 安排方式私有化達利食品集團有限公司的建議"
+    },
+    {
+      "code": "03966",
+      "text_len": 14625,
+      "price": 0.0,
+      "premium": 27.5,
+      "last_close": 2.04,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "於該建議中並無直接或間接權益的全體非執行董事"
+    },
+    {
+      "code": "03992",
+      "text_len": 3280,
+      "offeror": "公眾人士"
+    },
+    {
+      "code": "06139",
+      "text_len": 28030,
+      "price": 4.8,
+      "premium": 30.4,
+      "last_close": 3.68,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "計劃股份合訂單位組成的單位；及"
+    },
+    {
+      "code": "06166",
+      "text_len": 39887,
+      "price": 2.4,
+      "premium": 30.43,
+      "last_close": 1.84,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "中國金茂全權酌情全部或部分豁免"
+    },
+    {
+      "code": "06638",
+      "text_len": 30270,
+      "price": 2.068,
+      "premium": 72.33,
+      "last_close": 1.69,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "本公司全體非執行董事"
+    },
+    {
+      "code": "06819",
+      "text_len": 48707,
+      "price": 4.07,
+      "premium": 19.2,
+      "last_close": 3.41,
+      "offeror": "購買價"
+    },
+    {
+      "code": "08105",
+      "text_len": 20799,
+      "price": 0.54,
+      "premium": 12.5,
+      "last_close": 0.48,
+      "offeror": "要約文件寄發起計不 可維持四"
+    },
+    {
+      "code": "08231",
+      "text_len": 1943,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "於需要更多時間"
+    },
+    {
+      "code": "08255",
+      "text_len": 21078,
+      "price": 0.1,
+      "premium": 28.2,
+      "last_close": 0.078,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人 以協議安排方式將神州數字新金融科技集團私有化之建議；"
+    },
+    {
+      "code": "08257",
+      "text_len": 22702,
+      "price": 0.245,
+      "premium": 87.0,
+      "last_close": 0.131,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "； (viii)訂立、變更或修訂與關連人士"
+    },
+    {
+      "code": "08346",
+      "text_len": 19901,
+      "price": 0.0855,
+      "premium": 50.0,
+      "last_close": 0.057,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "要約人以計劃安排方式 將創新電子控股有限公司私有化"
+    },
+    {
+      "code": "08353",
+      "text_len": 2303,
+      "offeror": "MANAGEMENT REPORTS INTERNATIONAL PTE LTD以協議 安排方式將安科系統有限公司私有化"
+    },
+    {
+      "code": "08405",
+      "text_len": 19436,
+      "premium": 14.75,
+      "last_close": 0.61,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "其授出或向其作出"
+    },
+    {
+      "code": "08609",
+      "text_len": 32745,
+      "price": 1.103,
+      "premium": 125.1,
+      "last_close": 0.49,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "BETAGRO FOODS"
+    },
+    {
+      "code": "09956",
+      "text_len": 64920,
+      "price": 12.18,
+      "premium": 48.54,
+      "last_close": 9.4,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "CELESTIA BIDCO LIMITED 將安能物流集團有限公司除牌的附先決條件之提案"
+    },
+    {
+      "code": "09997",
+      "text_len": 2943,
+      "legal": "Section 86 (Cayman)",
+      "offeror": "於需要額外時間以"
+    }
+  ]
+}

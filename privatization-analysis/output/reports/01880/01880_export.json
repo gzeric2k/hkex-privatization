@@ -1,0 +1,31 @@
+{
+  "stock_code": "01880",
+  "company_name": "Belle International Holdings Limited",
+  "company_name_cn": "百丽国际控股有限公司",
+  "industry": "零售/鞋类",
+  "offeror": "Muse Holdings-B Inc. (Hillhouse Capital + CDH Investments + Management)",
+  "announcement_date": "2017-04-28",
+  "suspension_date": "2017-04-18",
+  "court_meeting_date": "2017-07-17",
+  "effective_date": "2017-07-25",
+  "delisting_date": "2017-07-27",
+  "offer_price_hkd": 6.3,
+  "last_close_price_hkd": 5.27,
+  "premium_pct": 19.5,
+  "total_value_hkd_billion": 531.35,
+  "method": "Scheme of Arrangement (Section 86, Companies Law of Cayman Islands)",
+  "status": "Completed",
+  "voting_approval_pct": 98.0,
+  "conditions_text": "Approval by 75% of independent shareholders; not more than 10% of votes反对",
+  "notes": "One of the largest privatizations in HK history. ~98% approval from independent shareholders.",
+  "raw_data": "{\"stock_code\": \"01880\", \"company_name\": \"Belle International Holdings Limited\", \"company_name_cn\": \"百丽国际控股有限公司\", \"industry\": \"零售/鞋类\", \"offeror\": \"Muse Holdings-B Inc. (Hillhouse Capital + CDH Investments + Management)\", \"announcement_date\": \"2017-04-28\", \"suspension_date\": \"2017-04-18\", \"court_meeting_date\": \"2017-07-17\", \"effective_date\": \"2017-07-25\", \"delisting_date\": \"2017-07-27\", \"offer_price_hkd\": 6.3, \"last_close_price_hkd\": 5.27, \"premium_pct\": 19.5, \"total_value_hkd_billion\": 531.35, \"method\": \"Scheme of Arrangement (Section 86, Companies Law of Cayman Islands)\", \"status\": \"Completed\", \"voting_approval_pct\": 98.0, \"conditions\": \"Approval by 75% of independent shareholders; not more than 10% of votes反对\", \"pdfs\": {\"Joint Announcement\": \"https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0428/ltn20170428843.pdf\", \"Scheme Document\": \"https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0628/ltn20170628381.pdf\"}, \"notes\": \"One of the largest privatizations in HK history. ~98% approval from independent shareholders.\"}",
+  "created_at": "2026-05-29 09:07:02",
+  "updated_at": "2026-05-29 09:07:02",
+  "conditions": "Approval by 75% of independent shareholders; not more than 10% of votes反对",
+  "pdfs": {
+    "Joint Announcement": "https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0428/ltn20170428843.pdf",
+    "Scheme Document": "https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0628/ltn20170628381.pdf"
+  },
+  "analysis_runs": [],
+  "price_history": []
+}

@@ -1,0 +1,3730 @@
+[
+  {
+    "stock_code": "00009",
+    "stock_name": "金奧國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2026-01-30 ~ 2026-01-30"
+  },
+  {
+    "stock_code": "00011",
+    "stock_name": "恒生銀行<br/>恒生銀行－Ｒ",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2025-10-09 ~ 2026-01-26"
+  },
+  {
+    "stock_code": "00015",
+    "stock_name": "盈信控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2020-07-02 ~ 2020-10-21"
+  },
+  {
+    "stock_code": "00019",
+    "stock_name": "太古股份公司Ａ<br/>太古股份公司Ｂ",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2018-06-10 ~ 2018-11-29"
+  },
+  {
+    "stock_code": "00020",
+    "stock_name": "會德豐",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2020-02-27 ~ 2020-07-23"
+  },
+  {
+    "stock_code": "00024",
+    "stock_name": "寶威控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-08-09 ~ 2021-08-09"
+  },
+  {
+    "stock_code": "00043",
+    "stock_name": "卜蜂國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 6,
+    "date_range": "2021-09-30 ~ 2022-01-14"
+  },
+  {
+    "stock_code": "00044",
+    "stock_name": "香港飛機工程",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2018-06-29 ~ 2018-06-29"
+  },
+  {
+    "stock_code": "00047",
+    "stock_name": "合興集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2021-09-06 ~ 2022-01-26"
+  },
+  {
+    "stock_code": "00053",
+    "stock_name": "國浩集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2018-07-02 ~ 2018-11-01"
+  },
+  {
+    "stock_code": "00054",
+    "stock_name": "合和實業",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 12,
+    "date_range": "2018-12-05 ~ 2019-05-02"
+  },
+  {
+    "stock_code": "00056",
+    "stock_name": "聯合地產（香港）",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 18,
+    "date_range": "2016-04-18 ~ 2020-11-25"
+  },
+  {
+    "stock_code": "00067",
+    "stock_name": "旭光高新材料",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-05-30 ~ 2022-05-30"
+  },
+  {
+    "stock_code": "00068",
+    "stock_name": "利興發展",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2021-08-27 ~ 2022-10-13"
+  },
+  {
+    "stock_code": "00073",
+    "stock_name": "亞洲果業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 10,
+    "date_range": "2019-09-16 ~ 2020-07-31"
+  },
+  {
+    "stock_code": "00098",
+    "stock_name": "興發鋁業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2016-09-22 ~ 2017-05-17"
+  },
+  {
+    "stock_code": "00100",
+    "stock_name": "白馬戶外媒體",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 8,
+    "date_range": "2020-03-31 ~ 2021-09-28"
+  },
+  {
+    "stock_code": "00102",
+    "stock_name": "凱升控股",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-08-18 ~ 2025-08-18"
+  },
+  {
+    "stock_code": "00109",
+    "stock_name": "天成國際",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-04-29 ~ 2022-04-29"
+  },
+  {
+    "stock_code": "00112",
+    "stock_name": "勒泰集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-08-12 ~ 2022-08-12"
+  },
+  {
+    "stock_code": "00113",
+    "stock_name": "迪生創建",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2025-04-29 ~ 2025-07-18"
+  },
+  {
+    "stock_code": "00118",
+    "stock_name": "大同機械",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 11,
+    "date_range": "2020-12-11 ~ 2021-06-18"
+  },
+  {
+    "stock_code": "00121",
+    "stock_name": "卜蜂蓮花",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2019-06-19 ~ 2019-10-25"
+  },
+  {
+    "stock_code": "00123",
+    "stock_name": "越秀地產",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2016-01-20 ~ 2016-11-29"
+  },
+  {
+    "stock_code": "00127",
+    "stock_name": "華人置業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2021-10-06 ~ 2021-12-17"
+  },
+  {
+    "stock_code": "00128",
+    "stock_name": "安寧控股",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 5,
+    "date_range": "2023-06-02 ~ 2023-09-26"
+  },
+  {
+    "stock_code": "00141",
+    "stock_name": "天禧海嘉控股",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-04-14 ~ 2023-04-14"
+  },
+  {
+    "stock_code": "00143",
+    "stock_name": "國安國際",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-10-31 ~ 2022-10-31"
+  },
+  {
+    "stock_code": "00153",
+    "stock_name": "中國賽特",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2022-05-17 ~ 2022-11-15"
+  },
+  {
+    "stock_code": "00155",
+    "stock_name": "中國源暢",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-07-25 ~ 2022-07-25"
+  },
+  {
+    "stock_code": "00161",
+    "stock_name": "中航國際控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2019-10-02 ~ 2020-04-17"
+  },
+  {
+    "stock_code": "00170",
+    "stock_name": "中國資本",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 11,
+    "date_range": "2017-07-04 ~ 2017-11-06"
+  },
+  {
+    "stock_code": "00172",
+    "stock_name": "金榜集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-07-29 ~ 2021-07-29"
+  },
+  {
+    "stock_code": "00190",
+    "stock_name": "香港建設（控股）",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 14,
+    "date_range": "2021-01-17 ~ 2021-06-08"
+  },
+  {
+    "stock_code": "00198",
+    "stock_name": "星美控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-12-07 ~ 2020-12-07"
+  },
+  {
+    "stock_code": "00207",
+    "stock_name": "大悅城地產",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2025-07-31 ~ 2025-11-26"
+  },
+  {
+    "stock_code": "00208",
+    "stock_name": "保利達資產",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2021-01-21 ~ 2021-05-24"
+  },
+  {
+    "stock_code": "00221",
+    "stock_name": "易易壹金融",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 4,
+    "date_range": "2020-08-12 ~ 2020-10-16"
+  },
+  {
+    "stock_code": "00226",
+    "stock_name": "力寶",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2025-05-28 ~ 2025-09-23"
+  },
+  {
+    "stock_code": "00230",
+    "stock_name": "五礦地產",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2025-11-13 ~ 2026-03-02"
+  },
+  {
+    "stock_code": "00230",
+    "stock_name": "五礦地產<br/>EXP LEAD B2607",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-10-23 ~ 2025-10-23"
+  },
+  {
+    "stock_code": "00231",
+    "stock_name": "平安證券集團控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2021-01-26 ~ 2022-11-01"
+  },
+  {
+    "stock_code": "00233",
+    "stock_name": "銘源醫療",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-01-22 ~ 2020-01-22"
+  },
+  {
+    "stock_code": "00238",
+    "stock_name": "長興國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2021-10-29 ~ 2022-02-07"
+  },
+  {
+    "stock_code": "00246",
+    "stock_name": "瑞金礦業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-03-31 ~ 2020-03-31"
+  },
+  {
+    "stock_code": "00250",
+    "stock_name": "中國數碼信息",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-10-16 ~ 2023-10-16"
+  },
+  {
+    "stock_code": "00255",
+    "stock_name": "龍記集團",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2023-09-22 ~ 2024-01-31"
+  },
+  {
+    "stock_code": "00263",
+    "stock_name": "高富集團控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2022-10-14 ~ 2022-10-17"
+  },
+  {
+    "stock_code": "00273",
+    "stock_name": "茂宸集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 11,
+    "date_range": "2023-06-11 ~ 2023-11-10"
+  },
+  {
+    "stock_code": "00275",
+    "stock_name": "凱華集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-01-27 ~ 2021-01-27"
+  },
+  {
+    "stock_code": "00278",
+    "stock_name": "華廈置業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-04-08 ~ 2024-04-08"
+  },
+  {
+    "stock_code": "00281",
+    "stock_name": "川河集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2021-01-18 ~ 2021-08-19"
+  },
+  {
+    "stock_code": "00282",
+    "stock_name": "壹傳媒",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-01-04 ~ 2023-01-04"
+  },
+  {
+    "stock_code": "00283",
+    "stock_name": "高銀地產",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 13,
+    "date_range": "2017-03-20 ~ 2017-08-16"
+  },
+  {
+    "stock_code": "00292",
+    "stock_name": "泛海酒店",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2024-06-20 ~ 2024-10-20"
+  },
+  {
+    "stock_code": "00307",
+    "stock_name": "優派能源發展",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-01-05 ~ 2022-01-05"
+  },
+  {
+    "stock_code": "00319",
+    "stock_name": "勤美達國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 10,
+    "date_range": "2017-05-29 ~ 2017-10-04"
+  },
+  {
+    "stock_code": "00368",
+    "stock_name": "中外運航運",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2018-09-27 ~ 2019-01-15"
+  },
+  {
+    "stock_code": "00373",
+    "stock_name": "聯合集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 30,
+    "date_range": "2020-04-20 ~ 2021-04-22"
+  },
+  {
+    "stock_code": "00378",
+    "stock_name": "五龍動力",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-02-14 ~ 2023-02-14"
+  },
+  {
+    "stock_code": "00382",
+    "stock_name": "威靈控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2017-11-09 ~ 2018-02-15"
+  },
+  {
+    "stock_code": "00395",
+    "stock_name": "環球智能控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-02-15 ~ 2023-02-15"
+  },
+  {
+    "stock_code": "00402",
+    "stock_name": "天下圖控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2020-03-31 ~ 2020-07-24"
+  },
+  {
+    "stock_code": "00416",
+    "stock_name": "錦州銀行",
+    "classification": "Takeover",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 10,
+    "date_range": "2024-01-26 ~ 2024-04-12"
+  },
+  {
+    "stock_code": "00422",
+    "stock_name": "越南製造加工出口",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 5,
+    "date_range": "2020-06-05 ~ 2020-09-14"
+  },
+  {
+    "stock_code": "00445",
+    "stock_name": "中集天達",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2020-10-04 ~ 2021-01-21"
+  },
+  {
+    "stock_code": "00449",
+    "stock_name": "志高控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-03-31 ~ 2022-03-31"
+  },
+  {
+    "stock_code": "00459",
+    "stock_name": "鋑聯控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2025-12-09 ~ 2026-03-27"
+  },
+  {
+    "stock_code": "00462",
+    "stock_name": "天然乳品",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2022-08-19 ~ 2022-11-23"
+  },
+  {
+    "stock_code": "00469",
+    "stock_name": "凱普松國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2020-06-05 ~ 2020-10-22"
+  },
+  {
+    "stock_code": "00477",
+    "stock_name": "奧普集團控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2016-05-29 ~ 2016-09-29"
+  },
+  {
+    "stock_code": "00479",
+    "stock_name": "華建控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2021-02-01 ~ 2023-07-05"
+  },
+  {
+    "stock_code": "00488",
+    "stock_name": "麗新發展<br/>豐德麗控股",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2018-07-22 ~ 2018-07-22"
+  },
+  {
+    "stock_code": "00489",
+    "stock_name": "東風集團股份",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 17,
+    "date_range": "2025-08-22 ~ 2026-03-18"
+  },
+  {
+    "stock_code": "00494",
+    "stock_name": "利豐",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 6,
+    "date_range": "2020-03-20 ~ 2020-05-26"
+  },
+  {
+    "stock_code": "00503",
+    "stock_name": "朗生醫藥",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 6,
+    "date_range": "2023-09-17 ~ 2023-12-18"
+  },
+  {
+    "stock_code": "00530",
+    "stock_name": "高銀金融",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-10-20 ~ 2023-10-20"
+  },
+  {
+    "stock_code": "00531",
+    "stock_name": "順誠",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2024-07-16 ~ 2024-11-05"
+  },
+  {
+    "stock_code": "00533",
+    "stock_name": "金利來集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2024-12-17 ~ 2025-05-09"
+  },
+  {
+    "stock_code": "00539",
+    "stock_name": "冠華國際控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-10-25 ~ 2022-10-25"
+  },
+  {
+    "stock_code": "00549",
+    "stock_name": "奇峰化纖",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 10,
+    "date_range": "2016-10-18 ~ 2017-06-30"
+  },
+  {
+    "stock_code": "00555",
+    "stock_name": "御泰中彩控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2020-12-04 ~ 2021-05-04"
+  },
+  {
+    "stock_code": "00566",
+    "stock_name": "漢能薄膜發電",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2018-11-01 ~ 2019-06-06"
+  },
+  {
+    "stock_code": "00569",
+    "stock_name": "中國自動化",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2019-06-14 ~ 2019-10-25"
+  },
+  {
+    "stock_code": "00570",
+    "stock_name": "中國中藥",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 13,
+    "date_range": "2021-01-29 ~ 2024-10-18"
+  },
+  {
+    "stock_code": "00571",
+    "stock_name": "豐德麗控股<br/>麗豐控股",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2018-05-28 ~ 2018-05-28"
+  },
+  {
+    "stock_code": "00577",
+    "stock_name": "南岸集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-01-31 ~ 2023-01-31"
+  },
+  {
+    "stock_code": "00578",
+    "stock_name": "融信資源",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-11-01 ~ 2022-11-01"
+  },
+  {
+    "stock_code": "00579",
+    "stock_name": "京能清潔能源",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2020-11-17 ~ 2021-03-01"
+  },
+  {
+    "stock_code": "00589",
+    "stock_name": "寶國國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2018-06-07 ~ 2025-10-22"
+  },
+  {
+    "stock_code": "00592",
+    "stock_name": "BOSSINI INT'L",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2024-10-16 ~ 2025-03-14"
+  },
+  {
+    "stock_code": "00593",
+    "stock_name": "天洋國際控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2016-01-15 ~ 2026-01-23"
+  },
+  {
+    "stock_code": "00600",
+    "stock_name": "中國基建投資",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-05-21 ~ 2024-05-21"
+  },
+  {
+    "stock_code": "00606",
+    "stock_name": "中國糧油控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 10,
+    "date_range": "2019-11-28 ~ 2020-03-19"
+  },
+  {
+    "stock_code": "00625",
+    "stock_name": "睿富房地產基金",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2021-08-30 ~ 2021-10-21"
+  },
+  {
+    "stock_code": "00633",
+    "stock_name": "中國全通",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 1,
+    "date_range": "2023-01-11 ~ 2023-01-11"
+  },
+  {
+    "stock_code": "00638",
+    "stock_name": "建溢集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 6,
+    "date_range": "2024-04-18 ~ 2024-08-22"
+  },
+  {
+    "stock_code": "00647",
+    "stock_name": "JOYCE BOUTIQUE",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 16,
+    "date_range": "2019-06-06 ~ 2020-04-24"
+  },
+  {
+    "stock_code": "00663",
+    "stock_name": "金山能源",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2026-03-24 ~ 2026-03-24"
+  },
+  {
+    "stock_code": "00665",
+    "stock_name": "海通國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 13,
+    "date_range": "2023-10-13 ~ 2024-01-08"
+  },
+  {
+    "stock_code": "00666",
+    "stock_name": "新工投資",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2021-02-10 ~ 2021-03-12"
+  },
+  {
+    "stock_code": "00668",
+    "stock_name": "東銀國際控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2024-09-02 ~ 2025-03-03"
+  },
+  {
+    "stock_code": "00678",
+    "stock_name": "雲頂香港",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2017-10-03 ~ 2023-05-11"
+  },
+  {
+    "stock_code": "00680",
+    "stock_name": "南海控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2023-10-16 ~ 2023-11-10"
+  },
+  {
+    "stock_code": "00692",
+    "stock_name": "神舟樂園",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2019-08-21 ~ 2019-12-09"
+  },
+  {
+    "stock_code": "00699",
+    "stock_name": "神州租車",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 5,
+    "date_range": "2020-11-13 ~ 2021-07-05"
+  },
+  {
+    "stock_code": "00705",
+    "stock_name": "鼎和礦業",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2018-05-28 ~ 2018-08-08"
+  },
+  {
+    "stock_code": "00715",
+    "stock_name": "中泛控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-04-17 ~ 2025-04-17"
+  },
+  {
+    "stock_code": "00723",
+    "stock_name": "永保林業",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 11,
+    "date_range": "2018-02-09 ~ 2020-10-09"
+  },
+  {
+    "stock_code": "00735",
+    "stock_name": "中國電力清潔能源",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 12,
+    "date_range": "2017-06-14 ~ 2019-08-19"
+  },
+  {
+    "stock_code": "00743",
+    "stock_name": "亞洲水泥（中國）",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2024-06-05 ~ 2024-08-26"
+  },
+  {
+    "stock_code": "00751",
+    "stock_name": "創維集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2026-01-20 ~ 2026-05-20"
+  },
+  {
+    "stock_code": "00758",
+    "stock_name": "新華聯資本",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-03-15 ~ 2024-03-15"
+  },
+  {
+    "stock_code": "00761",
+    "stock_name": "百營環球資源",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2017-05-24 ~ 2018-08-22"
+  },
+  {
+    "stock_code": "00778",
+    "stock_name": "置富產業信託",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2019-06-19 ~ 2019-10-16"
+  },
+  {
+    "stock_code": "00787",
+    "stock_name": "利標品牌",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-07-11 ~ 2022-07-11"
+  },
+  {
+    "stock_code": "00800",
+    "stock_name": "Ａ８新媒體",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 6,
+    "date_range": "2024-06-12 ~ 2024-09-22"
+  },
+  {
+    "stock_code": "00801",
+    "stock_name": "金衛醫療",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 13,
+    "date_range": "2020-06-17 ~ 2020-10-19"
+  },
+  {
+    "stock_code": "00802",
+    "stock_name": "中國錢包",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2026-03-06 ~ 2026-03-06"
+  },
+  {
+    "stock_code": "00805",
+    "stock_name": "GLENCORE-S",
+    "classification": "Related",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 2,
+    "date_range": "2017-10-31 ~ 2017-12-19"
+  },
+  {
+    "stock_code": "00812",
+    "stock_name": "西證國際證券",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-09-15 ~ 2025-09-15"
+  },
+  {
+    "stock_code": "00816",
+    "stock_name": "華電福新",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 8,
+    "date_range": "2020-06-01 ~ 2020-10-08"
+  },
+  {
+    "stock_code": "00817",
+    "stock_name": "中國金茂",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 12,
+    "date_range": "2022-06-10 ~ 2022-12-06"
+  },
+  {
+    "stock_code": "00825",
+    "stock_name": "新世界百貨中國",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 15,
+    "date_range": "2017-06-06 ~ 2017-08-28"
+  },
+  {
+    "stock_code": "00835",
+    "stock_name": "亞洲煤業",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2017-09-24 ~ 2019-06-11"
+  },
+  {
+    "stock_code": "00839",
+    "stock_name": "天大石油管材",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2016-10-07 ~ 2016-12-02"
+  },
+  {
+    "stock_code": "00847",
+    "stock_name": "哈薩克礦業－Ｓ",
+    "classification": "Related",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 3,
+    "date_range": "2018-04-26 ~ 2018-07-31"
+  },
+  {
+    "stock_code": "00850",
+    "stock_name": "久康國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2020-03-25 ~ 2020-03-30"
+  },
+  {
+    "stock_code": "00872",
+    "stock_name": "泰坦智華科技",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-05-06 ~ 2024-05-06"
+  },
+  {
+    "stock_code": "00873",
+    "stock_name": "中國泰豐床品",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2019-02-19 ~ 2019-02-19"
+  },
+  {
+    "stock_code": "00877",
+    "stock_name": "昂納科技集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 12,
+    "date_range": "2020-07-08 ~ 2020-10-16"
+  },
+  {
+    "stock_code": "00878",
+    "stock_name": "金朝陽集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2025-03-07 ~ 2025-05-23"
+  },
+  {
+    "stock_code": "00886",
+    "stock_name": "銀基集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-11-24 ~ 2023-11-24"
+  },
+  {
+    "stock_code": "00901",
+    "stock_name": "金石投資集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-10-30 ~ 2024-10-30"
+  },
+  {
+    "stock_code": "00903",
+    "stock_name": "冠捷科技",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 12,
+    "date_range": "2019-08-12 ~ 2019-11-15"
+  },
+  {
+    "stock_code": "00904",
+    "stock_name": "中綠",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-01-17 ~ 2024-01-17"
+  },
+  {
+    "stock_code": "00906",
+    "stock_name": "中糧包裝",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 21,
+    "date_range": "2023-12-06 ~ 2025-04-15"
+  },
+  {
+    "stock_code": "00908",
+    "stock_name": "珠海控股投資",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2021-01-22 ~ 2021-06-16"
+  },
+  {
+    "stock_code": "00909",
+    "stock_name": "中大國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2018-06-19 ~ 2019-03-05"
+  },
+  {
+    "stock_code": "00917",
+    "stock_name": "新世界中國",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 34,
+    "date_range": "2016-01-06 ~ 2016-08-03"
+  },
+  {
+    "stock_code": "00918",
+    "stock_name": "國能國際資產",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 12,
+    "date_range": "2018-06-11 ~ 2020-06-08"
+  },
+  {
+    "stock_code": "00925",
+    "stock_name": "北京建設",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2025-06-17 ~ 2025-08-28"
+  },
+  {
+    "stock_code": "00933",
+    "stock_name": "光匯石油",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2020-10-09 ~ 2025-03-14"
+  },
+  {
+    "stock_code": "00935",
+    "stock_name": "龍翔集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 5,
+    "date_range": "2021-10-08 ~ 2022-08-23"
+  },
+  {
+    "stock_code": "00940",
+    "stock_name": "中國動物保健品",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2020-01-28 ~ 2020-01-29"
+  },
+  {
+    "stock_code": "00948",
+    "stock_name": "融達控股",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2017-08-29 ~ 2017-09-29"
+  },
+  {
+    "stock_code": "00958",
+    "stock_name": "華能新能源",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 9,
+    "date_range": "2019-10-03 ~ 2020-03-18"
+  },
+  {
+    "stock_code": "00963",
+    "stock_name": "華熙生物科技",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2017-06-19 ~ 2017-10-31"
+  },
+  {
+    "stock_code": "00967",
+    "stock_name": "桑德國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-09-07 ~ 2022-09-07"
+  },
+  {
+    "stock_code": "00973",
+    "stock_name": "L'OCCITANE",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 8,
+    "date_range": "2024-04-29 ~ 2024-10-15"
+  },
+  {
+    "stock_code": "00982",
+    "stock_name": "華發物業服務",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2024-05-27 ~ 2024-09-27"
+  },
+  {
+    "stock_code": "00985",
+    "stock_name": "中譽集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2023-09-03 ~ 2023-12-04"
+  },
+  {
+    "stock_code": "00988",
+    "stock_name": "絲路物流控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-04-18 ~ 2024-04-18"
+  },
+  {
+    "stock_code": "00993",
+    "stock_name": "華融金控",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2020-07-06 ~ 2020-11-11"
+  },
+  {
+    "stock_code": "00996",
+    "stock_name": "嘉年華國際",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 1,
+    "date_range": "2023-11-27 ~ 2023-11-27"
+  },
+  {
+    "stock_code": "00999",
+    "stock_name": "I.T",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 5,
+    "date_range": "2020-12-06 ~ 2021-04-29"
+  },
+  {
+    "stock_code": "01006",
+    "stock_name": "長壽花食品",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2020-09-07 ~ 2020-12-04"
+  },
+  {
+    "stock_code": "01019",
+    "stock_name": "康宏環球",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-04-30 ~ 2021-04-30"
+  },
+  {
+    "stock_code": "01025",
+    "stock_name": "物美商業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2016-01-21 ~ 2016-01-21"
+  },
+  {
+    "stock_code": "01028",
+    "stock_name": "千百度",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 8,
+    "date_range": "2023-11-29 ~ 2024-03-18"
+  },
+  {
+    "stock_code": "01030",
+    "stock_name": "新城發展控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2017-07-18 ~ 2017-10-17"
+  },
+  {
+    "stock_code": "01031",
+    "stock_name": "金利豐金融",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2022-10-24 ~ 2023-02-23"
+  },
+  {
+    "stock_code": "01034",
+    "stock_name": "富匯國際集團控股",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-10-10 ~ 2025-10-10"
+  },
+  {
+    "stock_code": "01035",
+    "stock_name": "ＢＢＩ生命科學",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 8,
+    "date_range": "2020-01-20 ~ 2020-06-05"
+  },
+  {
+    "stock_code": "01041",
+    "stock_name": "林達控股",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-04-20 ~ 2022-04-20"
+  },
+  {
+    "stock_code": "01043",
+    "stock_name": "光宇國際集團科技",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2022-03-30 ~ 2022-03-30"
+  },
+  {
+    "stock_code": "01060",
+    "stock_name": "阿里影業",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2020-06-18 ~ 2020-12-02"
+  },
+  {
+    "stock_code": "01076",
+    "stock_name": "博華太平洋",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2024-02-07 ~ 2024-06-11"
+  },
+  {
+    "stock_code": "01085",
+    "stock_name": "亨鑫科技",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2017-10-24 ~ 2018-02-01"
+  },
+  {
+    "stock_code": "01089",
+    "stock_name": "樂遊科技控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2020-08-27 ~ 2020-12-22"
+  },
+  {
+    "stock_code": "01096",
+    "stock_name": "中能國際控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2022-07-29 ~ 2022-12-15"
+  },
+  {
+    "stock_code": "01102",
+    "stock_name": "環能國際",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2021-09-15 ~ 2021-09-17"
+  },
+  {
+    "stock_code": "01103",
+    "stock_name": "大生農業金融",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-01-01 ~ 2024-01-01"
+  },
+  {
+    "stock_code": "01106",
+    "stock_name": "銘霖控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-10-22 ~ 2021-10-22"
+  },
+  {
+    "stock_code": "01111",
+    "stock_name": "創興銀行",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 12,
+    "date_range": "2021-06-08 ~ 2021-09-23"
+  },
+  {
+    "stock_code": "01111",
+    "stock_name": "創興銀行<br/>CH BANK NCSCS<br/>CH ",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 2,
+    "date_range": "2021-05-19 ~ 2021-09-27"
+  },
+  {
+    "stock_code": "01125",
+    "stock_name": "麗豐控股",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2020-02-21 ~ 2020-04-23"
+  },
+  {
+    "stock_code": "01131",
+    "stock_name": "鴻寶資源",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-01-21 ~ 2022-01-21"
+  },
+  {
+    "stock_code": "01133",
+    "stock_name": "哈爾濱電氣",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 13,
+    "date_range": "2018-12-27 ~ 2019-07-19"
+  },
+  {
+    "stock_code": "01135",
+    "stock_name": "ASIA SATELLITE",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 12,
+    "date_range": "2019-06-28 ~ 2019-09-04"
+  },
+  {
+    "stock_code": "01136",
+    "stock_name": "台泥國際集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 15,
+    "date_range": "2017-04-20 ~ 2017-11-17"
+  },
+  {
+    "stock_code": "01139",
+    "stock_name": "華多利集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 10,
+    "date_range": "2017-08-07 ~ 2022-02-08"
+  },
+  {
+    "stock_code": "01143",
+    "stock_name": "中國儲能科技發展",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2026-03-30 ~ 2026-05-20"
+  },
+  {
+    "stock_code": "01151",
+    "stock_name": "依利安達",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2020-04-03 ~ 2020-09-24"
+  },
+  {
+    "stock_code": "01158",
+    "stock_name": "開元酒店",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 12,
+    "date_range": "2021-01-20 ~ 2021-05-14"
+  },
+  {
+    "stock_code": "01163",
+    "stock_name": "德金資源",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2017-10-24 ~ 2017-10-24"
+  },
+  {
+    "stock_code": "01174",
+    "stock_name": "太平洋恩利",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2019-08-23 ~ 2019-09-24"
+  },
+  {
+    "stock_code": "01175",
+    "stock_name": "鮮馳達控股",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-01-30 ~ 2023-01-30"
+  },
+  {
+    "stock_code": "01178",
+    "stock_name": "匯銀控股集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2021-01-08 ~ 2022-08-19"
+  },
+  {
+    "stock_code": "01185",
+    "stock_name": "中國航天萬源",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-10-24 ~ 2025-10-24"
+  },
+  {
+    "stock_code": "01187",
+    "stock_name": "漢唐國際控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2018-10-10 ~ 2018-10-10"
+  },
+  {
+    "stock_code": "01189",
+    "stock_name": "大灣區聚變力量",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2026-02-16 ~ 2026-02-16"
+  },
+  {
+    "stock_code": "01190",
+    "stock_name": "航標控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2020-05-17 ~ 2021-03-09"
+  },
+  {
+    "stock_code": "01192",
+    "stock_name": "泰山石化",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2023-07-19 ~ 2023-08-22"
+  },
+  {
+    "stock_code": "01194",
+    "stock_name": "灣區黃金",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-03-12 ~ 2024-03-12"
+  },
+  {
+    "stock_code": "01197",
+    "stock_name": "中國恒石",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2019-04-04 ~ 2019-07-04"
+  },
+  {
+    "stock_code": "01207",
+    "stock_name": "上置集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-02-10 ~ 2025-02-10"
+  },
+  {
+    "stock_code": "01210",
+    "stock_name": "克莉絲汀",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-12-13 ~ 2024-12-13"
+  },
+  {
+    "stock_code": "01212",
+    "stock_name": "利福國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2022-08-26 ~ 2022-12-20"
+  },
+  {
+    "stock_code": "01219",
+    "stock_name": "天喔國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-05-11 ~ 2020-05-11"
+  },
+  {
+    "stock_code": "01220",
+    "stock_name": "志道國際",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2018-10-26 ~ 2019-07-11"
+  },
+  {
+    "stock_code": "01227",
+    "stock_name": "國盛投資",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-09-16 ~ 2022-09-16"
+  },
+  {
+    "stock_code": "01228",
+    "stock_name": "奇峰國際",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-06-03 ~ 2020-06-03"
+  },
+  {
+    "stock_code": "01230",
+    "stock_name": "雅士利國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-06-30 ~ 2022-06-30"
+  },
+  {
+    "stock_code": "01241",
+    "stock_name": "雙樺控股",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2020-02-10 ~ 2020-02-18"
+  },
+  {
+    "stock_code": "01246",
+    "stock_name": "保集健康",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2026-05-21 ~ 2026-05-21"
+  },
+  {
+    "stock_code": "01249",
+    "stock_name": "通力電子",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2020-10-30 ~ 2021-03-05"
+  },
+  {
+    "stock_code": "01263",
+    "stock_name": "栢能集團",
+    "classification": "Related",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 7,
+    "date_range": "2025-09-12 ~ 2026-01-13"
+  },
+  {
+    "stock_code": "01266",
+    "stock_name": "西王特鋼",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-03-28 ~ 2025-03-28"
+  },
+  {
+    "stock_code": "01275",
+    "stock_name": "開元產業信託",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 13,
+    "date_range": "2021-01-27 ~ 2021-08-30"
+  },
+  {
+    "stock_code": "01296",
+    "stock_name": "國電科環",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 9,
+    "date_range": "2022-01-24 ~ 2022-05-30"
+  },
+  {
+    "stock_code": "01297",
+    "stock_name": "中國擎天軟件",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 6,
+    "date_range": "2023-12-14 ~ 2024-03-04"
+  },
+  {
+    "stock_code": "01300",
+    "stock_name": "俊知集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2023-06-29 ~ 2023-10-18"
+  },
+  {
+    "stock_code": "01317",
+    "stock_name": "楓葉教育",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 5,
+    "date_range": "2020-06-22 ~ 2020-07-24"
+  },
+  {
+    "stock_code": "01318",
+    "stock_name": "格菱控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2020-05-15 ~ 2020-06-30"
+  },
+  {
+    "stock_code": "01322",
+    "stock_name": "創達科技控股",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-10-07 ~ 2020-10-07"
+  },
+  {
+    "stock_code": "01329",
+    "stock_name": "首創鉅大",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2024-10-28 ~ 2025-01-24"
+  },
+  {
+    "stock_code": "01333",
+    "stock_name": "中國忠旺",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-03-28 ~ 2023-03-28"
+  },
+  {
+    "stock_code": "01337",
+    "stock_name": "雷蛇",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 5,
+    "date_range": "2021-12-02 ~ 2022-05-12"
+  },
+  {
+    "stock_code": "01360",
+    "stock_name": "諾發集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-07-29 ~ 2025-07-29"
+  },
+  {
+    "stock_code": "01363",
+    "stock_name": "中滔環保",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-09-07 ~ 2021-09-07"
+  },
+  {
+    "stock_code": "01365",
+    "stock_name": "潤東汽車",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-10-21 ~ 2022-10-21"
+  },
+  {
+    "stock_code": "01366",
+    "stock_name": "江南集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 13,
+    "date_range": "2016-10-17 ~ 2023-05-21"
+  },
+  {
+    "stock_code": "01367",
+    "stock_name": "廣州基金國際控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2021-02-08 ~ 2022-09-15"
+  },
+  {
+    "stock_code": "01369",
+    "stock_name": "五洲國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2020-03-22 ~ 2020-03-24"
+  },
+  {
+    "stock_code": "01381",
+    "stock_name": "粵豐環保",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 26,
+    "date_range": "2024-07-22 ~ 2025-06-02"
+  },
+  {
+    "stock_code": "01383",
+    "stock_name": "LET GROUP",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-08-18 ~ 2025-08-18"
+  },
+  {
+    "stock_code": "01387",
+    "stock_name": "中國地利",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-08-01 ~ 2024-08-01"
+  },
+  {
+    "stock_code": "01430",
+    "stock_name": "蘇創燃氣",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 16,
+    "date_range": "2021-08-25 ~ 2022-07-29"
+  },
+  {
+    "stock_code": "01438",
+    "stock_name": "富貴生命",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2016-07-08 ~ 2016-10-06"
+  },
+  {
+    "stock_code": "01439",
+    "stock_name": "移動互聯（中國）",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2024-07-18 ~ 2024-08-08"
+  },
+  {
+    "stock_code": "01462",
+    "stock_name": "金誠控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-03-12 ~ 2021-03-12"
+  },
+  {
+    "stock_code": "01469",
+    "stock_name": "結好金融",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2024-11-05 ~ 2025-03-26"
+  },
+  {
+    "stock_code": "01492",
+    "stock_name": "中地乳業",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2020-09-27 ~ 2021-06-25"
+  },
+  {
+    "stock_code": "01509",
+    "stock_name": "和美醫療",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2020-12-04 ~ 2021-03-23"
+  },
+  {
+    "stock_code": "01522",
+    "stock_name": "京投交通科技",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-11-12 ~ 2020-11-12"
+  },
+  {
+    "stock_code": "01533",
+    "stock_name": "莊園牧場",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 9,
+    "date_range": "2022-04-25 ~ 2022-08-18"
+  },
+  {
+    "stock_code": "01558",
+    "stock_name": "東陽光長江藥業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 8,
+    "date_range": "2024-05-10 ~ 2025-08-07"
+  },
+  {
+    "stock_code": "01573",
+    "stock_name": "南方能源",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-10-18 ~ 2021-10-18"
+  },
+  {
+    "stock_code": "01589",
+    "stock_name": "中國物流資產<br/>CNLP B2406<br/>CNLP",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-09-03 ~ 2021-09-03"
+  },
+  {
+    "stock_code": "01609",
+    "stock_name": "創建集團控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-03-20 ~ 2024-03-20"
+  },
+  {
+    "stock_code": "01619",
+    "stock_name": "天合化工",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2020-01-17 ~ 2020-06-09"
+  },
+  {
+    "stock_code": "01639",
+    "stock_name": "安捷利實業",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 12,
+    "date_range": "2022-01-16 ~ 2022-07-26"
+  },
+  {
+    "stock_code": "01649",
+    "stock_name": "內蒙古能建",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 18,
+    "date_range": "2020-09-11 ~ 2021-09-07"
+  },
+  {
+    "stock_code": "01659",
+    "stock_name": "海天能源",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-12-04 ~ 2020-12-04"
+  },
+  {
+    "stock_code": "01665",
+    "stock_name": "檳傑科達",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2024-12-19 ~ 2025-04-25"
+  },
+  {
+    "stock_code": "01678",
+    "stock_name": "中創環球",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-07-25 ~ 2022-07-25"
+  },
+  {
+    "stock_code": "01698",
+    "stock_name": "博士蛙國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-10-30 ~ 2020-10-30"
+  },
+  {
+    "stock_code": "01700",
+    "stock_name": "華地國際控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2019-11-01 ~ 2020-02-28"
+  },
+  {
+    "stock_code": "01712",
+    "stock_name": "龍資源",
+    "classification": "Restructuring",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2026-04-29 ~ 2026-04-29"
+  },
+  {
+    "stock_code": "01730",
+    "stock_name": "LHN",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2025-07-04 ~ 2025-11-03"
+  },
+  {
+    "stock_code": "01743",
+    "stock_name": "蒼南儀錶",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 9,
+    "date_range": "2021-03-12 ~ 2021-06-28"
+  },
+  {
+    "stock_code": "01761",
+    "stock_name": "寶寶樹集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-12-04 ~ 2024-12-04"
+  },
+  {
+    "stock_code": "01768",
+    "stock_name": "BRACELL",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 16,
+    "date_range": "2016-06-17 ~ 2016-10-21"
+  },
+  {
+    "stock_code": "01781",
+    "stock_name": "新昌創展控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-01-17 ~ 2022-01-17"
+  },
+  {
+    "stock_code": "01787",
+    "stock_name": "山東黃金",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 12,
+    "date_range": "2020-09-30 ~ 2021-01-31"
+  },
+  {
+    "stock_code": "01793",
+    "stock_name": "偉工控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2026-03-16 ~ 2026-05-08"
+  },
+  {
+    "stock_code": "01806",
+    "stock_name": "匯付天下",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2020-12-23 ~ 2021-04-08"
+  },
+  {
+    "stock_code": "01811",
+    "stock_name": "中廣核新能源",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-03-02 ~ 2020-03-02"
+  },
+  {
+    "stock_code": "01819",
+    "stock_name": "富貴鳥",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2019-08-12 ~ 2019-08-12"
+  },
+  {
+    "stock_code": "01821",
+    "stock_name": "ESR",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 14,
+    "date_range": "2024-12-04 ~ 2025-07-03"
+  },
+  {
+    "stock_code": "01822",
+    "stock_name": "中木國際",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2021-07-21 ~ 2021-10-25"
+  },
+  {
+    "stock_code": "01828",
+    "stock_name": "大昌行集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2019-10-20 ~ 2020-01-08"
+  },
+  {
+    "stock_code": "01829",
+    "stock_name": "中國機械工程",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2021-01-13 ~ 2021-08-13"
+  },
+  {
+    "stock_code": "01833",
+    "stock_name": "銀泰商業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 8,
+    "date_range": "2017-01-10 ~ 2017-05-31"
+  },
+  {
+    "stock_code": "01838",
+    "stock_name": "CHINAPROPERTIES",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2022-11-10 ~ 2023-07-13"
+  },
+  {
+    "stock_code": "01839",
+    "stock_name": "中集車輛",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 13,
+    "date_range": "2023-11-28 ~ 2024-05-30"
+  },
+  {
+    "stock_code": "01859",
+    "stock_name": "煜盛文化",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-01-27 ~ 2025-01-27"
+  },
+  {
+    "stock_code": "01863",
+    "stock_name": "中國龍天集團",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2018-08-01 ~ 2018-08-01"
+  },
+  {
+    "stock_code": "01880",
+    "stock_name": "百麗國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2017-04-28 ~ 2017-07-26"
+  },
+  {
+    "stock_code": "01885",
+    "stock_name": "中國優材",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-02-24 ~ 2023-02-24"
+  },
+  {
+    "stock_code": "01886",
+    "stock_name": "匯源果汁",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-01-13 ~ 2021-01-13"
+  },
+  {
+    "stock_code": "01886",
+    "stock_name": "匯源果汁<br/>HUIYUAN N2008",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2020-02-14 ~ 2020-02-24"
+  },
+  {
+    "stock_code": "01889",
+    "stock_name": "三愛健康集團",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 9,
+    "date_range": "2019-05-27 ~ 2021-01-08"
+  },
+  {
+    "stock_code": "01893",
+    "stock_name": "中材股份",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2017-09-08 ~ 2018-04-06"
+  },
+  {
+    "stock_code": "01902",
+    "stock_name": "銀城國際控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-03-24 ~ 2025-03-24"
+  },
+  {
+    "stock_code": "01968",
+    "stock_name": "匹克體育",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 6,
+    "date_range": "2016-07-26 ~ 2016-11-01"
+  },
+  {
+    "stock_code": "01970",
+    "stock_name": "IMAX CHINA",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2023-07-13 ~ 2023-10-10"
+  },
+  {
+    "stock_code": "01989",
+    "stock_name": "松齡護老集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2023-10-06 ~ 2024-02-28"
+  },
+  {
+    "stock_code": "01990",
+    "stock_name": "興華港口",
+    "classification": "Takeover",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 6,
+    "date_range": "2020-07-29 ~ 2020-11-19"
+  },
+  {
+    "stock_code": "01992",
+    "stock_name": "復星旅遊文化",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 3,
+    "date_range": "2024-12-10 ~ 2025-03-17"
+  },
+  {
+    "stock_code": "01998",
+    "stock_name": "飛克國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-01-25 ~ 2021-01-25"
+  },
+  {
+    "stock_code": "02006",
+    "stock_name": "錦江資本",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 8,
+    "date_range": "2021-11-24 ~ 2022-05-13"
+  },
+  {
+    "stock_code": "02010",
+    "stock_name": "瑞年國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-01-25 ~ 2021-01-25"
+  },
+  {
+    "stock_code": "02014",
+    "stock_name": "浩澤淨水",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-11-28 ~ 2022-11-28"
+  },
+  {
+    "stock_code": "02019",
+    "stock_name": "德信中國",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-12-19 ~ 2025-12-19"
+  },
+  {
+    "stock_code": "02031",
+    "stock_name": "澳至尊",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2020-02-10 ~ 2020-06-15"
+  },
+  {
+    "stock_code": "02060",
+    "stock_name": "浦江國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-10-20 ~ 2025-10-20"
+  },
+  {
+    "stock_code": "02066",
+    "stock_name": "盛京銀行",
+    "classification": "Takeover",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 8,
+    "date_range": "2025-08-26 ~ 2025-11-18"
+  },
+  {
+    "stock_code": "02083",
+    "stock_name": "大自然家居",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 5,
+    "date_range": "2021-07-27 ~ 2021-10-18"
+  },
+  {
+    "stock_code": "02107",
+    "stock_name": "第一服務控股",
+    "classification": "Takeover",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 4,
+    "date_range": "2021-11-01 ~ 2022-01-03"
+  },
+  {
+    "stock_code": "02115",
+    "stock_name": "捷芯隆",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2024-10-14 ~ 2025-01-07"
+  },
+  {
+    "stock_code": "02117",
+    "stock_name": "大唐集團控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-10-22 ~ 2024-10-22"
+  },
+  {
+    "stock_code": "02121",
+    "stock_name": "一化控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-03-18 ~ 2020-03-18"
+  },
+  {
+    "stock_code": "02123",
+    "stock_name": "金盾控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-07-22 ~ 2021-07-22"
+  },
+  {
+    "stock_code": "02133",
+    "stock_name": "信盛礦業",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-04-12 ~ 2023-04-12"
+  },
+  {
+    "stock_code": "02136",
+    "stock_name": "利福中國",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2024-12-06 ~ 2025-02-20"
+  },
+  {
+    "stock_code": "02148",
+    "stock_name": "VESYNC",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 11,
+    "date_range": "2024-12-27 ~ 2025-05-07"
+  },
+  {
+    "stock_code": "02168",
+    "stock_name": "盈德氣體",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 4,
+    "date_range": "2017-07-11 ~ 2017-08-18"
+  },
+  {
+    "stock_code": "02168",
+    "stock_name": "盈德氣體<br/>YINGDEGAS N2002<br/>Y",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2017-05-04 ~ 2017-05-05"
+  },
+  {
+    "stock_code": "02196",
+    "stock_name": "復星醫藥",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 10,
+    "date_range": "2024-06-24 ~ 2025-01-22"
+  },
+  {
+    "stock_code": "02200",
+    "stock_name": "浩沙國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-03-20 ~ 2020-03-20"
+  },
+  {
+    "stock_code": "02207",
+    "stock_name": "融信服務",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2024-11-22 ~ 2025-03-17"
+  },
+  {
+    "stock_code": "02217",
+    "stock_name": "譚仔國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2025-02-17 ~ 2025-08-15"
+  },
+  {
+    "stock_code": "02228",
+    "stock_name": "中國節能海東青",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-02-10 ~ 2022-02-10"
+  },
+  {
+    "stock_code": "02277",
+    "stock_name": "華融投資股份",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2020-07-06 ~ 2020-11-11"
+  },
+  {
+    "stock_code": "02278",
+    "stock_name": "海藍控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2023-05-08 ~ 2023-11-21"
+  },
+  {
+    "stock_code": "02292",
+    "stock_name": "晉安實業",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2025-05-09 ~ 2025-09-17"
+  },
+  {
+    "stock_code": "02296",
+    "stock_name": "華記環球集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-09-18 ~ 2023-09-18"
+  },
+  {
+    "stock_code": "02300",
+    "stock_name": "澳科控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 4,
+    "date_range": "2020-12-23 ~ 2021-04-19"
+  },
+  {
+    "stock_code": "02303",
+    "stock_name": "恒興黃金",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 11,
+    "date_range": "2020-09-30 ~ 2021-01-31"
+  },
+  {
+    "stock_code": "02308",
+    "stock_name": "研祥智能",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 20,
+    "date_range": "2020-06-23 ~ 2022-10-27"
+  },
+  {
+    "stock_code": "02319",
+    "stock_name": "蒙牛乳業",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 18,
+    "date_range": "2022-05-06 ~ 2023-07-05"
+  },
+  {
+    "stock_code": "02341",
+    "stock_name": "中怡國際",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2024-03-19 ~ 2024-05-08"
+  },
+  {
+    "stock_code": "02345",
+    "stock_name": "上海集優",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 9,
+    "date_range": "2020-10-15 ~ 2021-01-28"
+  },
+  {
+    "stock_code": "02346",
+    "stock_name": "星宇控股",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 1,
+    "date_range": "2024-01-19 ~ 2024-01-19"
+  },
+  {
+    "stock_code": "02355",
+    "stock_name": "寶業集團",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2020-05-10 ~ 2020-11-09"
+  },
+  {
+    "stock_code": "02398",
+    "stock_name": "友佳國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2021-08-12 ~ 2021-12-10"
+  },
+  {
+    "stock_code": "02448",
+    "stock_name": "恆宇集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2026-02-20 ~ 2026-02-25"
+  },
+  {
+    "stock_code": "02468",
+    "stock_name": "創益太陽能",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2016-06-30 ~ 2018-08-21"
+  },
+  {
+    "stock_code": "02597",
+    "stock_name": "訊眾通信",
+    "classification": "Related",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 4,
+    "date_range": "2026-02-06 ~ 2026-03-20"
+  },
+  {
+    "stock_code": "02599",
+    "stock_name": "祥生控股集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-11-07 ~ 2024-11-07"
+  },
+  {
+    "stock_code": "02606",
+    "stock_name": "藍光嘉寶服務",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 13,
+    "date_range": "2021-03-22 ~ 2021-08-12"
+  },
+  {
+    "stock_code": "02611",
+    "stock_name": "國泰君安",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 12,
+    "date_range": "2024-10-31 ~ 2025-02-28"
+  },
+  {
+    "stock_code": "02611",
+    "stock_name": "國泰君安<br/>GTJA HOLD N2706",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2024-10-09 ~ 2025-01-20"
+  },
+  {
+    "stock_code": "02613",
+    "stock_name": "匯舸環保",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2025-07-16 ~ 2025-08-26"
+  },
+  {
+    "stock_code": "02618",
+    "stock_name": "ＴＣＬ 通訊",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2016-06-13 ~ 2016-09-30"
+  },
+  {
+    "stock_code": "02662",
+    "stock_name": "美好發展",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-04-26 ~ 2021-04-26"
+  },
+  {
+    "stock_code": "02686",
+    "stock_name": "亞美能源",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2023-02-17 ~ 2023-07-12"
+  },
+  {
+    "stock_code": "02688",
+    "stock_name": "新奧能源",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 21,
+    "date_range": "2025-04-16 ~ 2026-05-15"
+  },
+  {
+    "stock_code": "02688",
+    "stock_name": "新奧能源<br/>ENNENERGY N2705<br/>E",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-03-26 ~ 2025-03-26"
+  },
+  {
+    "stock_code": "02696",
+    "stock_name": "復宏漢霖",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 10,
+    "date_range": "2024-06-24 ~ 2025-01-22"
+  },
+  {
+    "stock_code": "02698",
+    "stock_name": "魏橋紡織",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2023-12-04 ~ 2024-03-19"
+  },
+  {
+    "stock_code": "02708",
+    "stock_name": "艾伯科技",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-12-08 ~ 2025-12-08"
+  },
+  {
+    "stock_code": "02718",
+    "stock_name": "東正金融",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-04-19 ~ 2024-04-19"
+  },
+  {
+    "stock_code": "02788",
+    "stock_name": "精熙國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 11,
+    "date_range": "2021-10-15 ~ 2022-03-16"
+  },
+  {
+    "stock_code": "02868",
+    "stock_name": "首創置業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2021-07-09 ~ 2021-09-30"
+  },
+  {
+    "stock_code": "02889",
+    "stock_name": "鎳資源國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-02-13 ~ 2020-02-13"
+  },
+  {
+    "stock_code": "02898",
+    "stock_name": "龍潤茶",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-07-20 ~ 2021-07-20"
+  },
+  {
+    "stock_code": "03051",
+    "stock_name": "Ｘ中金深證１００",
+    "classification": "Related",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 1,
+    "date_range": "2016-07-29 ~ 2016-07-29"
+  },
+  {
+    "stock_code": "03156",
+    "stock_name": "廣發明晟Ａ國<br/>廣發明晟Ａ國－Ｒ",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 1,
+    "date_range": "2019-11-27 ~ 2019-11-27"
+  },
+  {
+    "stock_code": "03308",
+    "stock_name": "金鷹商貿集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2023-05-28 ~ 2023-10-08"
+  },
+  {
+    "stock_code": "03323",
+    "stock_name": "中國建材",
+    "classification": "Related",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 4,
+    "date_range": "2017-09-08 ~ 2018-04-06"
+  },
+  {
+    "stock_code": "03326",
+    "stock_name": "保發集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2025-06-09 ~ 2025-10-30"
+  },
+  {
+    "stock_code": "03331",
+    "stock_name": "維達國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 4,
+    "date_range": "2024-04-02 ~ 2024-08-15"
+  },
+  {
+    "stock_code": "03333",
+    "stock_name": "中國恒大",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-08-12 ~ 2025-08-12"
+  },
+  {
+    "stock_code": "03335",
+    "stock_name": "ＤＢＡ電訊",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-11-23 ~ 2020-11-23"
+  },
+  {
+    "stock_code": "03344",
+    "stock_name": "共享集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2023-08-04 ~ 2023-08-30"
+  },
+  {
+    "stock_code": "03355",
+    "stock_name": "先進半導體",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 6,
+    "date_range": "2018-10-30 ~ 2019-01-25"
+  },
+  {
+    "stock_code": "03358",
+    "stock_name": "榮威國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2021-06-25 ~ 2021-10-08"
+  },
+  {
+    "stock_code": "03378",
+    "stock_name": "廈門港務",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2022-06-02 ~ 2022-09-26"
+  },
+  {
+    "stock_code": "03386",
+    "stock_name": "東鵬控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 13,
+    "date_range": "2016-02-03 ~ 2016-06-21"
+  },
+  {
+    "stock_code": "03608",
+    "stock_name": "永盛新材料",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2023-06-25 ~ 2024-02-06"
+  },
+  {
+    "stock_code": "03611",
+    "stock_name": "花房集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-12-10 ~ 2024-12-10"
+  },
+  {
+    "stock_code": "03636",
+    "stock_name": "保利文化",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2023-06-27 ~ 2023-11-14"
+  },
+  {
+    "stock_code": "03663",
+    "stock_name": "協眾國際控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2021-02-28 ~ 2021-07-05"
+  },
+  {
+    "stock_code": "03668",
+    "stock_name": "中鋁礦業國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 12,
+    "date_range": "2016-09-23 ~ 2017-03-14"
+  },
+  {
+    "stock_code": "03699",
+    "stock_name": "萬達商業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 15,
+    "date_range": "2016-05-30 ~ 2016-09-27"
+  },
+  {
+    "stock_code": "03777",
+    "stock_name": "中國光纖",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2017-05-10 ~ 2019-02-11"
+  },
+  {
+    "stock_code": "03799",
+    "stock_name": "達利食品",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 6,
+    "date_range": "2023-06-27 ~ 2023-08-31"
+  },
+  {
+    "stock_code": "03813",
+    "stock_name": "寶勝國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 8,
+    "date_range": "2018-01-21 ~ 2018-04-10"
+  },
+  {
+    "stock_code": "03823",
+    "stock_name": "德普科技",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-02-21 ~ 2020-02-21"
+  },
+  {
+    "stock_code": "03868",
+    "stock_name": "群星紙業",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2017-11-21 ~ 2017-11-28"
+  },
+  {
+    "stock_code": "03948",
+    "stock_name": "伊泰煤炭",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 15,
+    "date_range": "2023-03-29 ~ 2023-08-07"
+  },
+  {
+    "stock_code": "03966",
+    "stock_name": "中國寶豐國際",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 5,
+    "date_range": "2020-06-22 ~ 2020-09-07"
+  },
+  {
+    "stock_code": "03991",
+    "stock_name": "長虹佳華",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 10,
+    "date_range": "2025-09-22 ~ 2026-05-22"
+  },
+  {
+    "stock_code": "03992",
+    "stock_name": "創毅控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 4,
+    "date_range": "2021-08-06 ~ 2021-10-06"
+  },
+  {
+    "stock_code": "04801",
+    "stock_name": "INTERRA ACQ Z25<br/>INTERRA AC",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2025-03-14 ~ 2025-04-03"
+  },
+  {
+    "stock_code": "04827",
+    "stock_name": "VISION DEAL Z24<br/>VISION DEA",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2023-12-08 ~ 2025-06-16"
+  },
+  {
+    "stock_code": "04836",
+    "stock_name": "AQUILA ACQ Z25<br/>AQUILA ACQ-",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-08-31 ~ 2023-08-31"
+  },
+  {
+    "stock_code": "04855",
+    "stock_name": "TECHSTARACQ Z25<br/>TECHSTARAC",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-12-20 ~ 2024-12-20"
+  },
+  {
+    "stock_code": "06090",
+    "stock_name": "勝捷企業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2023-06-05 ~ 2023-10-31"
+  },
+  {
+    "stock_code": "06098",
+    "stock_name": "碧桂園服務",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 13,
+    "date_range": "2021-03-22 ~ 2021-08-12"
+  },
+  {
+    "stock_code": "06116",
+    "stock_name": "拉夏貝爾",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2024-09-03 ~ 2024-11-08"
+  },
+  {
+    "stock_code": "06122",
+    "stock_name": "九台農商銀行",
+    "classification": "Takeover",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 8,
+    "date_range": "2025-07-03 ~ 2025-11-21"
+  },
+  {
+    "stock_code": "06139",
+    "stock_name": "金茂酒店－ＳＳ",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2020-06-12 ~ 2020-09-29"
+  },
+  {
+    "stock_code": "06161",
+    "stock_name": "泰加保險",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-12-01 ~ 2023-12-01"
+  },
+  {
+    "stock_code": "06166",
+    "stock_name": "中國宏泰發展",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 12,
+    "date_range": "2022-06-10 ~ 2022-12-06"
+  },
+  {
+    "stock_code": "06168",
+    "stock_name": "優通未來",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-04-21 ~ 2023-04-21"
+  },
+  {
+    "stock_code": "06183",
+    "stock_name": "中國綠寶",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-03-25 ~ 2022-03-25"
+  },
+  {
+    "stock_code": "06210",
+    "stock_name": "VALE COMMON-DRS<br/>VALE PREF-",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2016-04-28 ~ 2016-07-27"
+  },
+  {
+    "stock_code": "06388",
+    "stock_name": "TPR-DRS-RS",
+    "classification": "Related",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 3,
+    "date_range": "2018-01-18 ~ 2018-03-01"
+  },
+  {
+    "stock_code": "06600",
+    "stock_name": "賽生藥業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 8,
+    "date_range": "2024-03-28 ~ 2024-07-04"
+  },
+  {
+    "stock_code": "06606",
+    "stock_name": "諾輝健康",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-10-22 ~ 2025-10-22"
+  },
+  {
+    "stock_code": "06638",
+    "stock_name": "金融壹賬通",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 17,
+    "date_range": "2025-03-03 ~ 2025-11-20"
+  },
+  {
+    "stock_code": "06808",
+    "stock_name": "高鑫零售",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-01-01 ~ 2025-01-01"
+  },
+  {
+    "stock_code": "06819",
+    "stock_name": "中智全球",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2024-02-09 ~ 2024-05-03"
+  },
+  {
+    "stock_code": "06828",
+    "stock_name": "北京燃氣藍天",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2017-10-13 ~ 2018-02-21"
+  },
+  {
+    "stock_code": "06836",
+    "stock_name": "甘露國際發展",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-01-06 ~ 2025-01-06"
+  },
+  {
+    "stock_code": "06837",
+    "stock_name": "海通證券",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 12,
+    "date_range": "2024-10-31 ~ 2025-02-28"
+  },
+  {
+    "stock_code": "06863",
+    "stock_name": "輝山乳業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2018-03-27 ~ 2019-12-18"
+  },
+  {
+    "stock_code": "06880",
+    "stock_name": "騰邦控股",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 1,
+    "date_range": "2025-01-02 ~ 2025-01-02"
+  },
+  {
+    "stock_code": "06887",
+    "stock_name": "東陽光藥",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2025-06-29 ~ 2025-08-07"
+  },
+  {
+    "stock_code": "06896",
+    "stock_name": "金嗓子",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2021-08-12 ~ 2021-11-30"
+  },
+  {
+    "stock_code": "06900",
+    "stock_name": "上坤地產",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-10-24 ~ 2025-10-24"
+  },
+  {
+    "stock_code": "08001",
+    "stock_name": "東方匯財證券",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2020-03-18 ~ 2025-11-06"
+  },
+  {
+    "stock_code": "08011",
+    "stock_name": "百田石油",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-04-24 ~ 2024-04-24"
+  },
+  {
+    "stock_code": "08017",
+    "stock_name": "百齡國際",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2016-02-12 ~ 2016-10-18"
+  },
+  {
+    "stock_code": "08022",
+    "stock_name": "永耀集團控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-10-17 ~ 2022-10-17"
+  },
+  {
+    "stock_code": "08025",
+    "stock_name": "亞洲資產",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2021-06-30 ~ 2023-07-25"
+  },
+  {
+    "stock_code": "08046",
+    "stock_name": "恒芯中國",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2018-04-15 ~ 2019-06-26"
+  },
+  {
+    "stock_code": "08058",
+    "stock_name": "羅欣藥業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2017-03-13 ~ 2017-06-26"
+  },
+  {
+    "stock_code": "08061",
+    "stock_name": "光亞",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2016-11-18 ~ 2017-06-12"
+  },
+  {
+    "stock_code": "08063",
+    "stock_name": "環球大通集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2026-03-11 ~ 2026-03-11"
+  },
+  {
+    "stock_code": "08075",
+    "stock_name": "寰亞傳媒",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2022-11-10 ~ 2023-03-17"
+  },
+  {
+    "stock_code": "08078",
+    "stock_name": "中國創意數碼",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-10-27 ~ 2023-10-27"
+  },
+  {
+    "stock_code": "08083",
+    "stock_name": "中國有贊",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 17,
+    "date_range": "2021-02-28 ~ 2021-12-22"
+  },
+  {
+    "stock_code": "08085",
+    "stock_name": "香港生命科學",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2018-12-21 ~ 2020-09-09"
+  },
+  {
+    "stock_code": "08088",
+    "stock_name": "八零八八投資",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2021-03-19 ~ 2022-08-10"
+  },
+  {
+    "stock_code": "08089",
+    "stock_name": "華人策略控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2021-03-15 ~ 2022-04-29"
+  },
+  {
+    "stock_code": "08090",
+    "stock_name": "中國融保金融集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2020-06-12 ~ 2021-03-08"
+  },
+  {
+    "stock_code": "08096",
+    "stock_name": "瑞豐石化",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2017-01-27 ~ 2017-01-27"
+  },
+  {
+    "stock_code": "08101",
+    "stock_name": "壹家壹品",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2022-09-06 ~ 2022-12-12"
+  },
+  {
+    "stock_code": "08105",
+    "stock_name": "皇岦",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2020-01-29 ~ 2020-07-23"
+  },
+  {
+    "stock_code": "08108",
+    "stock_name": "福澤集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-08-24 ~ 2021-08-24"
+  },
+  {
+    "stock_code": "08109",
+    "stock_name": "麒麟集團控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-04-25 ~ 2023-04-25"
+  },
+  {
+    "stock_code": "08116",
+    "stock_name": "中國幸福投資",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2020-06-15 ~ 2020-06-22"
+  },
+  {
+    "stock_code": "08119",
+    "stock_name": "即時科研",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2020-03-02 ~ 2021-11-25"
+  },
+  {
+    "stock_code": "08126",
+    "stock_name": "Ｇ﹒Ａ﹒控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2026-04-27 ~ 2026-04-27"
+  },
+  {
+    "stock_code": "08129",
+    "stock_name": "雲信投資控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 12,
+    "date_range": "2017-07-28 ~ 2019-03-21"
+  },
+  {
+    "stock_code": "08135",
+    "stock_name": "正美豐業",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 1,
+    "date_range": "2023-05-12 ~ 2023-05-12"
+  },
+  {
+    "stock_code": "08155",
+    "stock_name": "南華資產控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2020-04-06 ~ 2022-02-21"
+  },
+  {
+    "stock_code": "08165",
+    "stock_name": "華普智通",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 7,
+    "date_range": "2017-09-15 ~ 2021-01-27"
+  },
+  {
+    "stock_code": "08166",
+    "stock_name": "中國農業生態",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2024-08-15 ~ 2024-08-15"
+  },
+  {
+    "stock_code": "08167",
+    "stock_name": "中國新電信",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-07-11 ~ 2025-07-11"
+  },
+  {
+    "stock_code": "08170",
+    "stock_name": "全民國際",
+    "classification": "Takeover",
+    "status": "In Progress",
+    "announcement_count": 8,
+    "date_range": "2019-05-06 ~ 2024-07-17"
+  },
+  {
+    "stock_code": "08171",
+    "stock_name": "中國趨勢",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 14,
+    "date_range": "2019-06-10 ~ 2021-08-20"
+  },
+  {
+    "stock_code": "08173",
+    "stock_name": "萬亞企業控股",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2016-12-02 ~ 2017-03-20"
+  },
+  {
+    "stock_code": "08190",
+    "stock_name": "康佰控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2020-12-18 ~ 2020-12-18"
+  },
+  {
+    "stock_code": "08192",
+    "stock_name": "環球通証",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2019-03-24 ~ 2021-04-16"
+  },
+  {
+    "stock_code": "08197",
+    "stock_name": "北斗嘉藥業",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2018-09-17 ~ 2019-11-25"
+  },
+  {
+    "stock_code": "08202",
+    "stock_name": "匯創控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2019-07-28 ~ 2021-07-05"
+  },
+  {
+    "stock_code": "08207",
+    "stock_name": "中新控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2020-11-23 ~ 2020-11-27"
+  },
+  {
+    "stock_code": "08212",
+    "stock_name": "譽滿國際控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 5,
+    "date_range": "2019-06-28 ~ 2020-07-07"
+  },
+  {
+    "stock_code": "08215",
+    "stock_name": "FIRST CREDIT",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2026-01-14 ~ 2026-01-14"
+  },
+  {
+    "stock_code": "08231",
+    "stock_name": "節能元件",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2021-12-01 ~ 2022-03-24"
+  },
+  {
+    "stock_code": "08236",
+    "stock_name": "寶德科技集團",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 3,
+    "date_range": "2020-10-19 ~ 2020-12-30"
+  },
+  {
+    "stock_code": "08238",
+    "stock_name": "惠陶集團",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2019-06-21 ~ 2020-09-09"
+  },
+  {
+    "stock_code": "08242",
+    "stock_name": "GSN CORP",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-04-27 ~ 2022-04-27"
+  },
+  {
+    "stock_code": "08255",
+    "stock_name": "神州數字",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 6,
+    "date_range": "2022-08-31 ~ 2022-12-02"
+  },
+  {
+    "stock_code": "08256",
+    "stock_name": "金利通",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 19,
+    "date_range": "2017-10-20 ~ 2020-08-27"
+  },
+  {
+    "stock_code": "08257",
+    "stock_name": "靖洋集團",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 9,
+    "date_range": "2025-11-14 ~ 2026-03-01"
+  },
+  {
+    "stock_code": "08258",
+    "stock_name": "西北實業",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-11-08 ~ 2021-11-08"
+  },
+  {
+    "stock_code": "08260",
+    "stock_name": "銀合控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2022-07-18 ~ 2022-07-18"
+  },
+  {
+    "stock_code": "08265",
+    "stock_name": "中國之信集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2021-06-15 ~ 2021-11-08"
+  },
+  {
+    "stock_code": "08266",
+    "stock_name": "卓信國際控股",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-09-10 ~ 2021-09-10"
+  },
+  {
+    "stock_code": "08272",
+    "stock_name": "華人飲食集團",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2019-08-16 ~ 2021-06-28"
+  },
+  {
+    "stock_code": "08273",
+    "stock_name": "浙江展望",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2019-08-28 ~ 2019-08-28"
+  },
+  {
+    "stock_code": "08287",
+    "stock_name": "元宇宙雲科",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-11-28 ~ 2023-11-28"
+  },
+  {
+    "stock_code": "08299",
+    "stock_name": "大唐潼金",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2016-01-21 ~ 2016-04-26"
+  },
+  {
+    "stock_code": "08301",
+    "stock_name": "明華科技",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2021-11-29 ~ 2021-11-29"
+  },
+  {
+    "stock_code": "08306",
+    "stock_name": "中國有色金屬",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 4,
+    "date_range": "2018-12-10 ~ 2019-08-14"
+  },
+  {
+    "stock_code": "08312",
+    "stock_name": "中國瀚亞",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 6,
+    "date_range": "2018-03-19 ~ 2019-06-21"
+  },
+  {
+    "stock_code": "08337",
+    "stock_name": "直通電訊",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2017-09-29 ~ 2018-02-27"
+  },
+  {
+    "stock_code": "08346",
+    "stock_name": "創新電子控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2020-09-22 ~ 2021-01-11"
+  },
+  {
+    "stock_code": "08351",
+    "stock_name": "俊文寶石",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 2,
+    "date_range": "2021-09-13 ~ 2021-12-10"
+  },
+  {
+    "stock_code": "08353",
+    "stock_name": "安科系統",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2025-03-03 ~ 2025-06-09"
+  },
+  {
+    "stock_code": "08356",
+    "stock_name": "中國新華電視",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2023-09-05 ~ 2023-09-05"
+  },
+  {
+    "stock_code": "08383",
+    "stock_name": "東駿控股",
+    "classification": "Privatization",
+    "status": "Failed/Withdrawn",
+    "announcement_count": 1,
+    "date_range": "2025-01-13 ~ 2025-01-13"
+  },
+  {
+    "stock_code": "08405",
+    "stock_name": "恒智控股",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 7,
+    "date_range": "2024-11-06 ~ 2025-03-03"
+  },
+  {
+    "stock_code": "08523",
+    "stock_name": "常滿控股",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 1,
+    "date_range": "2025-07-23 ~ 2025-07-23"
+  },
+  {
+    "stock_code": "08609",
+    "stock_name": "永續農業",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2024-08-29 ~ 2025-01-03"
+  },
+  {
+    "stock_code": "09956",
+    "stock_name": "安能物流",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 10,
+    "date_range": "2025-10-28 ~ 2026-02-06"
+  },
+  {
+    "stock_code": "09977",
+    "stock_name": "鳳祥股份",
+    "classification": "Privatization",
+    "status": "In Progress",
+    "announcement_count": 15,
+    "date_range": "2022-10-28 ~ 2025-07-31"
+  },
+  {
+    "stock_code": "09997",
+    "stock_name": "康基醫療",
+    "classification": "Privatization",
+    "status": "Completed",
+    "announcement_count": 8,
+    "date_range": "2025-08-12 ~ 2025-12-08"
+  },
+  {
+    "stock_code": "84490",
+    "stock_name": "HT FN N2703-R",
+    "classification": "Related",
+    "status": "In Progress",
+    "announcement_count": 3,
+    "date_range": "2024-10-09 ~ 2025-02-25"
+  }
+]

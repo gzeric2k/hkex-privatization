@@ -1,0 +1,16 @@
+# Large data files
+data/announcements_pdf/
+data/announcements_pdf_v2/
+data/announcements_pdf_v3/
+data/announcements_vote_pdf/
+data/*.pdf
+
+# Database
+data/privatization.db
+
+# Scan data (regeneratable)
+data/all_privatization_cases.json
+
+# Python cache
+__pycache__/
+*.pyc

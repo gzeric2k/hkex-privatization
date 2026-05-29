@@ -1,0 +1,1112 @@
+{
+  "extracted_at": "2026-05-29 19:32:21",
+  "total": 129,
+  "stats": {
+    "price": 32,
+    "premium": 27,
+    "close": 28,
+    "voting": 48,
+    "offeror": 28,
+    "legal": 105,
+    "scanned": 0
+  },
+  "results": [
+    {
+      "scanned": false,
+      "text_len": 10899,
+      "voting_pct": 6304.0,
+      "legal": "Section 673 (HK CO)",
+      "code": "00011"
+    },
+    {
+      "scanned": false,
+      "text_len": 3581,
+      "legal": "Section 99 (Bermuda)",
+      "code": "00015"
+    },
+    {
+      "scanned": false,
+      "text_len": 1902,
+      "legal": "Section 673 (HK CO)",
+      "code": "00019"
+    },
+    {
+      "scanned": false,
+      "text_len": 3598,
+      "voting_pct": 65.46,
+      "legal": "Section 673 (HK CO)",
+      "code": "00020"
+    },
+    {
+      "scanned": false,
+      "text_len": 8464,
+      "voting_pct": 100.0,
+      "legal": "Section 99 (Bermuda)",
+      "code": "00043"
+    },
+    {
+      "scanned": false,
+      "text_len": 8879,
+      "voting_pct": 100.0,
+      "legal": "Section 86 (Cayman)",
+      "code": "00047"
+    },
+    {
+      "scanned": false,
+      "text_len": 1775,
+      "legal": "Section 673 (HK CO)",
+      "code": "00054"
+    },
+    {
+      "scanned": false,
+      "text_len": 3385,
+      "legal": "Section 673 (HK CO)",
+      "code": "00056"
+    },
+    {
+      "scanned": false,
+      "text_len": 22346,
+      "price": 9.0,
+      "premium": 29.12,
+      "premiums_all": [
+        29.12,
+        43.82,
+        58.09,
+        81.31,
+        88.63
+      ],
+      "last_close": 2.2,
+      "voting_pct": 29.12,
+      "code": "00161"
+    },
+    {
+      "scanned": false,
+      "text_len": 1469,
+      "legal": "Section 673 (HK CO)",
+      "code": "00170"
+    },
+    {
+      "scanned": false,
+      "text_len": 3744,
+      "legal": "Section 99 (Bermuda)",
+      "code": "00190"
+    },
+    {
+      "scanned": false,
+      "text_len": 1224,
+      "legal": "Section 99 (Bermuda)",
+      "code": "00207"
+    },
+    {
+      "scanned": false,
+      "text_len": 2336,
+      "legal": "Section 86 (Cayman)",
+      "code": "00208"
+    },
+    {
+      "scanned": false,
+      "text_len": 3720,
+      "legal": "Section 99 (Bermuda)",
+      "code": "00221"
+    },
+    {
+      "scanned": false,
+      "text_len": 3065,
+      "voting_pct": 26.55,
+      "legal": "Section 673 (HK CO)",
+      "code": "00226"
+    },
+    {
+      "scanned": false,
+      "text_len": 2576,
+      "legal": "Section 673 (HK CO)",
+      "code": "00273"
+    },
+    {
+      "scanned": false,
+      "text_len": 1802,
+      "legal": "Section 673 (HK CO)",
+      "code": "00281"
+    },
+    {
+      "scanned": false,
+      "text_len": 2224,
+      "code": "00283"
+    },
+    {
+      "scanned": false,
+      "text_len": 1955,
+      "legal": "Section 86 (Cayman)",
+      "code": "00319"
+    },
+    {
+      "scanned": false,
+      "text_len": 5728,
+      "voting_pct": 31.3,
+      "code": "00368"
+    },
+    {
+      "scanned": false,
+      "text_len": 18332,
+      "price": 0.21,
+      "premium": 50.0,
+      "premiums_all": [
+        50.0,
+        54.4,
+        56.7,
+        66.7,
+        72.1
+      ],
+      "last_close": 0.14,
+      "voting_pct": 978.0,
+      "offeror": "Lee and Lee Trust",
+      "legal": "Section 673 (HK CO)",
+      "code": "00373"
+    },
+    {
+      "scanned": false,
+      "text_len": 1542,
+      "legal": "Section 673 (HK CO)",
+      "code": "00382"
+    },
+    {
+      "scanned": false,
+      "text_len": 8700,
+      "price": 0.01,
+      "voting_pct": 100.0,
+      "legal": "Section 86 (Cayman)",
+      "code": "00445"
+    },
+    {
+      "scanned": false,
+      "text_len": 18108,
+      "premium": 77.33,
+      "premiums_all": [
+        77.33,
+        77.33,
+        79.25,
+        80.22,
+        75.23
+      ],
+      "last_close": 0.075,
+      "voting_pct": 62.74,
+      "offeror": "所有於建議並無直接或間接利益的獨立非執行董事",
+      "legal": "Section 86 (Cayman)",
+      "code": "00459"
+    },
+    {
+      "scanned": false,
+      "text_len": 2160,
+      "legal": "Section 86 (Cayman)",
+      "code": "00469"
+    },
+    {
+      "scanned": false,
+      "text_len": 1554,
+      "legal": "Section 86 (Cayman)",
+      "code": "00477"
+    },
+    {
+      "scanned": false,
+      "text_len": 4256,
+      "legal": "Section 99 (Bermuda)",
+      "code": "00494"
+    },
+    {
+      "scanned": false,
+      "text_len": 1871,
+      "legal": "Section 86 (Cayman)",
+      "code": "00503"
+    },
+    {
+      "scanned": false,
+      "text_len": 3433,
+      "legal": "Section 86 (Cayman)",
+      "code": "00531"
+    },
+    {
+      "scanned": false,
+      "text_len": 22064,
+      "price": 5.0,
+      "last_close": 3.91,
+      "voting_pct": 48.21,
+      "offeror": "於截至本聯合公佈日期根據認購協議及其補充協議發行第二及第 三批認購股份之條件尚未達成",
+      "legal": "Section 99 (Bermuda)",
+      "code": "00566"
+    },
+    {
+      "scanned": false,
+      "text_len": 2072,
+      "legal": "Section 86 (Cayman)",
+      "code": "00569"
+    },
+    {
+      "scanned": false,
+      "text_len": 2273,
+      "code": "00589"
+    },
+    {
+      "scanned": false,
+      "text_len": 2168,
+      "offeror": "非凡領越有限公司",
+      "legal": "Section 99 (Bermuda)",
+      "code": "00592"
+    },
+    {
+      "scanned": false,
+      "text_len": 23120,
+      "price": 4.25,
+      "premium": 34.07,
+      "premiums_all": [
+        34.07,
+        40.92,
+        53.17,
+        64.73,
+        72.49
+      ],
+      "last_close": 3.17,
+      "voting_pct": 39.25,
+      "legal": "Section 673 (HK CO)",
+      "code": "00606"
+    },
+    {
+      "scanned": false,
+      "text_len": 1774,
+      "voting_pct": 100.0,
+      "legal": "Section 99 (Bermuda)",
+      "code": "00638"
+    },
+    {
+      "scanned": false,
+      "text_len": 14804,
+      "price": 0.146,
+      "premium": 91.78,
+      "premiums_all": [
+        91.78,
+        91.26,
+        82.17,
+        62.7,
+        32.2
+      ],
+      "last_close": 0.146,
+      "voting_pct": 100.0,
+      "offeror": "要約人一致行動人士吳宗權先生",
+      "legal": "Section 673 (HK CO)",
+      "code": "00647"
+    },
+    {
+      "scanned": false,
+      "text_len": 31059,
+      "price": 1e-05,
+      "premium": 114.08,
+      "premiums_all": [
+        114.08,
+        111.11,
+        108.22,
+        126.53,
+        122.22
+      ],
+      "last_close": 0.71,
+      "voting_pct": 100.0,
+      "offeror": "尹錦滔先生、劉瑞隆先生、張化橋先生及李文苑女士",
+      "legal": "Section 99 (Bermuda)",
+      "code": "00665"
+    },
+    {
+      "scanned": false,
+      "text_len": 2375,
+      "voting_pct": 100.0,
+      "legal": "Section 99 (Bermuda)",
+      "code": "00665"
+    },
+    {
+      "scanned": false,
+      "text_len": 1885,
+      "legal": "Section 673 (HK CO)",
+      "code": "00668"
+    },
+    {
+      "scanned": false,
+      "text_len": 23368,
+      "price": 0.001,
+      "premium": 22.32,
+      "premiums_all": [
+        22.32,
+        31.36,
+        52.17,
+        55.79,
+        102.88
+      ],
+      "last_close": 3.39,
+      "voting_pct": 6.0,
+      "offeror": "MBK Partners管理的一項或多項基金提供的股權承擔為該等要 約所需現金代價",
+      "code": "00699"
+    },
+    {
+      "scanned": false,
+      "text_len": 1788,
+      "legal": "Section 673 (HK CO)",
+      "code": "00735"
+    },
+    {
+      "scanned": false,
+      "text_len": 2277,
+      "voting_pct": 98.035,
+      "legal": "Section 86 (Cayman)",
+      "code": "00800"
+    },
+    {
+      "scanned": false,
+      "text_len": 2880,
+      "legal": "Section 86 (Cayman)",
+      "code": "00801"
+    },
+    {
+      "scanned": false,
+      "text_len": 1919,
+      "legal": "Section 86 (Cayman)",
+      "code": "00817"
+    },
+    {
+      "scanned": false,
+      "text_len": 2101,
+      "legal": "Section 86 (Cayman)",
+      "code": "00877"
+    },
+    {
+      "scanned": false,
+      "text_len": 20648,
+      "price": 6.87,
+      "premium": 32.1,
+      "premiums_all": [
+        32.1,
+        36.0,
+        41.1,
+        56.5,
+        63.6
+      ],
+      "last_close": 6.48,
+      "voting_pct": 20.75,
+      "offeror": "本聯合公告日期起至要約結束之日止",
+      "code": "00906"
+    },
+    {
+      "scanned": false,
+      "text_len": 3876,
+      "legal": "Section 99 (Bermuda)",
+      "code": "00908"
+    },
+    {
+      "scanned": false,
+      "text_len": 1558,
+      "code": "00917"
+    },
+    {
+      "scanned": false,
+      "text_len": 2828,
+      "code": "00917"
+    },
+    {
+      "scanned": false,
+      "text_len": 1824,
+      "offeror": "皓明控股有限公司根據公司法第99條 以計劃安排方式私有化北京建設",
+      "legal": "Section 99 (Bermuda)",
+      "code": "00925"
+    },
+    {
+      "scanned": false,
+      "text_len": 2309,
+      "legal": "Section 99 (Bermuda)",
+      "code": "00933"
+    },
+    {
+      "scanned": false,
+      "text_len": 26760,
+      "price": 1.28,
+      "premium": 8.47,
+      "premiums_all": [
+        8.47,
+        9.4,
+        20.75,
+        34.74,
+        36.17
+      ],
+      "last_close": 1.18,
+      "voting_pct": 86.91,
+      "offeror": "要約人母公司",
+      "code": "00935"
+    },
+    {
+      "scanned": false,
+      "text_len": 2051,
+      "legal": "Section 86 (Cayman)",
+      "code": "00963"
+    },
+    {
+      "scanned": false,
+      "text_len": 2073,
+      "legal": "Section 99 (Bermuda)",
+      "code": "00982"
+    },
+    {
+      "scanned": false,
+      "text_len": 1702,
+      "legal": "Section 86 (Cayman)",
+      "code": "00985"
+    },
+    {
+      "scanned": false,
+      "text_len": 3871,
+      "legal": "Section 86 (Cayman)",
+      "code": "00993"
+    },
+    {
+      "scanned": false,
+      "text_len": 32019,
+      "price": 3.0,
+      "premium": 54.6,
+      "premiums_all": [
+        54.6,
+        84.7,
+        135.5,
+        162.4,
+        173.0
+      ],
+      "last_close": 1.94,
+      "voting_pct": 63.61,
+      "offeror": "於聯席要約人合作安排",
+      "legal": "Section 99 (Bermuda)",
+      "code": "00999"
+    },
+    {
+      "scanned": false,
+      "text_len": 2155,
+      "legal": "Section 86 (Cayman)",
+      "code": "01006"
+    },
+    {
+      "scanned": false,
+      "text_len": 3324,
+      "voting_pct": 330.0,
+      "legal": "Section 99 (Bermuda)",
+      "code": "01031"
+    },
+    {
+      "scanned": false,
+      "text_len": 2580,
+      "voting_pct": 100.0,
+      "legal": "Section 86 (Cayman)",
+      "code": "01089"
+    },
+    {
+      "scanned": false,
+      "text_len": 38528,
+      "price": 20.8,
+      "premium": 51.2,
+      "premiums_all": [
+        51.2,
+        97.0,
+        101.2,
+        102.5,
+        103.7
+      ],
+      "last_close": 13.76,
+      "voting_pct": 74.97,
+      "offeror": "要約人一致行動人士",
+      "legal": "Section 673 (HK CO)",
+      "code": "01111"
+    },
+    {
+      "scanned": false,
+      "text_len": 2442,
+      "legal": "Section 673 (HK CO)",
+      "code": "01111"
+    },
+    {
+      "scanned": false,
+      "text_len": 1769,
+      "legal": "Section 99 (Bermuda)",
+      "code": "01135"
+    },
+    {
+      "scanned": false,
+      "text_len": 2649,
+      "legal": "Section 86 (Cayman)",
+      "code": "01136"
+    },
+    {
+      "scanned": false,
+      "text_len": 15877,
+      "price": 18.07,
+      "premium": 70.47,
+      "premiums_all": [
+        70.47,
+        99.15
+      ],
+      "last_close": 12.66,
+      "voting_pct": 70.47,
+      "offeror": "於建滔的最高適用百分比率",
+      "code": "01151"
+    },
+    {
+      "scanned": false,
+      "text_len": 4945,
+      "code": "01169"
+    },
+    {
+      "scanned": false,
+      "text_len": 1672,
+      "legal": "Section 86 (Cayman)",
+      "code": "01197"
+    },
+    {
+      "scanned": false,
+      "text_len": 2315,
+      "voting_pct": 875.0,
+      "legal": "Section 86 (Cayman)",
+      "code": "01212"
+    },
+    {
+      "scanned": false,
+      "text_len": 25498,
+      "price": 12.0,
+      "premium": 19.0,
+      "premiums_all": [
+        19.0,
+        19.7,
+        21.2,
+        28.0,
+        25.5
+      ],
+      "last_close": 10.08,
+      "voting_pct": 184.0,
+      "offeror": "管理層股東透過惠州通力",
+      "legal": "Section 86 (Cayman)",
+      "code": "01249"
+    },
+    {
+      "scanned": false,
+      "text_len": 1157,
+      "code": "01275"
+    },
+    {
+      "scanned": false,
+      "text_len": 20628,
+      "price": 0.33,
+      "premium": 29.41,
+      "premiums_all": [
+        29.41,
+        30.43,
+        31.21,
+        31.13,
+        29.41
+      ],
+      "last_close": 0.255,
+      "voting_pct": 100.0,
+      "offeror": "本公司發行 的附帶認購權或可轉換為股份的有關證券",
+      "legal": "Section 86 (Cayman)",
+      "code": "01297"
+    },
+    {
+      "scanned": false,
+      "text_len": 2447,
+      "code": "01317"
+    },
+    {
+      "scanned": false,
+      "text_len": 2942,
+      "price": 2.1,
+      "voting_pct": 8.2,
+      "legal": "Section 86 (Cayman)",
+      "code": "01329"
+    },
+    {
+      "scanned": false,
+      "text_len": 47480,
+      "price": 2.82,
+      "premium": 55.8,
+      "premiums_all": [
+        55.8,
+        58.4,
+        67.9,
+        59.3,
+        51.6
+      ],
+      "last_close": 2.67,
+      "undisturbed_price": 1.81,
+      "voting_pct": 0.62,
+      "offeror": "Gideon Yu 先生、周國勳先生及李鏞新先生",
+      "legal": "Section 86 (Cayman)",
+      "code": "01337"
+    },
+    {
+      "scanned": false,
+      "text_len": 1604,
+      "legal": "Section 86 (Cayman)",
+      "code": "01366"
+    },
+    {
+      "scanned": false,
+      "text_len": 2024,
+      "legal": "Section 86 (Cayman)",
+      "code": "01430"
+    },
+    {
+      "scanned": false,
+      "text_len": 2551,
+      "code": "01438"
+    },
+    {
+      "scanned": false,
+      "text_len": 1807,
+      "legal": "Section 86 (Cayman)",
+      "code": "01469"
+    },
+    {
+      "scanned": false,
+      "text_len": 19555,
+      "price": 1.132,
+      "premium": 11.0,
+      "premiums_all": [
+        11.0,
+        16.9,
+        20.0,
+        22.8,
+        44.9
+      ],
+      "last_close": 1.02,
+      "voting_pct": 56.25,
+      "offeror": "要約人經考慮",
+      "code": "01492"
+    },
+    {
+      "scanned": false,
+      "text_len": 2439,
+      "legal": "Section 673 (HK CO)",
+      "code": "01639"
+    },
+    {
+      "scanned": false,
+      "text_len": 2091,
+      "code": "01649"
+    },
+    {
+      "scanned": false,
+      "text_len": 37657,
+      "price": 0.93,
+      "premium": 45.3,
+      "premiums_all": [
+        45.3,
+        42.6,
+        29.0
+      ],
+      "last_close": 0.8,
+      "voting_pct": 29.0,
+      "legal": "Section 86 (Cayman)",
+      "code": "01665"
+    },
+    {
+      "scanned": false,
+      "text_len": 14990,
+      "price": 2.3,
+      "premium": 63.1,
+      "premiums_all": [
+        63.1,
+        64.4,
+        56.8,
+        55.4,
+        53.2
+      ],
+      "last_close": 1.41,
+      "voting_pct": 0.06,
+      "offeror": "於資本減少而令本公司賬簿上產生的儲備將用於按面值悉數繳足 向要約人所發行的新股份",
+      "legal": "Section 86 (Cayman)",
+      "code": "01700"
+    },
+    {
+      "scanned": false,
+      "text_len": 2058,
+      "code": "01768"
+    },
+    {
+      "scanned": false,
+      "text_len": 28120,
+      "price": 19.08,
+      "premium": 9.99,
+      "premiums_all": [
+        9.99,
+        2.43,
+        9.6,
+        4.45,
+        0.16
+      ],
+      "last_close": 3.15,
+      "voting_pct": 3.68,
+      "offeror": "山東黃金A 股",
+      "legal": "Section 86 (Cayman)",
+      "code": "01787"
+    },
+    {
+      "scanned": false,
+      "text_len": 48536,
+      "price": 3.5,
+      "premium": 26.81,
+      "premiums_all": [
+        26.81,
+        41.76,
+        47.04,
+        55.38,
+        44.86
+      ],
+      "last_close": 2.76,
+      "voting_pct": 99.99,
+      "offeror": "以下非執行董事劉俊先生、王恒忠先生及蔣洪先生",
+      "legal": "Section 86 (Cayman)",
+      "code": "01806"
+    },
+    {
+      "scanned": false,
+      "text_len": 6266,
+      "voting_pct": 89.12,
+      "legal": "Section 673 (HK CO)",
+      "code": "01828"
+    },
+    {
+      "scanned": false,
+      "text_len": 2751,
+      "offeror": "百麗國際控股有限公司",
+      "legal": "Section 86 (Cayman)",
+      "code": "01880"
+    },
+    {
+      "scanned": false,
+      "text_len": 3733,
+      "legal": "Section 86 (Cayman)",
+      "code": "01968"
+    },
+    {
+      "scanned": false,
+      "text_len": 1559,
+      "legal": "Section 86 (Cayman)",
+      "code": "01989"
+    },
+    {
+      "scanned": false,
+      "text_len": 30869,
+      "price": 4.0,
+      "premium": 95.0,
+      "premiums_all": [
+        95.0,
+        110.81,
+        112.07,
+        111.19,
+        110.3
+      ],
+      "last_close": 4.0,
+      "voting_pct": 98.44,
+      "legal": "Section 86 (Cayman)",
+      "code": "01992"
+    },
+    {
+      "scanned": false,
+      "text_len": 2186,
+      "legal": "Section 86 (Cayman)",
+      "code": "02083"
+    },
+    {
+      "scanned": false,
+      "text_len": 4929,
+      "offeror": "MayAir HK Holdings Limited",
+      "legal": "Section 86 (Cayman)",
+      "code": "02115"
+    },
+    {
+      "scanned": false,
+      "text_len": 40581,
+      "price": 5.6,
+      "premium": 34.36,
+      "premiums_all": [
+        34.36,
+        37.32,
+        44.37,
+        36.09,
+        36.42
+      ],
+      "last_close": 4.2,
+      "voting_pct": 30.96,
+      "offeror": "全體獨立非執行董事方和先生、顧炯先生及檀文先生",
+      "legal": "Section 86 (Cayman)",
+      "code": "02148"
+    },
+    {
+      "scanned": false,
+      "text_len": 17545,
+      "price": 0.6,
+      "premium": 15.38,
+      "premiums_all": [
+        15.38,
+        9.09,
+        1.69
+      ],
+      "last_close": 0.52,
+      "voting_pct": 26.2,
+      "offeror": "本公司發行附帶認購權或可轉換為股份的其他相關證券",
+      "legal": "Section 86 (Cayman)",
+      "code": "02207"
+    },
+    {
+      "scanned": false,
+      "text_len": 3091,
+      "legal": "Section 673 (HK CO)",
+      "code": "02217"
+    },
+    {
+      "scanned": false,
+      "text_len": 3871,
+      "legal": "Section 86 (Cayman)",
+      "code": "02277"
+    },
+    {
+      "scanned": false,
+      "text_len": 4411,
+      "legal": "Section 86 (Cayman)",
+      "code": "02292"
+    },
+    {
+      "scanned": false,
+      "text_len": 3546,
+      "price": 2.12,
+      "code": "02300"
+    },
+    {
+      "scanned": false,
+      "text_len": 28120,
+      "price": 19.08,
+      "premium": 9.99,
+      "premiums_all": [
+        9.99,
+        2.43,
+        9.6,
+        4.45,
+        0.16
+      ],
+      "last_close": 3.15,
+      "voting_pct": 3.68,
+      "offeror": "山東黃金A 股",
+      "legal": "Section 86 (Cayman)",
+      "code": "02303"
+    },
+    {
+      "scanned": false,
+      "text_len": 2332,
+      "voting_pct": 25.0,
+      "legal": "Section 86 (Cayman)",
+      "code": "02319"
+    },
+    {
+      "scanned": false,
+      "text_len": 2131,
+      "legal": "Section 86 (Cayman)",
+      "code": "02398"
+    },
+    {
+      "scanned": false,
+      "text_len": 4170,
+      "legal": "Section 86 (Cayman)",
+      "code": "02686"
+    },
+    {
+      "scanned": false,
+      "text_len": 20616,
+      "price": 0.88,
+      "premium": 54.4,
+      "premiums_all": [
+        54.4,
+        77.1,
+        78.5,
+        77.1,
+        77.1
+      ],
+      "last_close": 0.57,
+      "voting_pct": 72.21,
+      "offeror": "本公司發行的附帶認購權或可轉換為股份的有關證券",
+      "legal": "Section 86 (Cayman)",
+      "code": "02788"
+    },
+    {
+      "scanned": false,
+      "text_len": 3155,
+      "legal": "Section 86 (Cayman)",
+      "code": "03308"
+    },
+    {
+      "scanned": false,
+      "text_len": 1742,
+      "legal": "Section 86 (Cayman)",
+      "code": "03326"
+    },
+    {
+      "scanned": false,
+      "text_len": 1765,
+      "code": "03331"
+    },
+    {
+      "scanned": false,
+      "text_len": 2263,
+      "legal": "Section 86 (Cayman)",
+      "code": "03358"
+    },
+    {
+      "scanned": false,
+      "text_len": 2260,
+      "legal": "Section 86 (Cayman)",
+      "code": "03386"
+    },
+    {
+      "scanned": false,
+      "text_len": 3164,
+      "voting_pct": 100.0,
+      "code": "03608"
+    },
+    {
+      "scanned": false,
+      "text_len": 2042,
+      "legal": "Section 86 (Cayman)",
+      "code": "03663"
+    },
+    {
+      "scanned": false,
+      "text_len": 1957,
+      "voting_pct": 1.87,
+      "legal": "Section 86 (Cayman)",
+      "code": "03668"
+    },
+    {
+      "scanned": false,
+      "text_len": 2468,
+      "legal": "Section 86 (Cayman)",
+      "code": "03799"
+    },
+    {
+      "scanned": false,
+      "text_len": 1639,
+      "legal": "Section 86 (Cayman)",
+      "code": "03966"
+    },
+    {
+      "scanned": false,
+      "text_len": 1915,
+      "price": 1.456,
+      "code": "03992"
+    },
+    {
+      "scanned": false,
+      "text_len": 4329,
+      "legal": "Section 86 (Cayman)",
+      "code": "06139"
+    },
+    {
+      "scanned": false,
+      "text_len": 1919,
+      "legal": "Section 86 (Cayman)",
+      "code": "06166"
+    },
+    {
+      "scanned": false,
+      "text_len": 2854,
+      "legal": "Section 86 (Cayman)",
+      "code": "06638"
+    },
+    {
+      "scanned": false,
+      "text_len": 3240,
+      "price": 4.11,
+      "code": "06819"
+    },
+    {
+      "scanned": false,
+      "text_len": 20799,
+      "price": 0.54,
+      "premium": 12.5,
+      "premiums_all": [
+        12.5,
+        12.5,
+        8.43,
+        7.57,
+        4.25
+      ],
+      "last_close": 0.48,
+      "voting_pct": 8.43,
+      "offeror": "皇岦所有獨立非執行董事",
+      "code": "08105"
+    },
+    {
+      "scanned": false,
+      "text_len": 2048,
+      "legal": "Section 86 (Cayman)",
+      "code": "08231"
+    },
+    {
+      "scanned": false,
+      "text_len": 3292,
+      "legal": "Section 86 (Cayman)",
+      "code": "08255"
+    },
+    {
+      "scanned": false,
+      "text_len": 22702,
+      "price": 0.245,
+      "premium": 87.0,
+      "premiums_all": [
+        87.0,
+        122.7,
+        160.6,
+        169.2,
+        214.1
+      ],
+      "last_close": 0.131,
+      "undisturbed_price": 0.089,
+      "voting_pct": 100.0,
+      "offeror": "； (viii)訂立、變更或修訂與關連人士",
+      "legal": "Section 86 (Cayman)",
+      "code": "08257"
+    },
+    {
+      "scanned": false,
+      "text_len": 7058,
+      "voting_pct": 100.0,
+      "legal": "Section 86 (Cayman)",
+      "code": "08346"
+    },
+    {
+      "scanned": false,
+      "text_len": 4835,
+      "code": "08353"
+    },
+    {
+      "scanned": false,
+      "text_len": 1716,
+      "legal": "Section 86 (Cayman)",
+      "code": "08405"
+    },
+    {
+      "scanned": false,
+      "text_len": 4765,
+      "legal": "Section 86 (Cayman)",
+      "code": "08609"
+    },
+    {
+      "scanned": false,
+      "text_len": 2832,
+      "voting_pct": 5.0,
+      "legal": "Section 86 (Cayman)",
+      "code": "09956"
+    },
+    {
+      "scanned": false,
+      "text_len": 2966,
+      "legal": "Section 86 (Cayman)",
+      "code": "09997"
+    }
+  ]
+}

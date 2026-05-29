@@ -1,0 +1,28 @@
+{
+  "total_runs": 11,
+  "by_agent": {
+    "timeline_analyzer": 4,
+    "coordinator": 3,
+    "conditions_analyzer": 1,
+    "pricing_analyzer": 1,
+    "price_performance": 1,
+    "qa_checker": 1
+  },
+  "by_status": {
+    "success": 9,
+    "warning": 0,
+    "error": 2
+  },
+  "by_stock": {
+    "01880": {
+      "runs": 1,
+      "errors": 0
+    },
+    "01337": {
+      "runs": 10,
+      "errors": 2
+    }
+  },
+  "start_time": "2026-05-29 19:00:15",
+  "last_run": "2026-05-29 19:00:44"
+}
