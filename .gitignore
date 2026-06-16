@@ -1,0 +1,28 @@
+# HKEX Privatization Analysis — Git Ignore
+
+# PDF downloads (large files, not needed in repo)
+data/failed_pdfs/
+data/announcements_pdf/
+data/announcements_pdf_v2/
+data/announcements_pdf_v3/
+data/announcements_vote_pdf/
+data/announcements_extract/
+data/pdfs_initial/
+
+# Database (binary, regeneratable)
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temp files
+data/temp_*.pdf
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# WorkBuddy memory (project-local, not for git)
+.workbuddy/memory/
