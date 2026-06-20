@@ -61,11 +61,21 @@ privatization-analysis/
 │
 └── output/                         # 输出报告
     ├── reports/
-    │   ├── 01880_full_report.md    # 百丽完整报告
-    │   ├── 01169_full_report.md    # 海尔完整报告
-    │   ├── 01337_full_report.md    # 雷蛇完整报告
-    │   ├── failed_cases_report.md  # 失败案例汇总
-    │   └── final_verification_report.md  # 最终验证报告
+    │   ├── 00751/                  # 创维集团 (进行中)
+    │   │   └── 00751_full_report.md
+    │   ├── 01169/                  # 海尔电器
+    │   │   └── 01169_full_report.md
+    │   ├── 01337/                  # 雷蛇
+    │   │   └── 01337_full_report.md
+    │   ├── 01880/                  # 百丽国际
+    │   │   ├── 01880_full_report.md
+    │   │   └── 01880_export.json
+    │   ├── in_progress_announcements.md   # 进行中案例公告列表
+    │   ├── failed_cases_final.md          # 失败案例汇总
+    │   ├── conditions_summary.md          # 条件要求汇总
+    │   ├── precedent_conditions.md        # 先决条件类型统计
+    │   ├── final_verification_report.md   # 最终验证报告
+    │   └── timeline_report.html           # 交互式时间线
     ├── comparison/
     │   └── cases_comparison.md     # 跨案例对比
     └── logs/                       # 活动日志

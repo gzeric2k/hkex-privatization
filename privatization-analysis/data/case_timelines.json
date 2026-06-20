@@ -8,17 +8,15 @@
   "00011<br/>80011": {
     "name": "恒生銀行<br/>恒生銀行－Ｒ",
     "announcement": "2025-10-09",
-    "delisting_date": "2025-10-09",
     "scheme_doc_date": "2025-10-30",
-    "court_meeting_date": "2026-01-08",
-    "effective_date": "2026-01-23"
+    "court_meeting_date": "2026-01-08"
   },
   "00015": {
     "name": "盈信控股",
     "announcement": "2020-07-02",
-    "delisting_date": "2020-07-02",
+    "delisting_date": "2020-10-21",
     "court_meeting_date": "2020-10-07",
-    "effective_date": "2020-10-19"
+    "effective_date": "2020-10-21"
   },
   "00016": {
     "name": "新鴻基地產",
@@ -27,7 +25,7 @@
   "00019<br/>00087": {
     "name": "太古股份公司Ａ<br/>太古股份公司Ｂ",
     "announcement": "2018-06-10",
-    "delisting_date": "2018-06-10",
+    "delisting_date": "2018-11-29",
     "scheme_doc_date": "2018-06-29",
     "court_meeting_date": "2018-10-10",
     "effective_date": "2018-11-29"
@@ -35,7 +33,7 @@
   "00020": {
     "name": "會德豐",
     "announcement": "2020-02-27",
-    "delisting_date": "2020-02-27",
+    "delisting_date": "2020-07-23",
     "court_meeting_date": "2020-06-16",
     "effective_date": "2020-07-23"
   },
@@ -47,10 +45,10 @@
   "00043": {
     "name": "卜蜂國際",
     "announcement": "2021-09-30",
-    "delisting_date": "2021-09-30",
+    "delisting_date": "2022-01-14",
     "scheme_doc_date": "2021-10-21",
     "court_meeting_date": "2021-12-15",
-    "effective_date": "2022-01-07"
+    "effective_date": "2022-01-14"
   },
   "00044": {
     "name": "香港飛機工程",
@@ -59,7 +57,7 @@
   "00047": {
     "name": "合興集團",
     "announcement": "2021-09-06",
-    "delisting_date": "2021-09-06",
+    "delisting_date": "2022-01-26",
     "scheme_doc_date": "2021-09-27",
     "court_meeting_date": "2021-12-14",
     "effective_date": "2022-01-26"
@@ -67,14 +65,13 @@
   "00053": {
     "name": "國浩集團",
     "announcement": "2018-07-02",
-    "delisting_date": "2018-07-02",
     "scheme_doc_date": "2018-10-10",
     "court_meeting_date": "2018-11-01"
   },
   "00054": {
     "name": "合和實業",
     "announcement": "2018-12-05",
-    "delisting_date": "2018-12-05",
+    "delisting_date": "2019-05-02",
     "scheme_doc_date": "2018-12-20",
     "court_meeting_date": "2019-03-21",
     "effective_date": "2019-05-02"
@@ -82,7 +79,7 @@
   "00056": {
     "name": "聯合地產（香港）",
     "announcement": "2016-04-18",
-    "delisting_date": "2020-04-20",
+    "delisting_date": "2020-11-25",
     "scheme_doc_date": "2020-06-18",
     "court_meeting_date": "2020-07-15",
     "effective_date": "2020-11-25"
@@ -105,7 +102,7 @@
   "00073": {
     "name": "亞洲果業",
     "announcement": "2019-09-16",
-    "delisting_date": "2019-09-16"
+    "delisting_date": "2019-09-26"
   },
   "00091<br/>01425": {
     "name": "標準資源控股<br/>標準資源一六十一",
@@ -122,7 +119,6 @@
   "00098": {
     "name": "興發鋁業",
     "announcement": "2016-09-22",
-    "delisting_date": "2016-09-22",
     "scheme_doc_date": "2016-10-13",
     "conditions_met_date": "2017-03-21",
     "court_meeting_date": "2017-05-17"
@@ -150,20 +146,19 @@
   "00113": {
     "name": "迪生創建",
     "announcement": "2025-04-29",
-    "delisting_date": "2025-04-29",
     "scheme_doc_date": "2025-05-20",
     "court_meeting_date": "2025-07-18"
   },
   "00118": {
     "name": "大同機械",
     "announcement": "2020-12-11",
-    "delisting_date": "2020-12-11",
+    "delisting_date": "2021-06-18",
     "court_meeting_date": "2021-06-18"
   },
   "00121": {
     "name": "卜蜂蓮花",
     "announcement": "2019-06-19",
-    "delisting_date": "2019-06-19",
+    "delisting_date": "2019-10-25",
     "scheme_doc_date": "2019-09-11",
     "court_meeting_date": "2019-10-04",
     "effective_date": "2019-10-24"
@@ -171,18 +166,18 @@
   "00123": {
     "name": "越秀地產",
     "announcement": "2016-01-20",
-    "delisting_date": "2016-01-20"
+    "delisting_date": "2016-11-29"
   },
   "00127": {
     "name": "華人置業",
     "announcement": "2021-10-06",
-    "delisting_date": "2021-10-06",
+    "delisting_date": "2021-12-06",
     "scheme_doc_date": "2021-10-27"
   },
   "00128": {
     "name": "安寧控股",
     "announcement": "2023-06-02",
-    "delisting_date": "2023-06-02",
+    "delisting_date": "2023-09-26",
     "scheme_doc_date": "2023-06-21",
     "court_meeting_date": "2023-09-26"
   },
@@ -209,7 +204,7 @@
   "00153": {
     "name": "中國賽特",
     "announcement": "2022-05-17",
-    "delisting_date": "2022-05-18"
+    "delisting_date": "2022-11-15"
   },
   "00155": {
     "name": "中國源暢",
@@ -219,14 +214,14 @@
   "00161": {
     "name": "中航國際控股",
     "announcement": "2019-10-02",
-    "delisting_date": "2019-10-02",
+    "delisting_date": "2020-04-17",
     "scheme_doc_date": "2020-01-07",
     "effective_date": "2020-04-17"
   },
   "00170": {
     "name": "中國資本",
     "announcement": "2017-07-04",
-    "delisting_date": "2017-07-04",
+    "delisting_date": "2017-11-06",
     "scheme_doc_date": "2017-07-21",
     "court_meeting_date": "2017-10-25",
     "effective_date": "2017-11-06"
@@ -239,10 +234,10 @@
   "00190": {
     "name": "香港建設（控股）",
     "announcement": "2021-01-17",
-    "delisting_date": "2021-01-17",
+    "delisting_date": "2021-06-08",
     "suspension_date": "2021-04-23",
     "court_meeting_date": "2021-05-04",
-    "effective_date": "2021-05-28"
+    "effective_date": "2021-06-08"
   },
   "00198": {
     "name": "星美控股",
@@ -252,18 +247,18 @@
   "00207": {
     "name": "大悅城地產",
     "announcement": "2025-07-31",
-    "delisting_date": "2025-07-31",
+    "delisting_date": "2025-11-26",
     "scheme_doc_date": "2025-08-21",
     "court_meeting_date": "2025-11-17",
-    "effective_date": "2025-11-24"
+    "effective_date": "2025-11-26"
   },
   "00208": {
     "name": "保利達資產",
     "announcement": "2021-01-21",
-    "delisting_date": "2021-01-21",
+    "delisting_date": "2021-05-24",
     "scheme_doc_date": "2021-02-11",
     "court_meeting_date": "2021-05-10",
-    "effective_date": "2021-05-21"
+    "effective_date": "2021-05-24"
   },
   "00211": {
     "name": "STYLAND HOLD",
@@ -273,25 +268,23 @@
     "name": "易易壹金融",
     "announcement": "2020-08-12",
     "scheme_doc_date": "2020-08-12",
-    "delisting_date": "2020-08-12",
+    "delisting_date": "2020-10-16",
     "court_meeting_date": "2020-09-08",
-    "effective_date": "2020-09-18"
+    "effective_date": "2020-10-16"
   },
   "00226": {
     "name": "力寶",
     "announcement": "2025-05-28",
-    "delisting_date": "2025-05-28",
     "scheme_doc_date": "2025-06-27",
-    "court_meeting_date": "2025-08-20",
-    "effective_date": "2025-09-19"
+    "court_meeting_date": "2025-08-20"
   },
   "00230": {
     "name": "五礦地產",
     "announcement": "2025-11-13",
     "scheme_doc_date": "2025-11-13",
-    "delisting_date": "2025-11-13",
+    "delisting_date": "2026-03-02",
     "court_meeting_date": "2026-02-09",
-    "effective_date": "2026-02-26"
+    "effective_date": "2026-03-02"
   },
   "00230<br/>40768": {
     "name": "五礦地產<br/>EXP LEAD B",
@@ -312,7 +305,7 @@
   "00238": {
     "name": "長興國際",
     "announcement": "2021-10-29",
-    "delisting_date": "2021-10-29"
+    "delisting_date": "2022-02-07"
   },
   "00246": {
     "name": "瑞金礦業",
@@ -327,12 +320,12 @@
   "00255": {
     "name": "龍記集團",
     "announcement": "2023-09-22",
-    "delisting_date": "2023-09-22"
+    "delisting_date": "2024-01-31"
   },
   "00263": {
     "name": "高富集團控股",
     "announcement": "2022-10-14",
-    "delisting_date": "2022-10-14",
+    "delisting_date": "2022-10-17",
     "suspension_date": "2022-10-17"
   },
   "00265": {
@@ -342,10 +335,10 @@
   "00273": {
     "name": "茂宸集團",
     "announcement": "2023-06-11",
-    "delisting_date": "2023-06-11",
+    "delisting_date": "2023-11-10",
     "scheme_doc_date": "2023-06-30",
     "court_meeting_date": "2023-10-03",
-    "effective_date": "2023-11-07"
+    "effective_date": "2023-11-10"
   },
   "00275": {
     "name": "凱華集團",
@@ -360,7 +353,7 @@
   "00281": {
     "name": "川河集團",
     "announcement": "2021-01-18",
-    "delisting_date": "2021-01-18",
+    "delisting_date": "2021-08-19",
     "scheme_doc_date": "2021-06-30",
     "court_meeting_date": "2021-07-23",
     "effective_date": "2021-08-19"
@@ -375,15 +368,15 @@
     "announcement": "2017-03-20",
     "scheme_doc_date": "2017-04-19",
     "suspension_date": "2017-05-25",
-    "delisting_date": "2017-05-25"
+    "delisting_date": "2017-08-16"
   },
   "00292": {
     "name": "泛海酒店",
     "announcement": "2024-06-20",
     "scheme_doc_date": "2024-07-24",
-    "delisting_date": "2024-08-29",
+    "delisting_date": "2024-10-20",
     "court_meeting_date": "2024-09-23",
-    "effective_date": "2024-10-13"
+    "effective_date": "2024-10-20"
   },
   "00307": {
     "name": "優派能源發展",
@@ -393,7 +386,7 @@
   "00319": {
     "name": "勤美達國際",
     "announcement": "2017-05-29",
-    "delisting_date": "2017-05-29",
+    "delisting_date": "2017-10-04",
     "scheme_doc_date": "2017-06-19",
     "court_meeting_date": "2017-08-30",
     "effective_date": "2017-10-04"
@@ -406,17 +399,17 @@
     "name": "中外運航運",
     "announcement": "2018-09-27",
     "scheme_doc_date": "2018-10-18",
-    "delisting_date": "2018-11-20",
+    "delisting_date": "2019-01-15",
     "court_meeting_date": "2018-12-13",
-    "effective_date": "2019-01-11"
+    "effective_date": "2019-01-15"
   },
   "00373": {
     "name": "聯合集團",
     "announcement": "2020-04-20",
-    "delisting_date": "2020-04-20",
+    "delisting_date": "2021-04-22",
     "scheme_doc_date": "2020-05-11",
     "court_meeting_date": "2020-07-15",
-    "effective_date": "2020-11-25"
+    "effective_date": "2021-04-22"
   },
   "00378": {
     "name": "五龍動力",
@@ -426,7 +419,7 @@
   "00382": {
     "name": "威靈控股",
     "announcement": "2017-11-09",
-    "delisting_date": "2017-11-09",
+    "delisting_date": "2018-02-15",
     "scheme_doc_date": "2017-11-29",
     "court_meeting_date": "2018-02-05",
     "effective_date": "2018-02-15"
@@ -439,12 +432,12 @@
   "00402": {
     "name": "天下圖控股",
     "announcement": "2020-03-31",
-    "delisting_date": "2020-03-31"
+    "delisting_date": "2020-07-24"
   },
   "00416": {
     "name": "錦州銀行",
     "announcement": "2024-01-26",
-    "delisting_date": "2024-01-26",
+    "delisting_date": "2024-04-12",
     "suspension_date": "2024-02-08",
     "scheme_doc_date": "2024-02-08"
   },
@@ -455,17 +448,15 @@
   "00422": {
     "name": "越南製造加工出口",
     "announcement": "2020-06-05",
-    "delisting_date": "2020-06-05",
+    "delisting_date": "2020-09-14",
     "scheme_doc_date": "2020-08-14",
     "court_meeting_date": "2020-09-14"
   },
   "00445": {
     "name": "中集天達",
     "announcement": "2020-10-04",
-    "delisting_date": "2020-10-04",
     "scheme_doc_date": "2020-10-23",
-    "court_meeting_date": "2020-12-24",
-    "effective_date": "2021-01-07"
+    "court_meeting_date": "2020-12-24"
   },
   "00449": {
     "name": "志高控股",
@@ -475,29 +466,29 @@
   "00459": {
     "name": "鋑聯控股",
     "announcement": "2025-12-09",
-    "delisting_date": "2025-12-09",
     "scheme_doc_date": "2025-12-30",
     "court_meeting_date": "2026-02-20",
-    "effective_date": "2026-03-20"
+    "delisting_date": "2026-03-27",
+    "effective_date": "2026-03-27"
   },
   "00462": {
     "name": "天然乳品",
     "announcement": "2022-08-19",
-    "delisting_date": "2022-08-19"
+    "delisting_date": "2022-11-23"
   },
   "00469": {
     "name": "凱普松國際",
     "announcement": "2020-06-05",
-    "delisting_date": "2020-06-05",
+    "delisting_date": "2020-10-22",
     "court_meeting_date": "2020-09-23",
-    "effective_date": "2020-10-09"
+    "effective_date": "2020-10-22"
   },
   "00477": {
     "name": "奧普集團控股",
     "announcement": "2016-05-29",
-    "delisting_date": "2016-05-29",
     "scheme_doc_date": "2016-06-17",
     "court_meeting_date": "2016-09-14",
+    "delisting_date": "2016-09-29",
     "effective_date": "2016-09-29"
   },
   "00479": {
@@ -514,17 +505,22 @@
   "00489": {
     "name": "東風集團股份",
     "announcement": "2025-08-22",
-    "delisting_date": "2025-08-22",
     "scheme_doc_date": "2025-09-26",
-    "conditions_met_date": "2026-01-13"
+    "conditions_met_date": "2026-01-13",
+    "delisting_date": "2026-03-18",
+    "individual_conditions": {
+      "发改委审批": "2026-01-13",
+      "商务部审批": "2026-01-13",
+      "证监会审批": "2026-01-13"
+    }
   },
   "00494": {
     "name": "利豐",
     "announcement": "2020-03-20",
-    "delisting_date": "2020-03-20",
+    "delisting_date": "2020-05-26",
     "scheme_doc_date": "2020-04-09",
     "court_meeting_date": "2020-05-12",
-    "effective_date": "2020-05-22"
+    "effective_date": "2020-05-26"
   },
   "00495": {
     "name": "PALADIN",
@@ -534,10 +530,10 @@
   "00503": {
     "name": "朗生醫藥",
     "announcement": "2023-09-17",
-    "delisting_date": "2023-09-17",
+    "delisting_date": "2023-12-18",
     "scheme_doc_date": "2023-10-06",
     "court_meeting_date": "2023-11-27",
-    "effective_date": "2023-12-15"
+    "effective_date": "2023-12-18"
   },
   "00530": {
     "name": "高銀金融",
@@ -547,15 +543,14 @@
   "00531": {
     "name": "順誠",
     "announcement": "2024-07-16",
-    "delisting_date": "2024-07-16",
+    "delisting_date": "2024-11-05",
     "scheme_doc_date": "2024-08-05",
     "court_meeting_date": "2024-10-21",
-    "effective_date": "2024-10-27"
+    "effective_date": "2024-11-05"
   },
   "00533": {
     "name": "金利來集團",
     "announcement": "2024-12-17",
-    "delisting_date": "2024-12-17",
     "scheme_doc_date": "2025-01-07",
     "court_meeting_date": "2025-05-09"
   },
@@ -567,26 +562,26 @@
   "00549": {
     "name": "奇峰化纖",
     "announcement": "2016-10-18",
-    "delisting_date": "2016-12-02",
+    "delisting_date": "2017-06-07",
     "scheme_doc_date": "2017-04-03"
   },
   "00555": {
     "name": "御泰中彩控股",
     "announcement": "2020-12-04",
-    "delisting_date": "2020-12-04"
+    "delisting_date": "2021-05-04"
   },
   "00566": {
     "name": "漢能薄膜發電",
     "announcement": "2018-11-01",
-    "delisting_date": "2019-02-26",
+    "delisting_date": "2019-06-06",
     "scheme_doc_date": "2019-04-25",
     "court_meeting_date": "2019-05-19",
-    "effective_date": "2019-06-05"
+    "effective_date": "2019-06-06"
   },
   "00569": {
     "name": "中國自動化",
     "announcement": "2019-06-14",
-    "delisting_date": "2019-06-14",
+    "delisting_date": "2019-10-25",
     "scheme_doc_date": "2019-07-04",
     "court_meeting_date": "2019-09-23",
     "effective_date": "2019-10-25"
@@ -594,7 +589,6 @@
   "00570": {
     "name": "中國中藥",
     "announcement": "2021-01-29",
-    "delisting_date": "2024-02-21",
     "scheme_doc_date": "2024-03-11"
   },
   "00571<br/>01125": {
@@ -614,23 +608,23 @@
   "00579": {
     "name": "京能清潔能源",
     "announcement": "2020-11-17",
-    "delisting_date": "2020-11-17",
+    "delisting_date": "2021-03-01",
     "scheme_doc_date": "2020-12-08"
   },
   "00589": {
     "name": "寶國國際",
     "announcement": "2018-06-07",
     "court_meeting_date": "2018-07-27",
-    "effective_date": "2018-08-20",
-    "delisting_date": "2018-08-20"
+    "effective_date": "2018-08-22",
+    "delisting_date": "2025-10-22"
   },
   "00592": {
     "name": "BOSSINI INT'L",
     "announcement": "2024-10-16",
     "scheme_doc_date": "2024-11-20",
-    "delisting_date": "2024-12-20",
+    "delisting_date": "2025-03-14",
     "court_meeting_date": "2025-02-10",
-    "effective_date": "2025-03-04"
+    "effective_date": "2025-03-14"
   },
   "00593": {
     "name": "天洋國際控股",
@@ -644,15 +638,13 @@
   "00606": {
     "name": "中國糧油控股",
     "announcement": "2019-11-28",
-    "delisting_date": "2019-11-28",
     "scheme_doc_date": "2019-12-18",
-    "court_meeting_date": "2020-03-06",
-    "effective_date": "2020-03-19"
+    "court_meeting_date": "2020-03-06"
   },
   "00625": {
     "name": "睿富房地產基金",
     "announcement": "2021-08-30",
-    "delisting_date": "2021-08-30",
+    "delisting_date": "2021-10-21",
     "effective_date": "2021-10-21"
   },
   "00633": {
@@ -663,18 +655,18 @@
   "00638": {
     "name": "建溢集團",
     "announcement": "2024-04-18",
-    "delisting_date": "2024-04-18",
+    "delisting_date": "2024-08-22",
     "scheme_doc_date": "2024-06-28",
     "court_meeting_date": "2024-07-26",
-    "effective_date": "2024-08-19"
+    "effective_date": "2024-08-22"
   },
   "00647": {
     "name": "JOYCE BOUTIQUE",
     "announcement": "2019-06-06",
     "scheme_doc_date": "2019-07-22",
     "court_meeting_date": "2019-07-22",
-    "delisting_date": "2019-08-27",
-    "effective_date": "2020-04-23"
+    "delisting_date": "2020-04-24",
+    "effective_date": "2020-04-24"
   },
   "00663": {
     "name": "金山能源",
@@ -684,29 +676,29 @@
   "00665": {
     "name": "海通國際",
     "announcement": "2023-10-13",
-    "delisting_date": "2023-10-13",
     "scheme_doc_date": "2023-10-27",
     "conditions_met_date": "2023-11-15",
     "court_meeting_date": "2023-12-15",
-    "effective_date": "2024-01-08"
+    "individual_conditions": {
+      "国资委审批": "2023-11-15",
+      "证监会审批": "2023-11-15"
+    }
   },
   "00665<br/>04484<br/>40057<br/>40688": {
     "name": "海通國際<br/>HTISEC B24",
-    "announcement": "2023-10-06",
-    "delisting_date": "2023-10-06",
-    "effective_date": "2024-01-10"
+    "announcement": "2023-10-06"
   },
   "00666": {
     "name": "新工投資",
     "announcement": "2021-02-10",
     "scheme_doc_date": "2021-02-10",
-    "delisting_date": "2021-02-10",
+    "delisting_date": "2021-03-12",
     "court_meeting_date": "2021-03-12"
   },
   "00668": {
     "name": "東銀國際控股",
     "announcement": "2024-09-02",
-    "delisting_date": "2024-09-02",
+    "delisting_date": "2025-03-03",
     "scheme_doc_date": "2024-09-23",
     "court_meeting_date": "2025-01-17",
     "effective_date": "2025-03-03"
@@ -714,27 +706,27 @@
   "00678": {
     "name": "雲頂香港",
     "announcement": "2017-10-03",
-    "delisting_date": "2017-10-03"
+    "delisting_date": "2023-05-11"
   },
   "00680": {
     "name": "南海控股",
     "announcement": "2023-10-16",
-    "delisting_date": "2023-10-16"
+    "delisting_date": "2023-11-10"
   },
   "00692": {
     "name": "神舟樂園",
     "announcement": "2019-08-21",
-    "delisting_date": "2019-08-21"
+    "delisting_date": "2019-12-09"
   },
   "00699": {
     "name": "神州租車",
     "announcement": "2020-11-13",
-    "delisting_date": "2021-03-04"
+    "delisting_date": "2021-07-05"
   },
   "00705": {
     "name": "鼎和礦業",
     "announcement": "2018-05-28",
-    "delisting_date": "2018-05-28",
+    "delisting_date": "2018-08-08",
     "suspension_date": "2018-08-08"
   },
   "00715": {
@@ -746,27 +738,26 @@
     "name": "永保林業",
     "announcement": "2018-02-09",
     "suspension_date": "2018-02-09",
-    "delisting_date": "2018-02-09"
+    "delisting_date": "2020-10-09"
   },
   "00735": {
     "name": "中國電力清潔能源",
     "announcement": "2017-06-14",
     "scheme_doc_date": "2017-06-14",
     "court_meeting_date": "2017-07-07",
-    "effective_date": "2017-07-18",
-    "delisting_date": "2019-03-28"
+    "effective_date": "2019-08-19",
+    "delisting_date": "2019-08-19"
   },
   "00743": {
     "name": "亞洲水泥（中國）",
     "announcement": "2024-06-05",
-    "delisting_date": "2024-06-05",
+    "delisting_date": "2024-08-26",
     "scheme_doc_date": "2024-06-25",
     "court_meeting_date": "2024-08-26"
   },
   "00751": {
     "name": "創維集團",
-    "announcement": "2026-01-20",
-    "delisting_date": "2026-01-20"
+    "announcement": "2026-01-20"
   },
   "00758": {
     "name": "新華聯資本",
@@ -776,12 +767,12 @@
   "00761": {
     "name": "百營環球資源",
     "announcement": "2017-05-24",
-    "delisting_date": "2017-05-24"
+    "delisting_date": "2018-08-22"
   },
   "00778": {
     "name": "置富產業信託",
     "announcement": "2019-06-19",
-    "delisting_date": "2019-06-19"
+    "delisting_date": "2019-10-16"
   },
   "00787": {
     "name": "利標品牌",
@@ -791,18 +782,18 @@
   "00800": {
     "name": "Ａ８新媒體",
     "announcement": "2024-06-12",
-    "delisting_date": "2024-06-12",
+    "delisting_date": "2024-09-22",
     "scheme_doc_date": "2024-07-03",
     "court_meeting_date": "2024-08-23",
-    "effective_date": "2024-09-18"
+    "effective_date": "2024-09-22"
   },
   "00801": {
     "name": "金衛醫療",
     "announcement": "2020-06-17",
-    "delisting_date": "2020-06-17",
+    "delisting_date": "2020-10-19",
     "scheme_doc_date": "2020-07-08",
     "court_meeting_date": "2020-09-16",
-    "effective_date": "2020-10-15"
+    "effective_date": "2020-10-19"
   },
   "00802": {
     "name": "中國錢包",
@@ -812,7 +803,7 @@
   "00805": {
     "name": "GLENCORE-S",
     "announcement": "2017-10-31",
-    "delisting_date": "2017-10-31"
+    "delisting_date": "2017-12-19"
   },
   "00812": {
     "name": "西證國際證券",
@@ -822,17 +813,19 @@
   "00816": {
     "name": "華電福新",
     "announcement": "2020-06-01",
-    "delisting_date": "2020-06-01",
     "scheme_doc_date": "2020-08-26"
   },
   "00817": {
     "name": "中國金茂",
     "announcement": "2022-06-10",
-    "delisting_date": "2022-06-10",
     "scheme_doc_date": "2022-06-30",
+    "delisting_date": "2022-06-30",
     "conditions_met_date": "2022-10-17",
     "court_meeting_date": "2022-11-23",
-    "effective_date": "2022-12-02"
+    "individual_conditions": {
+      "反垄断审批(市场监管总局)": "2022-10-17",
+      "国资委审批": "2022-10-17"
+    }
   },
   "00825": {
     "name": "新世界百貨中國",
@@ -852,12 +845,12 @@
   "00847": {
     "name": "哈薩克礦業－Ｓ",
     "announcement": "2018-04-26",
-    "delisting_date": "2018-04-26"
+    "delisting_date": "2018-07-31"
   },
   "00850": {
     "name": "久康國際",
     "announcement": "2020-03-25",
-    "delisting_date": "2020-03-25"
+    "delisting_date": "2020-03-26"
   },
   "00872": {
     "name": "泰坦智華科技",
@@ -872,14 +865,14 @@
   "00877": {
     "name": "昂納科技集團",
     "announcement": "2020-07-08",
-    "delisting_date": "2020-07-08",
+    "delisting_date": "2020-10-16",
     "court_meeting_date": "2020-09-25",
-    "effective_date": "2020-10-12"
+    "effective_date": "2020-10-16"
   },
   "00878": {
     "name": "金朝陽集團",
     "announcement": "2025-03-07",
-    "delisting_date": "2025-03-07",
+    "delisting_date": "2025-05-23",
     "scheme_doc_date": "2025-03-28",
     "court_meeting_date": "2025-05-23"
   },
@@ -896,10 +889,8 @@
   "00903": {
     "name": "冠捷科技",
     "announcement": "2019-08-12",
-    "delisting_date": "2019-08-12",
     "scheme_doc_date": "2019-08-30",
-    "court_meeting_date": "2019-10-30",
-    "effective_date": "2019-11-11"
+    "court_meeting_date": "2019-10-30"
   },
   "00904": {
     "name": "中綠",
@@ -909,27 +900,37 @@
   "00906": {
     "name": "中糧包裝",
     "announcement": "2023-12-06",
-    "delisting_date": "2023-12-06",
-    "conditions_met_date": "2024-10-24"
+    "delisting_date": "2025-04-15",
+    "conditions_met_date": "2024-10-24",
+    "individual_conditions": {
+      "反垄断审批(市场监管总局)": "2024-10-24",
+      "发改委审批": "2024-10-24",
+      "商务部审批": "2024-10-24",
+      "国资委审批": "2024-10-24",
+      "证监会审批": "2024-10-24"
+    }
   },
   "00908": {
     "name": "珠海控股投資",
     "announcement": "2021-01-22",
-    "delisting_date": "2021-01-22",
     "scheme_doc_date": "2021-04-20",
     "court_meeting_date": "2021-05-18",
-    "effective_date": "2021-06-09"
+    "individual_conditions": {
+      "商务部审批": "2021-03-10",
+      "发改委审批": "2021-03-11",
+      "外管局审批": "2021-03-19"
+    }
   },
   "00909": {
     "name": "中大國際",
     "announcement": "2018-06-19",
-    "delisting_date": "2018-06-19"
+    "delisting_date": "2019-03-05"
   },
   "00917": {
     "name": "新世界中國",
     "announcement": "2016-01-06",
     "scheme_doc_date": "2016-01-21",
-    "delisting_date": "2016-03-21",
+    "delisting_date": "2016-08-03",
     "suspension_date": "2016-04-05"
   },
   "00917<br/>05824<br/>85914": {
@@ -939,29 +940,29 @@
   "00918": {
     "name": "國能國際資產",
     "announcement": "2018-06-11",
-    "delisting_date": "2018-09-18",
+    "delisting_date": "2019-12-11",
     "suspension_date": "2019-02-01"
   },
   "00925": {
     "name": "北京建設",
     "announcement": "2025-06-17",
-    "delisting_date": "2025-06-17",
+    "delisting_date": "2025-08-28",
     "scheme_doc_date": "2025-07-08",
     "court_meeting_date": "2025-08-20",
-    "effective_date": "2025-08-24"
+    "effective_date": "2025-08-28"
   },
   "00933": {
     "name": "光匯石油",
     "announcement": "2020-10-09",
-    "delisting_date": "2020-10-09",
+    "delisting_date": "2025-03-14",
     "scheme_doc_date": "2025-01-03",
     "court_meeting_date": "2025-02-10",
-    "effective_date": "2025-03-04"
+    "effective_date": "2025-03-14"
   },
   "00935": {
     "name": "龍翔集團",
     "announcement": "2021-10-08",
-    "delisting_date": "2021-10-08"
+    "delisting_date": "2022-08-23"
   },
   "00939": {
     "name": "建設銀行",
@@ -975,18 +976,18 @@
   "00948": {
     "name": "融達控股",
     "announcement": "2017-08-29",
-    "delisting_date": "2017-08-29"
+    "delisting_date": "2017-09-29"
   },
   "00958": {
     "name": "華能新能源",
     "announcement": "2019-10-03",
-    "delisting_date": "2019-10-03",
+    "delisting_date": "2020-03-18",
     "scheme_doc_date": "2019-10-24"
   },
   "00963": {
     "name": "華熙生物科技",
     "announcement": "2017-06-19",
-    "delisting_date": "2017-06-19",
+    "delisting_date": "2017-10-31",
     "scheme_doc_date": "2017-07-10",
     "court_meeting_date": "2017-10-16",
     "effective_date": "2017-10-31"
@@ -1005,18 +1006,16 @@
   "00982": {
     "name": "華發物業服務",
     "announcement": "2024-05-27",
-    "delisting_date": "2024-05-27",
     "scheme_doc_date": "2024-06-17",
-    "court_meeting_date": "2024-08-28",
-    "effective_date": "2024-09-26"
+    "court_meeting_date": "2024-08-28"
   },
   "00985": {
     "name": "中譽集團",
     "announcement": "2023-09-03",
-    "delisting_date": "2023-09-03",
+    "delisting_date": "2023-12-04",
     "scheme_doc_date": "2023-09-22",
     "court_meeting_date": "2023-11-20",
-    "effective_date": "2023-12-01"
+    "effective_date": "2023-12-04"
   },
   "00987": {
     "name": "中國再生能源投資",
@@ -1031,10 +1030,10 @@
   "00993": {
     "name": "華融金控",
     "announcement": "2020-07-06",
-    "delisting_date": "2020-07-06",
+    "delisting_date": "2020-11-11",
     "scheme_doc_date": "2020-08-10",
     "court_meeting_date": "2020-10-27",
-    "effective_date": "2020-11-09"
+    "effective_date": "2020-11-11"
   },
   "00996": {
     "name": "嘉年華國際",
@@ -1044,14 +1043,12 @@
   "00999": {
     "name": "I.T",
     "announcement": "2020-12-06",
-    "delisting_date": "2020-12-06",
-    "scheme_doc_date": "2021-03-21",
-    "effective_date": "2021-04-27"
+    "scheme_doc_date": "2021-03-21"
   },
   "01006": {
     "name": "長壽花食品",
     "announcement": "2020-09-07",
-    "delisting_date": "2020-09-07",
+    "delisting_date": "2020-12-04",
     "scheme_doc_date": "2020-09-28",
     "court_meeting_date": "2020-11-19",
     "effective_date": "2020-12-04"
@@ -1077,16 +1074,16 @@
   "01030": {
     "name": "新城發展控股",
     "announcement": "2017-07-18",
-    "delisting_date": "2017-07-18",
+    "delisting_date": "2017-10-17",
     "scheme_doc_date": "2017-09-22",
     "court_meeting_date": "2017-10-17"
   },
   "01031": {
     "name": "金利豐金融",
     "announcement": "2022-10-24",
-    "delisting_date": "2022-10-24",
+    "delisting_date": "2023-02-23",
     "scheme_doc_date": "2022-11-14",
-    "effective_date": "2023-02-20"
+    "effective_date": "2023-02-23"
   },
   "01034": {
     "name": "富匯國際集團控股",
@@ -1095,7 +1092,7 @@
   "01035": {
     "name": "ＢＢＩ生命科學",
     "announcement": "2020-01-20",
-    "delisting_date": "2020-01-20"
+    "delisting_date": "2020-03-09"
   },
   "01041": {
     "name": "林達控股",
@@ -1109,7 +1106,7 @@
   "01060": {
     "name": "阿里影業",
     "announcement": "2020-06-18",
-    "delisting_date": "2020-06-18"
+    "delisting_date": "2020-12-02"
   },
   "01076": {
     "name": "博華太平洋",
@@ -1119,15 +1116,15 @@
   "01085": {
     "name": "亨鑫科技",
     "announcement": "2017-10-24",
-    "delisting_date": "2017-10-24"
+    "delisting_date": "2018-02-01"
   },
   "01089": {
     "name": "樂遊科技控股",
     "announcement": "2020-08-27",
-    "delisting_date": "2020-08-27",
+    "delisting_date": "2020-12-22",
     "scheme_doc_date": "2020-09-08",
     "court_meeting_date": "2020-12-11",
-    "effective_date": "2020-12-21"
+    "effective_date": "2020-12-22"
   },
   "01096": {
     "name": "中能國際控股",
@@ -1159,13 +1156,13 @@
     "name": "創興銀行",
     "announcement": "2021-06-08",
     "scheme_doc_date": "2021-06-08",
-    "delisting_date": "2021-07-16",
+    "delisting_date": "2021-09-23",
     "court_meeting_date": "2021-08-30"
   },
   "01111<br/>04419<br/>05249<br/>40329": {
     "name": "創興銀行<br/>CH BANK NC",
     "announcement": "2021-05-19",
-    "delisting_date": "2021-05-19",
+    "delisting_date": "2021-09-27",
     "effective_date": "2021-09-27"
   },
   "01125": {
@@ -1181,30 +1178,30 @@
   "01133": {
     "name": "哈爾濱電氣",
     "announcement": "2018-12-27",
-    "delisting_date": "2018-12-27",
+    "delisting_date": "2019-07-19",
     "scheme_doc_date": "2019-02-21",
     "court_meeting_date": "2019-04-26"
   },
   "01135": {
     "name": "ASIA SATELLITE",
     "announcement": "2019-06-28",
-    "delisting_date": "2019-06-28",
+    "delisting_date": "2019-09-04",
     "scheme_doc_date": "2019-07-18",
     "court_meeting_date": "2019-08-23",
-    "effective_date": "2019-09-02"
+    "effective_date": "2019-09-04"
   },
   "01136": {
     "name": "台泥國際集團",
     "announcement": "2017-04-20",
-    "delisting_date": "2017-04-20",
+    "delisting_date": "2017-11-17",
     "scheme_doc_date": "2017-05-25",
     "court_meeting_date": "2017-08-03",
-    "effective_date": "2017-11-12"
+    "effective_date": "2017-11-17"
   },
   "01139": {
     "name": "華多利集團",
     "announcement": "2017-08-07",
-    "delisting_date": "2017-08-08"
+    "delisting_date": "2022-02-08"
   },
   "01141": {
     "name": "天順證券",
@@ -1213,13 +1210,13 @@
   "01143": {
     "name": "中國儲能科技發展",
     "announcement": "2026-03-30",
-    "delisting_date": "2026-03-30",
+    "delisting_date": "",
     "scheme_doc_date": "2026-04-20"
   },
   "01151": {
     "name": "依利安達",
     "announcement": "2020-04-03",
-    "delisting_date": "2020-07-23"
+    "delisting_date": "2020-09-24"
   },
   "01158": {
     "name": "開元酒店",
@@ -1234,16 +1231,16 @@
   "01169": {
     "name": "海爾電器",
     "announcement": "2019-12-16",
-    "delisting_date": "2020-07-31",
+    "delisting_date": "2020-12-22",
     "conditions_met_date": "2020-09-01",
     "scheme_doc_date": "2020-09-01",
     "court_meeting_date": "2020-12-09",
-    "effective_date": "2020-12-20"
+    "effective_date": "2020-12-22"
   },
   "01174": {
     "name": "太平洋恩利",
     "announcement": "2019-08-23",
-    "delisting_date": "2019-08-23"
+    "delisting_date": "2019-09-24"
   },
   "01175": {
     "name": "鮮馳達控股",
@@ -1253,7 +1250,7 @@
     "name": "匯銀控股集團",
     "announcement": "2021-01-08",
     "suspension_date": "2021-01-08",
-    "delisting_date": "2022-05-13"
+    "delisting_date": "2022-08-19"
   },
   "01183": {
     "name": "澳能建設",
@@ -1277,7 +1274,7 @@
   "01190": {
     "name": "航標控股",
     "announcement": "2020-05-17",
-    "delisting_date": "2020-05-17"
+    "delisting_date": "2021-03-09"
   },
   "01192": {
     "name": "泰山石化",
@@ -1292,7 +1289,7 @@
   "01197": {
     "name": "中國恒石",
     "announcement": "2019-04-04",
-    "delisting_date": "2019-04-04",
+    "delisting_date": "2019-07-02",
     "scheme_doc_date": "2019-04-25",
     "court_meeting_date": "2019-06-18",
     "effective_date": "2019-07-04"
@@ -1313,9 +1310,9 @@
     "name": "利福國際",
     "announcement": "2022-08-26",
     "scheme_doc_date": "2022-08-26",
-    "delisting_date": "2022-10-27",
+    "delisting_date": "2022-12-20",
     "court_meeting_date": "2022-11-21",
-    "effective_date": "2022-12-16"
+    "effective_date": "2022-12-20"
   },
   "01216": {
     "name": "中原銀行",
@@ -1360,14 +1357,14 @@
   "01249": {
     "name": "通力電子",
     "announcement": "2020-10-30",
-    "delisting_date": "2020-10-30",
+    "delisting_date": "2021-03-05",
     "court_meeting_date": "2021-02-23",
     "effective_date": "2021-03-05"
   },
   "01263": {
     "name": "栢能集團",
     "announcement": "2025-09-12",
-    "delisting_date": "2025-09-12",
+    "delisting_date": "2026-01-13",
     "conditions_met_date": "2026-01-07"
   },
   "01266": {
@@ -1378,35 +1375,39 @@
   "01275": {
     "name": "開元產業信託",
     "announcement": "2021-01-27",
-    "delisting_date": "2021-01-27",
+    "delisting_date": "2021-08-30",
     "effective_date": "2021-04-28"
   },
   "01296": {
     "name": "國電科環",
     "announcement": "2022-01-24",
-    "delisting_date": "2022-01-24",
     "conditions_met_date": "2022-02-11",
-    "scheme_doc_date": "2022-04-29"
+    "scheme_doc_date": "2022-04-29",
+    "individual_conditions": {
+      "商务部审批": "2022-02-11",
+      "国资委审批": "2022-02-11",
+      "证监会审批": "2022-02-11"
+    }
   },
   "01297": {
     "name": "中國擎天軟件",
     "announcement": "2023-12-14",
-    "delisting_date": "2023-12-14",
+    "delisting_date": "2024-03-04",
     "scheme_doc_date": "2024-01-26",
     "court_meeting_date": "2024-02-19",
-    "effective_date": "2024-03-01"
+    "effective_date": "2024-03-04"
   },
   "01300": {
     "name": "俊知集團",
     "announcement": "2023-06-29",
-    "delisting_date": "2023-06-29",
+    "delisting_date": "2023-10-18",
     "scheme_doc_date": "2023-08-03",
     "court_meeting_date": "2023-10-18"
   },
   "01317": {
     "name": "楓葉教育",
     "announcement": "2020-06-22",
-    "delisting_date": "2020-07-17"
+    "delisting_date": "2020-07-24"
   },
   "01318": {
     "name": "格菱控股",
@@ -1420,10 +1421,8 @@
   "01329": {
     "name": "首創鉅大",
     "announcement": "2024-10-28",
-    "delisting_date": "2024-10-28",
     "scheme_doc_date": "2024-11-19",
-    "court_meeting_date": "2025-01-10",
-    "effective_date": "2025-01-22"
+    "court_meeting_date": "2025-01-10"
   },
   "01333": {
     "name": "中國忠旺",
@@ -1433,10 +1432,8 @@
   "01337": {
     "name": "雷蛇",
     "announcement": "2021-12-02",
-    "delisting_date": "2021-12-02",
     "scheme_doc_date": "2022-03-29",
-    "court_meeting_date": "2022-04-26",
-    "effective_date": "2022-05-10"
+    "court_meeting_date": "2022-04-26"
   },
   "01359": {
     "name": "中國信達",
@@ -1461,10 +1458,10 @@
   "01366": {
     "name": "江南集團",
     "announcement": "2016-10-17",
-    "delisting_date": "2023-02-21",
+    "delisting_date": "2023-05-21",
     "scheme_doc_date": "2023-03-13",
     "court_meeting_date": "2023-05-15",
-    "effective_date": "2023-05-17"
+    "effective_date": "2023-05-21"
   },
   "01367": {
     "name": "廣州基金國際控股",
@@ -1475,14 +1472,19 @@
   "01369": {
     "name": "五洲國際",
     "announcement": "2020-03-22",
-    "delisting_date": "2020-03-22"
+    "delisting_date": "2020-03-24"
   },
   "01381": {
     "name": "粵豐環保",
     "announcement": "2024-07-22",
-    "delisting_date": "2024-07-22",
     "scheme_doc_date": "2024-08-09",
-    "conditions_met_date": "2024-08-30"
+    "conditions_met_date": "2024-08-30",
+    "individual_conditions": {
+      "反垄断审批(市场监管总局)": "2024-08-30",
+      "发改委审批": "2024-08-30",
+      "商务部审批": "2024-08-30",
+      "国资委审批": "2024-08-30"
+    }
   },
   "01383": {
     "name": "LET GROUP",
@@ -1502,9 +1504,8 @@
   "01430": {
     "name": "蘇創燃氣",
     "announcement": "2021-08-25",
-    "delisting_date": "2021-08-25",
     "scheme_doc_date": "2021-09-29",
-    "effective_date": "2022-02-22",
+    "effective_date": "2022-03-14",
     "conditions_met_date": "2022-04-01",
     "court_meeting_date": "2022-06-10"
   },
@@ -1513,8 +1514,7 @@
     "announcement": "2016-07-08",
     "delisting_date": "2016-07-08",
     "scheme_doc_date": "2016-08-11",
-    "court_meeting_date": "2016-09-28",
-    "effective_date": "2016-10-03"
+    "court_meeting_date": "2016-09-28"
   },
   "01439": {
     "name": "移動互聯（中國）",
@@ -1530,19 +1530,19 @@
     "name": "結好金融",
     "announcement": "2024-11-05",
     "scheme_doc_date": "2024-12-10",
-    "delisting_date": "2024-12-10",
+    "delisting_date": "2025-03-26",
     "court_meeting_date": "2025-03-07",
     "effective_date": "2025-03-26"
   },
   "01492": {
     "name": "中地乳業",
     "announcement": "2020-09-27",
-    "delisting_date": "2021-01-26"
+    "delisting_date": "2021-06-25"
   },
   "01509": {
     "name": "和美醫療",
     "announcement": "2020-12-04",
-    "delisting_date": "2020-12-04"
+    "delisting_date": "2021-03-23"
   },
   "01522": {
     "name": "京投交通科技",
@@ -1551,7 +1551,7 @@
   "01533": {
     "name": "莊園牧場",
     "announcement": "2022-04-25",
-    "delisting_date": "2022-04-25"
+    "delisting_date": "2022-08-18"
   },
   "01551": {
     "name": "廣州農商銀行",
@@ -1560,9 +1560,15 @@
   "01558": {
     "name": "東陽光長江藥業",
     "announcement": "2024-05-10",
-    "delisting_date": "2024-05-10",
     "conditions_met_date": "2025-06-27",
-    "scheme_doc_date": "2025-06-29"
+    "scheme_doc_date": "2025-06-29",
+    "delisting_date": "2025-08-05",
+    "individual_conditions": {
+      "发改委审批": "2025-06-27",
+      "商务部审批": "2025-06-27",
+      "外管局审批": "2025-06-27",
+      "证监会审批": "2025-06-27"
+    }
   },
   "01573": {
     "name": "南方能源",
@@ -1584,15 +1590,13 @@
   "01619": {
     "name": "天合化工",
     "announcement": "2020-01-17",
-    "delisting_date": "2020-01-17"
+    "delisting_date": "2020-06-09"
   },
   "01639": {
     "name": "安捷利實業",
     "announcement": "2022-01-16",
-    "delisting_date": "2022-01-16",
     "scheme_doc_date": "2022-01-28",
-    "court_meeting_date": "2022-06-22",
-    "effective_date": "2022-07-26"
+    "court_meeting_date": "2022-06-22"
   },
   "01642<br/>02296": {
     "name": "華記環球二二零五<br/>華記環球集團",
@@ -1601,7 +1605,7 @@
   "01649": {
     "name": "內蒙古能建",
     "announcement": "2020-09-11",
-    "delisting_date": "2021-04-20",
+    "delisting_date": "2021-09-07",
     "scheme_doc_date": "2021-05-11",
     "effective_date": "2021-09-07"
   },
@@ -1617,10 +1621,10 @@
   "01665": {
     "name": "檳傑科達",
     "announcement": "2024-12-19",
-    "delisting_date": "2024-12-19",
+    "delisting_date": "2025-03-18",
     "scheme_doc_date": "2025-01-09",
     "court_meeting_date": "2025-02-28",
-    "effective_date": "2025-03-07"
+    "effective_date": "2025-03-18"
   },
   "01678": {
     "name": "中創環球",
@@ -1635,10 +1639,10 @@
   "01700": {
     "name": "華地國際控股",
     "announcement": "2019-11-01",
-    "delisting_date": "2019-11-01",
+    "delisting_date": "2020-02-28",
     "scheme_doc_date": "2020-01-14",
     "court_meeting_date": "2020-02-06",
-    "effective_date": "2020-02-26"
+    "effective_date": "2020-02-28"
   },
   "01712": {
     "name": "龍資源",
@@ -1647,14 +1651,14 @@
   "01730": {
     "name": "LHN",
     "announcement": "2025-07-04",
-    "delisting_date": "2025-07-04",
+    "delisting_date": "2025-11-03",
     "court_meeting_date": "2025-07-28",
     "conditions_met_date": "2025-10-30"
   },
   "01743": {
     "name": "蒼南儀錶",
     "announcement": "2021-03-12",
-    "delisting_date": "2021-03-12"
+    "delisting_date": "2021-06-28"
   },
   "01761": {
     "name": "寶寶樹集團",
@@ -1664,10 +1668,10 @@
   "01768": {
     "name": "BRACELL",
     "announcement": "2016-06-17",
-    "delisting_date": "2016-06-17",
+    "delisting_date": "2016-10-21",
     "scheme_doc_date": "2016-07-08",
     "court_meeting_date": "2016-08-29",
-    "effective_date": "2016-10-14"
+    "effective_date": "2016-10-21"
   },
   "01781": {
     "name": "新昌創展控股",
@@ -1677,22 +1681,23 @@
   "01787": {
     "name": "山東黃金",
     "announcement": "2020-09-30",
-    "delisting_date": "2020-09-30",
+    "delisting_date": "2021-01-31",
     "conditions_met_date": "2020-11-03",
     "scheme_doc_date": "2020-11-03",
     "court_meeting_date": "2021-01-13",
-    "effective_date": "2021-01-28"
+    "effective_date": "2021-01-31",
+    "role": "offeror"
   },
   "01793": {
     "name": "偉工控股",
     "announcement": "2026-03-16",
-    "delisting_date": "2026-03-16",
+    "delisting_date": "",
     "scheme_doc_date": "2026-04-08"
   },
   "01806": {
     "name": "匯付天下",
     "announcement": "2020-12-23",
-    "delisting_date": "2020-12-23",
+    "delisting_date": "2021-04-08",
     "scheme_doc_date": "2021-01-26",
     "court_meeting_date": "2021-02-19",
     "effective_date": "2021-03-26"
@@ -1709,9 +1714,9 @@
   "01821": {
     "name": "ESR",
     "announcement": "2024-12-04",
-    "delisting_date": "2025-01-08",
+    "delisting_date": "2025-07-03",
     "court_meeting_date": "2025-06-13",
-    "effective_date": "2025-06-23"
+    "effective_date": "2025-07-02"
   },
   "01822": {
     "name": "中木國際",
@@ -1720,7 +1725,7 @@
   "01828": {
     "name": "大昌行集團",
     "announcement": "2019-10-20",
-    "delisting_date": "2019-10-20",
+    "delisting_date": "2020-01-08",
     "scheme_doc_date": "2019-11-08",
     "court_meeting_date": "2019-12-19",
     "effective_date": "2020-01-08"
@@ -1728,16 +1733,14 @@
   "01829": {
     "name": "中國機械工程",
     "announcement": "2021-01-13",
-    "delisting_date": "2021-01-13",
+    "delisting_date": "2021-08-06",
     "scheme_doc_date": "2021-07-06"
   },
   "01833": {
     "name": "銀泰商業",
     "announcement": "2017-01-10",
-    "delisting_date": "2017-01-10",
     "scheme_doc_date": "2017-01-26",
-    "court_meeting_date": "2017-05-08",
-    "effective_date": "2017-05-18"
+    "court_meeting_date": "2017-05-08"
   },
   "01838": {
     "name": "CHINAPROPERTIES",
@@ -1747,7 +1750,7 @@
   "01839": {
     "name": "中集車輛",
     "announcement": "2023-11-28",
-    "delisting_date": "2024-03-11"
+    "delisting_date": "2024-05-30"
   },
   "01859": {
     "name": "煜盛文化",
@@ -1762,7 +1765,7 @@
   "01880": {
     "name": "百麗國際",
     "announcement": "2017-04-28",
-    "delisting_date": "2017-04-28",
+    "delisting_date": "2017-07-26",
     "scheme_doc_date": "2017-05-18",
     "court_meeting_date": "2017-07-17",
     "effective_date": "2017-07-26"
@@ -1779,7 +1782,7 @@
   "01886<br/>05259": {
     "name": "匯源果汁<br/>HUIYUAN N2",
     "announcement": "2020-02-14",
-    "delisting_date": "2020-02-14"
+    "delisting_date": "2020-02-24"
   },
   "01889": {
     "name": "三愛健康集團",
@@ -1789,7 +1792,7 @@
   "01893": {
     "name": "中材股份",
     "announcement": "2017-09-08",
-    "delisting_date": "2018-03-29"
+    "delisting_date": "2018-04-06"
   },
   "01902": {
     "name": "銀城國際控股",
@@ -1811,7 +1814,7 @@
   "01970": {
     "name": "IMAX CHINA",
     "announcement": "2023-07-13",
-    "delisting_date": "2023-07-13",
+    "delisting_date": "2023-10-10",
     "scheme_doc_date": "2023-09-14",
     "court_meeting_date": "2023-10-10"
   },
@@ -1822,22 +1825,20 @@
   "01989": {
     "name": "松齡護老集團",
     "announcement": "2023-10-06",
-    "delisting_date": "2023-10-06",
     "scheme_doc_date": "2023-10-26",
     "court_meeting_date": "2024-01-15",
-    "suspension_date": "2024-01-29",
-    "effective_date": "2024-02-19"
+    "suspension_date": "2024-01-29"
   },
   "01990": {
     "name": "興華港口",
     "announcement": "2020-07-29",
-    "delisting_date": "2020-07-29",
+    "delisting_date": "2020-11-19",
     "suspension_date": "2020-10-27"
   },
   "01992": {
     "name": "復星旅遊文化",
     "announcement": "2024-12-10",
-    "delisting_date": "2024-12-10",
+    "delisting_date": "2025-03-17",
     "scheme_doc_date": "2025-02-10",
     "effective_date": "2025-03-17"
   },
@@ -1849,7 +1850,7 @@
   "02006": {
     "name": "錦江資本",
     "announcement": "2021-11-24",
-    "delisting_date": "2021-11-24",
+    "delisting_date": "2022-05-05",
     "scheme_doc_date": "2022-03-31"
   },
   "02010": {
@@ -1883,16 +1884,14 @@
   "02066": {
     "name": "盛京銀行",
     "announcement": "2025-08-26",
-    "delisting_date": "2025-08-26",
+    "delisting_date": "2025-11-18",
     "scheme_doc_date": "2025-09-16"
   },
   "02083": {
     "name": "大自然家居",
     "announcement": "2021-07-27",
-    "delisting_date": "2021-07-27",
     "scheme_doc_date": "2021-09-13",
-    "court_meeting_date": "2021-10-06",
-    "effective_date": "2021-10-13"
+    "court_meeting_date": "2021-10-06"
   },
   "02107": {
     "name": "第一服務控股",
@@ -1902,10 +1901,10 @@
   "02115": {
     "name": "捷芯隆",
     "announcement": "2024-10-14",
-    "delisting_date": "2024-10-14",
+    "delisting_date": "2025-01-07",
     "scheme_doc_date": "2024-11-04",
     "court_meeting_date": "2024-12-12",
-    "effective_date": "2024-12-19"
+    "effective_date": "2025-01-07"
   },
   "02117": {
     "name": "大唐集團控股",
@@ -1929,33 +1928,33 @@
   "02136": {
     "name": "利福中國",
     "announcement": "2024-12-06",
-    "delisting_date": "2024-12-06",
+    "delisting_date": "2025-02-20",
     "scheme_doc_date": "2024-12-27",
     "court_meeting_date": "2025-02-20"
   },
   "02148": {
     "name": "VESYNC",
     "announcement": "2024-12-27",
-    "delisting_date": "2024-12-27",
+    "delisting_date": "2025-05-07",
     "court_meeting_date": "2025-04-23",
-    "effective_date": "2025-05-02"
+    "effective_date": "2025-05-07"
   },
   "02168": {
     "name": "盈德氣體",
     "announcement": "2017-07-11",
-    "delisting_date": "2017-07-25"
+    "delisting_date": "2017-08-18"
   },
   "02168<br/>05793<br/>05926": {
     "name": "盈德氣體<br/>YINGDEGAS ",
     "announcement": "2017-05-04",
     "suspension_date": "2017-05-04",
-    "delisting_date": "2017-05-04"
+    "delisting_date": "2017-05-05"
   },
   "02196": {
     "name": "復星醫藥",
     "announcement": "2024-06-24",
-    "delisting_date": "2024-06-24",
-    "scheme_doc_date": "2024-07-15"
+    "scheme_doc_date": "2024-07-15",
+    "delisting_date": "2024-08-23"
   },
   "02200": {
     "name": "浩沙國際",
@@ -1965,18 +1964,18 @@
   "02207": {
     "name": "融信服務",
     "announcement": "2024-11-22",
-    "delisting_date": "2024-11-22",
+    "delisting_date": "2025-03-17",
     "scheme_doc_date": "2024-12-13",
     "court_meeting_date": "2025-02-14",
-    "effective_date": "2025-03-13"
+    "effective_date": "2025-03-17"
   },
   "02217": {
     "name": "譚仔國際",
     "announcement": "2025-02-17",
-    "delisting_date": "2025-02-17",
+    "delisting_date": "2025-08-15",
     "scheme_doc_date": "2025-03-10",
     "court_meeting_date": "2025-06-30",
-    "effective_date": "2025-08-13"
+    "effective_date": "2025-08-15"
   },
   "02228": {
     "name": "中國節能海東青",
@@ -1986,21 +1985,21 @@
   "02277": {
     "name": "華融投資股份",
     "announcement": "2020-07-06",
-    "delisting_date": "2020-07-06",
+    "delisting_date": "2020-11-11",
     "scheme_doc_date": "2020-08-10",
     "court_meeting_date": "2020-10-27",
-    "effective_date": "2020-11-09"
+    "effective_date": "2020-11-11"
   },
   "02278": {
     "name": "海藍控股",
     "announcement": "2023-05-08",
-    "delisting_date": "2023-07-18",
+    "delisting_date": "2023-11-21",
     "suspension_date": "2023-09-19"
   },
   "02292": {
     "name": "晉安實業",
     "announcement": "2025-05-09",
-    "delisting_date": "2025-05-09",
+    "delisting_date": "2025-09-10",
     "scheme_doc_date": "2025-06-13",
     "court_meeting_date": "2025-08-25",
     "effective_date": "2025-09-10"
@@ -2013,32 +2012,41 @@
   "02300": {
     "name": "澳科控股",
     "announcement": "2020-12-23",
-    "delisting_date": "2020-12-23"
+    "delisting_date": "2021-04-19"
   },
   "02303": {
     "name": "恒興黃金",
     "announcement": "2020-09-30",
-    "delisting_date": "2020-09-30",
+    "delisting_date": "2021-01-31",
     "conditions_met_date": "2020-11-03",
     "scheme_doc_date": "2020-11-03",
     "court_meeting_date": "2021-01-13",
-    "effective_date": "2021-01-28"
+    "effective_date": "2021-01-31",
+    "individual_conditions": {
+      "发改委审批": "2020-11-24",
+      "商务部审批": "2020-11-24",
+      "证监会审批": "2020-11-03"
+    }
   },
   "02308": {
     "name": "研祥智能",
     "announcement": "2020-06-23",
-    "delisting_date": "2020-06-23",
+    "delisting_date": "2022-10-27",
     "scheme_doc_date": "2020-08-19",
     "court_meeting_date": "2022-10-17"
   },
   "02319": {
     "name": "蒙牛乳業",
     "announcement": "2022-05-06",
-    "delisting_date": "2022-05-06",
+    "delisting_date": "2023-07-05",
     "scheme_doc_date": "2022-05-27",
     "conditions_met_date": "2023-03-09",
     "court_meeting_date": "2023-06-23",
-    "effective_date": "2023-06-30"
+    "effective_date": "2023-07-05",
+    "individual_conditions": {
+      "反垄断审批(市场监管总局)": "2023-03-09",
+      "证监会审批": "2023-03-09"
+    }
   },
   "02341": {
     "name": "中怡國際",
@@ -2061,14 +2069,14 @@
   "02398": {
     "name": "友佳國際",
     "announcement": "2021-08-12",
-    "delisting_date": "2021-08-12",
+    "delisting_date": "2021-12-10",
     "court_meeting_date": "2021-11-30",
-    "effective_date": "2021-12-09"
+    "effective_date": "2021-12-10"
   },
   "02448": {
     "name": "恆宇集團",
     "announcement": "2026-02-20",
-    "delisting_date": "2026-02-20"
+    "delisting_date": "2026-02-25"
   },
   "02468": {
     "name": "創益太陽能",
@@ -2079,7 +2087,7 @@
   "02597": {
     "name": "訊眾通信",
     "announcement": "2026-02-06",
-    "delisting_date": "2026-02-06"
+    "delisting_date": "2026-03-13"
   },
   "02599": {
     "name": "祥生控股集團",
@@ -2089,7 +2097,7 @@
   "02606": {
     "name": "藍光嘉寶服務",
     "announcement": "2021-03-22",
-    "delisting_date": "2021-03-22",
+    "delisting_date": "2021-08-12",
     "scheme_doc_date": "2021-04-12"
   },
   "02611": {
@@ -2109,7 +2117,7 @@
   "02618": {
     "name": "ＴＣＬ 通訊",
     "announcement": "2016-06-13",
-    "delisting_date": "2016-06-13",
+    "delisting_date": "2016-09-23",
     "scheme_doc_date": "2016-08-22",
     "court_meeting_date": "2016-09-14"
   },
@@ -2121,34 +2129,41 @@
   "02686": {
     "name": "亞美能源",
     "announcement": "2023-02-17",
-    "delisting_date": "2023-02-17",
     "scheme_doc_date": "2023-03-10",
-    "court_meeting_date": "2023-06-02",
-    "effective_date": "2023-07-10"
+    "court_meeting_date": "2023-06-02"
   },
   "02688": {
     "name": "新奧能源",
     "announcement": "2025-04-16",
-    "delisting_date": "2025-04-16",
     "scheme_doc_date": "2025-04-30",
-    "conditions_met_date": "2025-05-28"
+    "conditions_met_date": "2025-05-28",
+    "individual_conditions": {
+      "反垄断审批(市场监管总局)": "2025-04-17",
+      "证监会审批": "2025-05-28",
+      "发改委审批": "2025-08-22",
+      "商务部审批": "2025-12-22",
+      "外管局审批": "2025-12-28"
+    },
+    "failure_date": "2026-06-12",
+    "failure_reason": "先決條件(b)(上市委員會原則上批准)及(c)(中國證監會及其他機構批准/備案)未在原定截止日期2026-06-12前達成，要約人決定不再延長",
+    "failure_type": "先決條件未滿足",
+    "conditions_note": "僅條件(a)獨立股東批准於2025-05-28達成，條件(b)(c)從未達成"
   },
   "02688<br/>05235<br/>40383": {
     "name": "新奧能源<br/>ENNENERGY ",
-    "announcement": "2025-03-26",
-    "delisting_date": "2025-03-26"
+    "announcement": "2025-03-26"
   },
   "02696": {
     "name": "復宏漢霖",
     "announcement": "2024-06-24",
-    "delisting_date": "2024-06-24",
-    "scheme_doc_date": "2024-07-15"
+    "scheme_doc_date": "2024-07-15",
+    "delisting_date": "2024-08-23"
   },
   "02698": {
     "name": "魏橋紡織",
     "announcement": "2023-12-04",
-    "delisting_date": "2023-12-04",
-    "scheme_doc_date": "2023-12-22"
+    "scheme_doc_date": "2023-12-22",
+    "delisting_date": "2024-03-19"
   },
   "02708": {
     "name": "艾伯科技",
@@ -2163,17 +2178,23 @@
   "02788": {
     "name": "精熙國際",
     "announcement": "2021-10-15",
-    "delisting_date": "2021-10-15",
+    "delisting_date": "2022-03-16",
     "scheme_doc_date": "2021-11-05",
     "court_meeting_date": "2022-02-24",
-    "effective_date": "2022-03-14"
+    "effective_date": "2022-03-16"
   },
   "02868": {
     "name": "首創置業",
     "announcement": "2021-07-09",
-    "delisting_date": "2021-07-09",
     "scheme_doc_date": "2021-07-29",
-    "conditions_met_date": "2021-08-18"
+    "conditions_met_date": "2021-08-18",
+    "individual_conditions": {
+      "发改委审批": "2021-08-18",
+      "商务部审批": "2021-08-18",
+      "国资委审批": "2021-08-18",
+      "外管局审批": "2021-08-18",
+      "证监会审批": "2021-08-18"
+    }
   },
   "02882": {
     "name": "香港資源控股",
@@ -2202,23 +2223,23 @@
   "03308": {
     "name": "金鷹商貿集團",
     "announcement": "2023-05-28",
-    "delisting_date": "2023-05-28",
+    "delisting_date": "2023-10-08",
     "scheme_doc_date": "2023-06-16",
     "court_meeting_date": "2023-09-15",
-    "effective_date": "2023-10-04"
+    "effective_date": "2023-10-08"
   },
   "03323": {
     "name": "中國建材",
     "announcement": "2017-09-08",
-    "delisting_date": "2018-03-29"
+    "delisting_date": "2018-04-06"
   },
   "03326": {
     "name": "保發集團",
     "announcement": "2025-06-09",
-    "delisting_date": "2025-06-09",
+    "delisting_date": "2025-10-30",
     "scheme_doc_date": "2025-06-30",
     "court_meeting_date": "2025-10-13",
-    "effective_date": "2025-10-26"
+    "effective_date": "2025-10-30"
   },
   "03328": {
     "name": "交通銀行",
@@ -2228,7 +2249,7 @@
     "name": "維達國際",
     "announcement": "2024-04-02",
     "suspension_date": "2024-04-02",
-    "delisting_date": "2024-04-02"
+    "delisting_date": "2024-08-15"
   },
   "03333": {
     "name": "中國恒大",
@@ -2252,12 +2273,12 @@
   "03355": {
     "name": "先進半導體",
     "announcement": "2018-10-30",
-    "delisting_date": "2019-01-11"
+    "delisting_date": "2019-01-25"
   },
   "03358": {
     "name": "榮威國際",
     "announcement": "2021-06-25",
-    "delisting_date": "2021-06-25",
+    "delisting_date": "2021-10-08",
     "scheme_doc_date": "2021-07-16",
     "court_meeting_date": "2021-09-15",
     "effective_date": "2021-10-08"
@@ -2265,22 +2286,25 @@
   "03378": {
     "name": "廈門港務",
     "announcement": "2022-06-02",
-    "delisting_date": "2022-06-02",
     "scheme_doc_date": "2022-08-23"
   },
   "03386": {
     "name": "東鵬控股",
     "announcement": "2016-02-03",
-    "delisting_date": "2016-02-18",
     "scheme_doc_date": "2016-03-09",
     "conditions_met_date": "2016-03-29",
     "court_meeting_date": "2016-06-10",
-    "effective_date": "2016-06-21"
+    "delisting_date": "2016-06-21",
+    "effective_date": "2016-06-21",
+    "individual_conditions": {
+      "发改委审批": "2016-03-29",
+      "商务部审批": "2016-03-29"
+    }
   },
   "03608": {
     "name": "永盛新材料",
     "announcement": "2023-06-25",
-    "delisting_date": "2023-06-25",
+    "delisting_date": "2024-02-06",
     "suspension_date": "2023-11-15"
   },
   "03611": {
@@ -2291,24 +2315,22 @@
   "03636": {
     "name": "保利文化",
     "announcement": "2023-06-27",
-    "delisting_date": "2023-06-27",
-    "scheme_doc_date": "2023-07-18"
+    "scheme_doc_date": "2023-07-18",
+    "delisting_date": "2023-11-14"
   },
   "03663": {
     "name": "協眾國際控股",
     "announcement": "2021-02-28",
-    "delisting_date": "2021-02-28",
     "scheme_doc_date": "2021-03-18",
-    "court_meeting_date": "2021-06-16",
-    "effective_date": "2021-07-05"
+    "court_meeting_date": "2021-06-16"
   },
   "03668": {
     "name": "中鋁礦業國際",
     "announcement": "2016-09-23",
-    "delisting_date": "2016-09-30",
+    "delisting_date": "2017-03-14",
     "scheme_doc_date": "2016-10-14",
     "court_meeting_date": "2017-03-03",
-    "effective_date": "2017-03-13"
+    "effective_date": "2017-03-14"
   },
   "03698": {
     "name": "徽商銀行",
@@ -2317,18 +2339,18 @@
   "03699": {
     "name": "萬達商業",
     "announcement": "2016-05-30",
-    "delisting_date": "2016-05-30",
+    "delisting_date": "2016-08-29",
     "scheme_doc_date": "2016-06-30"
   },
   "03777": {
     "name": "中國光纖",
     "announcement": "2017-05-10",
-    "delisting_date": "2017-05-10"
+    "delisting_date": "2019-02-11"
   },
   "03799": {
     "name": "達利食品",
     "announcement": "2023-06-27",
-    "delisting_date": "2023-06-27",
+    "delisting_date": "2023-08-31",
     "scheme_doc_date": "2023-07-18",
     "court_meeting_date": "2023-08-23",
     "effective_date": "2023-08-31"
@@ -2358,15 +2380,15 @@
   "03948": {
     "name": "伊泰煤炭",
     "announcement": "2023-03-29",
-    "delisting_date": "2023-05-09"
+    "delisting_date": "2023-08-07"
   },
   "03966": {
     "name": "中國寶豐國際",
     "announcement": "2020-06-22",
-    "delisting_date": "2020-06-22",
+    "delisting_date": "2020-09-07",
     "scheme_doc_date": "2020-07-23",
     "court_meeting_date": "2020-08-17",
-    "effective_date": "2020-09-04"
+    "effective_date": "2020-09-07"
   },
   "03968": {
     "name": "招商銀行",
@@ -2379,24 +2401,23 @@
   "03991": {
     "name": "長虹佳華",
     "announcement": "2025-09-22",
-    "delisting_date": "2025-09-22",
     "scheme_doc_date": "2025-10-13",
     "conditions_met_date": "2025-12-24"
   },
   "03992": {
     "name": "創毅控股",
     "announcement": "2021-08-06",
-    "delisting_date": "2021-08-06"
+    "delisting_date": "2021-10-06"
   },
   "04801<br/>07801": {
     "name": "INTERRA ACQ Z25<br/",
     "announcement": "2025-03-14",
-    "delisting_date": "2025-03-14"
+    "delisting_date": "2025-04-03"
   },
   "04827<br/>07827": {
     "name": "VISION DEAL Z24<br/",
     "announcement": "2023-12-08",
-    "delisting_date": "2025-06-09"
+    "delisting_date": "2025-06-16"
   },
   "04836<br/>07836": {
     "name": "AQUILA ACQ Z25<br/>",
@@ -2409,33 +2430,33 @@
   "06090": {
     "name": "勝捷企業",
     "announcement": "2023-06-05",
-    "delisting_date": "2023-06-05",
+    "delisting_date": "2023-10-31",
     "conditions_met_date": "2023-10-26"
   },
   "06098": {
     "name": "碧桂園服務",
     "announcement": "2021-03-22",
-    "delisting_date": "2021-03-22",
+    "delisting_date": "2021-08-12",
     "scheme_doc_date": "2021-04-12"
   },
   "06116": {
     "name": "拉夏貝爾",
     "announcement": "2024-09-03",
-    "delisting_date": "2024-09-03"
+    "delisting_date": "2024-11-08"
   },
   "06122": {
     "name": "九台農商銀行",
     "announcement": "2025-07-03",
     "suspension_date": "2025-07-03",
-    "delisting_date": "2025-07-03",
+    "delisting_date": "2025-11-21",
     "scheme_doc_date": "2025-07-24"
   },
   "06139": {
     "name": "金茂酒店－ＳＳ",
     "announcement": "2020-06-12",
-    "delisting_date": "2020-06-12",
+    "delisting_date": "2020-09-29",
     "scheme_doc_date": "2020-07-03",
-    "effective_date": "2020-09-25"
+    "effective_date": "2020-09-29"
   },
   "06161": {
     "name": "泰加保險",
@@ -2445,11 +2466,14 @@
   "06166": {
     "name": "中國宏泰發展",
     "announcement": "2022-06-10",
-    "delisting_date": "2022-06-10",
     "scheme_doc_date": "2022-06-30",
+    "delisting_date": "2022-06-30",
     "conditions_met_date": "2022-10-17",
     "court_meeting_date": "2022-11-23",
-    "effective_date": "2022-12-02"
+    "individual_conditions": {
+      "反垄断审批(市场监管总局)": "2022-10-17",
+      "国资委审批": "2022-10-17"
+    }
   },
   "06168": {
     "name": "優通未來",
@@ -2467,17 +2491,17 @@
   "06210<br/>06230": {
     "name": "VALE COMMON-DRS<br/",
     "announcement": "2016-04-28",
-    "delisting_date": "2016-04-28"
+    "delisting_date": "2016-07-27"
   },
   "06388": {
     "name": "TPR-DRS-RS",
     "announcement": "2018-01-18",
-    "delisting_date": "2018-01-18"
+    "delisting_date": "2018-03-01"
   },
   "06600": {
     "name": "賽生藥業",
     "announcement": "2024-03-28",
-    "delisting_date": "2024-03-28",
+    "delisting_date": "2024-07-04",
     "scheme_doc_date": "2024-04-18",
     "court_meeting_date": "2024-06-19",
     "effective_date": "2024-07-02"
@@ -2489,10 +2513,8 @@
   "06638": {
     "name": "金融壹賬通",
     "announcement": "2025-03-03",
-    "delisting_date": "2025-05-15",
     "scheme_doc_date": "2025-06-05",
-    "court_meeting_date": "2025-10-28",
-    "effective_date": "2025-11-17"
+    "court_meeting_date": "2025-10-28"
   },
   "06808": {
     "name": "高鑫零售",
@@ -2502,12 +2524,12 @@
   "06819": {
     "name": "中智全球",
     "announcement": "2024-02-09",
-    "delisting_date": "2024-02-09"
+    "delisting_date": "2024-05-03"
   },
   "06828": {
     "name": "北京燃氣藍天",
     "announcement": "2017-10-13",
-    "delisting_date": "2017-10-13"
+    "delisting_date": "2018-02-21"
   },
   "06836": {
     "name": "甘露國際發展",
@@ -2522,7 +2544,7 @@
   "06863": {
     "name": "輝山乳業",
     "announcement": "2018-03-27",
-    "delisting_date": "2018-03-27"
+    "delisting_date": "2019-12-18"
   },
   "06880": {
     "name": "騰邦控股",
@@ -2533,13 +2555,12 @@
     "name": "東陽光藥",
     "announcement": "2025-06-29",
     "scheme_doc_date": "2025-06-29",
-    "delisting_date": "2025-06-29",
+    "delisting_date": "2025-08-05",
     "conditions_met_date": "2025-08-07"
   },
   "06896": {
     "name": "金嗓子",
     "announcement": "2021-08-12",
-    "delisting_date": "2021-08-12",
     "scheme_doc_date": "2021-09-01",
     "court_meeting_date": "2021-11-30"
   },
@@ -2552,7 +2573,7 @@
     "name": "東方匯財證券",
     "announcement": "2020-03-18",
     "suspension_date": "2025-08-18",
-    "delisting_date": "2025-08-18"
+    "delisting_date": "2025-11-06"
   },
   "08011": {
     "name": "百田石油",
@@ -2562,7 +2583,7 @@
   "08017": {
     "name": "百齡國際",
     "announcement": "2016-02-12",
-    "delisting_date": "2016-02-12"
+    "delisting_date": "2016-10-07"
   },
   "08022": {
     "name": "永耀集團控股",
@@ -2588,13 +2609,13 @@
   "08058": {
     "name": "羅欣藥業",
     "announcement": "2017-03-13",
-    "delisting_date": "2017-03-13",
+    "delisting_date": "2017-06-26",
     "scheme_doc_date": "2017-04-11"
   },
   "08061": {
     "name": "光亞",
     "announcement": "2016-11-18",
-    "delisting_date": "2016-11-18"
+    "delisting_date": "2017-06-07"
   },
   "08063": {
     "name": "環球大通集團",
@@ -2615,14 +2636,13 @@
   "08083": {
     "name": "中國有贊",
     "announcement": "2021-02-28",
-    "delisting_date": "2021-02-28",
     "scheme_doc_date": "2021-03-19",
     "conditions_met_date": "2021-04-16"
   },
   "08085": {
     "name": "香港生命科學",
     "announcement": "2018-12-21",
-    "delisting_date": "2018-12-21",
+    "delisting_date": "2020-09-09",
     "suspension_date": "2019-07-05"
   },
   "08088": {
@@ -2640,7 +2660,7 @@
   "08090": {
     "name": "中國融保金融集團",
     "announcement": "2020-06-12",
-    "delisting_date": "2020-06-12"
+    "delisting_date": "2021-03-08"
   },
   "08096": {
     "name": "瑞豐石化",
@@ -2649,12 +2669,12 @@
   "08101": {
     "name": "壹家壹品",
     "announcement": "2022-09-06",
-    "delisting_date": "2022-09-06"
+    "delisting_date": "2022-12-12"
   },
   "08105": {
     "name": "皇岦",
     "announcement": "2020-01-29",
-    "delisting_date": "2020-05-27"
+    "delisting_date": "2020-07-23"
   },
   "08108": {
     "name": "福澤集團",
@@ -2685,7 +2705,7 @@
   "08129": {
     "name": "雲信投資控股",
     "announcement": "2017-07-28",
-    "delisting_date": "2017-07-28",
+    "delisting_date": "2019-03-21",
     "suspension_date": "2018-04-12"
   },
   "08135": {
@@ -2703,7 +2723,7 @@
     "name": "華普智通",
     "announcement": "2017-09-15",
     "suspension_date": "2018-05-14",
-    "delisting_date": "2021-01-18"
+    "delisting_date": "2021-01-27"
   },
   "08166": {
     "name": "中國農業生態",
@@ -2719,7 +2739,7 @@
   "08170": {
     "name": "全民國際",
     "announcement": "2019-05-06",
-    "delisting_date": "2019-05-06"
+    "delisting_date": "2024-07-17"
   },
   "08171": {
     "name": "中國趨勢",
@@ -2730,7 +2750,7 @@
   "08173": {
     "name": "萬亞企業控股",
     "announcement": "2016-12-02",
-    "delisting_date": "2016-12-02",
+    "delisting_date": "2016-12-05",
     "suspension_date": "2017-03-20"
   },
   "08190": {
@@ -2742,7 +2762,7 @@
     "name": "環球通証",
     "announcement": "2019-03-24",
     "suspension_date": "2019-10-28",
-    "delisting_date": "2020-12-01"
+    "delisting_date": "2021-04-16"
   },
   "08197": {
     "name": "北斗嘉藥業",
@@ -2758,12 +2778,12 @@
   "08207": {
     "name": "中新控股",
     "announcement": "2020-11-23",
-    "delisting_date": "2020-11-23"
+    "delisting_date": "2020-11-27"
   },
   "08212": {
     "name": "譽滿國際控股",
     "announcement": "2019-06-28",
-    "delisting_date": "2019-06-28"
+    "delisting_date": "2020-07-07"
   },
   "08215": {
     "name": "FIRST CREDIT",
@@ -2775,14 +2795,14 @@
     "name": "節能元件",
     "announcement": "2021-12-01",
     "scheme_doc_date": "2021-12-01",
-    "delisting_date": "2021-12-30",
     "court_meeting_date": "2022-02-16",
-    "effective_date": "2022-03-09"
+    "effective_date": "2022-03-24",
+    "delisting_date": "2022-03-24"
   },
   "08236": {
     "name": "寶德科技集團",
     "announcement": "2020-10-19",
-    "delisting_date": "2020-10-19"
+    "delisting_date": "2020-12-30"
   },
   "08238": {
     "name": "惠陶集團",
@@ -2797,24 +2817,22 @@
   "08255": {
     "name": "神州數字",
     "announcement": "2022-08-31",
-    "delisting_date": "2022-08-31",
     "scheme_doc_date": "2022-09-20",
     "court_meeting_date": "2022-11-07",
-    "effective_date": "2022-11-25"
+    "effective_date": "2022-12-02",
+    "delisting_date": "2022-12-02"
   },
   "08256": {
     "name": "金利通",
     "announcement": "2017-10-20",
-    "delisting_date": "2019-11-27",
+    "delisting_date": "2020-06-03",
     "suspension_date": "2020-06-03"
   },
   "08257": {
     "name": "靖洋集團",
     "announcement": "2025-11-14",
-    "delisting_date": "2025-11-14",
     "scheme_doc_date": "2025-12-05",
-    "court_meeting_date": "2026-02-13",
-    "effective_date": "2026-02-22"
+    "court_meeting_date": "2026-02-13"
   },
   "08258": {
     "name": "西北實業",
@@ -2863,7 +2881,7 @@
   "08306": {
     "name": "中國有色金屬",
     "announcement": "2018-12-10",
-    "delisting_date": "2018-12-10"
+    "delisting_date": "2019-08-14"
   },
   "08312": {
     "name": "中國瀚亞",
@@ -2878,20 +2896,20 @@
   "08346": {
     "name": "創新電子控股",
     "announcement": "2020-09-22",
-    "delisting_date": "2020-09-22",
+    "delisting_date": "2021-01-11",
     "scheme_doc_date": "2020-10-13",
     "court_meeting_date": "2020-12-16",
-    "effective_date": "2021-01-07"
+    "effective_date": "2021-01-11"
   },
   "08351": {
     "name": "俊文寶石",
     "announcement": "2021-09-13",
-    "delisting_date": "2021-09-13"
+    "delisting_date": "2021-12-10"
   },
   "08353": {
     "name": "安科系統",
     "announcement": "2025-03-03",
-    "delisting_date": "2025-03-03",
+    "delisting_date": "2025-06-09",
     "scheme_doc_date": "2025-03-21",
     "court_meeting_date": "2025-05-13",
     "effective_date": "2025-06-09"
@@ -2914,10 +2932,10 @@
   "08405": {
     "name": "恒智控股",
     "announcement": "2024-11-06",
-    "delisting_date": "2024-11-06",
+    "delisting_date": "2025-03-03",
     "scheme_doc_date": "2024-11-27",
     "court_meeting_date": "2025-02-19",
-    "effective_date": "2025-02-25"
+    "effective_date": "2025-03-03"
   },
   "08523": {
     "name": "常滿控股",
@@ -2927,15 +2945,15 @@
   "08609": {
     "name": "永續農業",
     "announcement": "2024-08-29",
-    "delisting_date": "2024-08-29",
+    "delisting_date": "2025-01-03",
     "scheme_doc_date": "2024-09-19",
     "court_meeting_date": "2024-12-12",
-    "effective_date": "2024-12-17"
+    "effective_date": "2025-01-03"
   },
   "09956": {
     "name": "安能物流",
     "announcement": "2025-10-28",
-    "delisting_date": "2025-10-28",
+    "delisting_date": "2026-02-06",
     "conditions_met_date": "2025-11-28",
     "court_meeting_date": "2026-01-09",
     "effective_date": "2026-02-06"
@@ -2943,17 +2961,22 @@
   "09977": {
     "name": "鳳祥股份",
     "announcement": "2022-10-28",
-    "delisting_date": "2022-10-28",
+    "delisting_date": "2025-07-31",
     "scheme_doc_date": "2022-11-17",
-    "conditions_met_date": "2025-05-12"
+    "conditions_met_date": "2025-05-12",
+    "individual_conditions": {
+      "发改委审批": "2025-05-12",
+      "商务部审批": "2025-05-12",
+      "证监会审批": "2025-05-12"
+    }
   },
   "09997": {
     "name": "康基醫療",
     "announcement": "2025-08-12",
     "scheme_doc_date": "2025-09-02",
-    "delisting_date": "2025-09-02",
+    "delisting_date": "2025-12-08",
     "court_meeting_date": "2025-11-10",
-    "effective_date": "2025-12-02"
+    "effective_date": "2025-12-08"
   },
   "40731": {
     "name": "LS FIN B2606",

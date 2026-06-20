@@ -41,16 +41,27 @@ MILESTONES = {
 }
 
 def extract_milestones(announcements):
-    """Extract milestone dates from announcement titles."""
+    """Extract milestone dates. For delisting/effective: use last non-proposal match."""
     milestones = {}
+    last_match_milestones = {'delisting_date', 'effective_date'}
+    proposal_kw = r'私有化.*之建議|之附帶?先決條件|之附前提條件'  # obvious proposal titles
+    
     for a in sorted(announcements, key=lambda x: x.get('date','')):
         title = a.get('title','')
         title_clean = re.sub(r'[\r\n]+', ' ', title)
         date = a.get('date','')
+        is_proposal = bool(re.search(proposal_kw, title_clean))
         
         for milestone, patterns in MILESTONES.items():
-            if milestone in milestones:
-                continue  # Already found, keep earliest
+            use_last = milestone in last_match_milestones
+            
+            # For completion milestones, skip proposal titles
+            if use_last and is_proposal:
+                continue
+                
+            if not use_last and milestone in milestones:
+                continue
+                
             for pattern in patterns:
                 if re.search(pattern, title_clean):
                     milestones[milestone] = date

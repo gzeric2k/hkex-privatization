@@ -1,0 +1,148 @@
+{
+  "00933": {
+    "note": "This is a FORCED DELISTING by HKEX under Listing Rule 6.01A, not a privatization offer.",
+    "offer_price": "N/A (Forced Delisting)",
+    "premium": "N/A",
+    "total_consideration": "N/A",
+    "method": "Forced Delisting (Rule 6.01A)",
+    "offeror": "N/A (HKEX delisting)"
+  },
+  "00935": {
+    "offer_price": "HK$1.280",
+    "premium": "See composite document",
+    "total_consideration": "HK$1.56B",
+    "method": "Voluntary General Offer (Cash)",
+    "offeror": "Great River Smarter Logistics (Hong Kong) Limited (宏川智慧物流)"
+  },
+  "00973": {
+    "offer_price": "HK$34.000",
+    "premium": "30.77%",
+    "total_consideration": "N/A",
+    "offeror": "要約人就所有要約股份向少數股東",
+    "method": "N/A",
+    "details": []
+  },
+  "00982": {
+    "offer_price": "HK$0.290",
+    "premium": "30.63%",
+    "total_consideration": "HK$1.68B",
+    "offeror": "N/A",
+    "method": "N/A",
+    "details": []
+  },
+  "00993": {
+    "offer_price": "N/A",
+    "premium": "46.96%",
+    "total_consideration": "N/A",
+    "offeror": "N/A",
+    "method": "Share Swap",
+    "details": []
+  },
+  "01025": {
+    "offer_price": "See initial 2015 offer document",
+    "premium": "See 2015 composite document",
+    "total_consideration": "See 2015 composite document",
+    "method": "Voluntary Conditional Offer (H-shares + Domestic shares)",
+    "offeror": "Wumei Holdings, Inc. (物美控股集團)"
+  },
+  "01158": {
+    "offer_price": "HK$18.150",
+    "premium": "10.0%",
+    "total_consideration": "N/A",
+    "offeror": "要約人按以下基準",
+    "method": "N/A",
+    "details": []
+  },
+  "01212": {
+    "offer_price": "N/A",
+    "premium": "N/A",
+    "total_consideration": "N/A",
+    "offeror": "N/A",
+    "method": "N/A",
+    "details": []
+  },
+  "01275": {
+    "offer_price": "N/A",
+    "premium": "3.3%",
+    "total_consideration": "N/A",
+    "offeror": "（於英屬處女群島註冊成立的有限公司）",
+    "method": "N/A",
+    "details": []
+  },
+  "01296": {
+    "offer_price": "N/A",
+    "premium": "N/A",
+    "total_consideration": "N/A",
+    "offeror": "聯 合 公 告",
+    "method": "N/A",
+    "details": []
+  },
+  "01297": {
+    "offer_price": "HK$0.330",
+    "premium": "29.41% (vs last close HK$0.255)",
+    "total_consideration": "HK$403.4M (cash portion HK$209.7M)",
+    "method": "Scheme of Arrangement (Section 86)",
+    "offeror": "Worth Glory Limited"
+  },
+  "01317": {
+    "offer_price": "N/A",
+    "premium": "N/A",
+    "total_consideration": "N/A",
+    "offeror": "Maple Leaf Education Asia Pacific Limited",
+    "method": "N/A",
+    "details": []
+  },
+  "01366": {
+    "offer_price": "HK$0.400",
+    "premium": "12.68%",
+    "total_consideration": "N/A",
+    "offeror": "N/A",
+    "method": "N/A",
+    "details": []
+  },
+  "01469": {
+    "offer_price": "N/A",
+    "premium": "N/A",
+    "total_consideration": "N/A",
+    "offeror": "N/A",
+    "method": "Share Swap",
+    "details": []
+  },
+  "01492": {
+    "offer_price": "HK$1.132",
+    "premium": "11.0% (vs last close HK$1.020)",
+    "total_consideration": "HK$2.95B (max cash HK$1.66B)",
+    "method": "Mandatory General Offer (Cash)",
+    "offeror": "Wholesome Harvest Limited"
+  },
+  "01589": {
+    "offer_price": "HK$4.350",
+    "premium": "See composite document",
+    "total_consideration": "See composite document",
+    "method": "Mandatory Unconditional Cash Offer",
+    "offeror": "JD Property Group Corporation"
+  },
+  "01649": {
+    "offer_price": "HK$1.800",
+    "premium": "55.17%",
+    "total_consideration": "N/A",
+    "offeror": "聯 合 公 告",
+    "method": "N/A",
+    "details": []
+  },
+  "01665": {
+    "offer_price": "HK$0.930 (cancellation) + HK$0.070 (special dividend) = HK$1.000 total",
+    "premium": "See composite document",
+    "total_consideration": "See composite document",
+    "method": "Scheme of Arrangement (Section 86) + Special Dividend",
+    "offeror": "Puga Holdings Limited + Pentamaster Corporation Berhad"
+  },
+  "01730": {
+    "offer_price": "N/A",
+    "premium": "N/A",
+    "total_consideration": "N/A",
+    "offeror": "及新交所主板（新交所代號：41O）上市",
+    "method": "N/A",
+    "details": []
+  }
+}
